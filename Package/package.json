@@ -2,5 +2,5 @@
   "license": "MIT (code)",
   "website": "https://github.com/osplabdev/triforge-castellano",
   "tags": ["castellano", "es", "español", "translation"],
-  "changes": "1.1.5: primera versión pública. Icono propio y créditos completos."
+  "changes": "1.1.6: si una versión futura de Triforge cambia los nombres del mapa, se quedan en inglés y el resto de la traducción sigue funcionando."
 }

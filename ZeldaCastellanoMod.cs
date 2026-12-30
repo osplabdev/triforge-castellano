@@ -12,7 +12,7 @@ public sealed class ZeldaCastellanoMod : Mod
 {
     public override string Id => "ZeldaCastellano";
     public override string Name => "Traducción al castellano";
-    public override Version Version => new(1, 1, 5);
+    public override Version Version => new(1, 1, 6);
     public override string Author => "osplab";
     public override string Website => "https://github.com/osplabdev/triforge-castellano";
     public override string Description => "Todo el juego en castellano de España: diálogos, objetos, menús, logros y créditos, con letras propias y textos de bordes limpios. "
@@ -37,7 +37,7 @@ public sealed class ZeldaCastellanoMod : Mod
         ctx.Progress("Menús", 3, 4);
         Motor.Cargar(ctx);
         Extras.Logros(ctx);
-        Extras.Lugares();
+        Extras.Lugares(ctx);
         Rotulos.Cargar();
         FondoCaja.Cargar();
         BordeTextos.Cargar(ctx);

@@ -1,3 +1,4 @@
+using System.Runtime.CompilerServices;
 using Triforge.Api;
 using Triforge.Presentation.Hd;
 
@@ -40,7 +41,25 @@ internal static class Extras
         ["Swamp Palace"] = "Palacio del Pantano", ["Lake of Ill Omen"] = "Lago del Mal Agüero",
     };
 
-    public static void Lugares() =>
+    /// <summary>
+    /// La API no llega a los nombres del mapa: MapPlaceNames es una clase de Triforge de fuera de ella, que puede
+    /// cambiar o desaparecer sin aviso. Si eso pasa, se quedan en inglés y el resto de la traducción sigue igual.
+    /// </summary>
+    public static void Lugares(ModContext ctx)
+    {
+        try
+        {
+            PonerLugares();
+        }
+        catch (Exception e)
+        {
+            ctx.LogWarning($"Triforge ha cambiado los nombres del mapa; siguen en inglés ({e.GetType().Name}: {e.Message})");
+        }
+    }
+
+    // Aparte y sin integrar en Lugares: si falta la clase, el error salta al preparar este método, dentro del try.
+    [MethodImpl(MethodImplOptions.NoInlining)]
+    private static void PonerLugares() =>
         MapPlaceNames.Own = MapPlaceNames.Now
             .Select(mundo => mundo.Select(l => (l.X, l.Y, kLugares.GetValueOrDefault(l.Name, l.Name))).ToArray()).ToArray();
 }

@@ -25,7 +25,7 @@ Los botones de colores de las capturas son de otro mod, [Botones de Xbox](https:
 
 Hacen falta Triforge 1.11.0 o posterior y tu propia copia del juego.
 
-1. Descarga [ZeldaCastellano-1.1.5.tfmod](https://github.com/osplabdev/triforge-castellano/raw/main/download/ZeldaCastellano-1.1.5.tfmod) y [es.po](https://github.com/osplabdev/triforge-castellano/raw/main/es.po) (este, con clic derecho > «Guardar enlace como»).
+1. Descarga [ZeldaCastellano-1.1.6.tfmod](https://github.com/osplabdev/triforge-castellano/raw/main/download/ZeldaCastellano-1.1.6.tfmod) y [es.po](https://github.com/osplabdev/triforge-castellano/raw/main/es.po) (este, con clic derecho > «Guardar enlace como»).
 2. En el lanzador de Triforge, añade el `.tfmod` en la página de tus mods e instálalo en tu perfil.
 3. Suelta `es.po` en la ventana del lanzador. Completa los menús y el lanzador, que el mod no puede cambiar del todo.
 
