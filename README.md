@@ -21,15 +21,39 @@ castellano de España.
 
 Los botones de colores de las capturas son de otro mod, [Botones de Xbox](https://github.com/osplabdev/triforge-xbox-buttons).
 
-## Instalación
+## Cómo añadir el mod a Triforge
 
-Hacen falta Triforge 1.11.0 o posterior y tu propia copia del juego.
+**Antes de empezar** necesitas [Triforge](https://github.com/Lejiww/Triforge/releases) 1.11.0 o posterior, con tu propia copia del juego ya añadida. Entre
+paréntesis va el nombre de cada botón si tienes el lanzador en inglés.
 
-1. Descarga [ZeldaCastellano-1.1.6.tfmod](https://github.com/osplabdev/triforge-castellano/raw/main/download/ZeldaCastellano-1.1.6.tfmod) y [es.po](https://github.com/osplabdev/triforge-castellano/raw/main/es.po) (este, con clic derecho > «Guardar enlace como»).
-2. En el lanzador de Triforge, añade el `.tfmod` en la página de tus mods e instálalo en tu perfil.
-3. Suelta `es.po` en la ventana del lanzador. Completa los menús y el lanzador, que el mod no puede cambiar del todo.
+1. **Descarga el mod:** [ZeldaCastellano-1.1.6.tfmod](https://github.com/osplabdev/triforge-castellano/raw/main/download/ZeldaCastellano-1.1.6.tfmod). No hay que descomprimirlo.
+2. **Añádelo al lanzador.** Abre Triforge, entra en **Mis mods** (*My mods*), pulsa **+ Añadir un .tfmod** (*+ Add a .tfmod*) y elige
+   el archivo. También puedes arrastrarlo a la ventana.
+3. **Instálalo en tu perfil.** En la línea del mod pulsa **Instalar…** (*Install…*), marca tu perfil y confirma. No te saltes este
+   paso: hasta entonces el mod está en la biblioteca, pero no en el juego.
+4. **Añade los menús.** Descarga [es.po](https://github.com/osplabdev/triforge-castellano/raw/main/es.po) con clic derecho > «Guardar enlace como» y arrástralo a la ventana del lanzador. Completa los
+   menús de Triforge y el propio lanzador, que el mod no puede cambiar del todo.
+5. **Pulsa Jugar** (*Play*). Sirve también para partidas ya empezadas.
 
 Probado con Triforge 1.11.0 en Linux y con la versión europea del juego, en inglés.
+
+### Actualizarlo, apagarlo o quitarlo
+
+- **Actualizarlo:** descarga el `.tfmod` nuevo y repite los pasos 2 y 3. Se conservan tus ajustes.
+- **Apagarlo:** en la página de tu perfil, pestaña **Mods**, con el interruptor de su línea.
+- **Quitarlo:** con la papelera de esa misma línea. El `es.po` se quita en **Ajustes** > **Idioma** (*Settings* > *Language*).
+
+### Si algo no sale bien
+
+| Qué pasa | Qué hacer |
+|---|---|
+| El juego sigue en inglés | Repasa el paso 3 y mira que el interruptor del mod esté encendido en tu perfil |
+| Solo siguen en inglés algunos menús o el lanzador | Falta el paso 4 |
+| El `es.po` se abre como una página de texto | Vuelve al enlace y usa clic derecho > «Guardar enlace como» |
+| Triforge pide actualizarse para instalar el mod | Actualiza Triforge y vuelve a intentarlo |
+| Dice que el archivo está dañado | Descarga otra vez el `.tfmod` y añádelo de nuevo |
+
+La guía completa, en inglés, está en la [documentación de Triforge](https://github.com/Lejiww/Triforge/blob/main/docs/wiki/Installing-Mods.md).
 
 ## Corregir la traducción
 

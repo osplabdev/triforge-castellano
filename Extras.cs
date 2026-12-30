@@ -42,8 +42,8 @@ internal static class Extras
     };
 
     /// <summary>
-    /// La API no llega a los nombres del mapa: MapPlaceNames es una clase de Triforge de fuera de ella, que puede
-    /// cambiar o desaparecer sin aviso. Si eso pasa, se quedan en inglés y el resto de la traducción sigue igual.
+    /// Los nombres del mapa (MapPlaceNames) no están en Triforge.Api, sino en otra pieza de Triforge. Si una versión
+    /// futura la cambia, se quedan en inglés y el resto de la traducción sigue igual.
     /// </summary>
     public static void Lugares(ModContext ctx)
     {
