@@ -1,0 +1,1673 @@
+# Menús de Triforge (pausa, opciones, avisos): «< inglés» y debajo «> castellano». Lo que no está aquí sale en inglés.
+# Para ver qué falta con otra versión de Triforge: arrancar con --CASTELLANO_VOLCAR=1.
+
+< Navigate
+> Moverse
+
+< Adjust
+> Ajustar
+
+< Confirm
+> Aceptar
+
+< Open
+> Abrir
+
+< Tab
+> Pestaña
+
+< Back
+> Volver
+
+< Enter / A
+> Intro / A
+
+< Del / Y
+> Supr / Y
+
+< Clear
+> Borrar
+
+< Filter
+> Filtro
+
+< Page
+> Página
+
+< Page / X Y
+> Página / X Y
+
+< Scroll
+> Desplazar
+
+< Achievements
+> Logros
+
+< Achievement unlocked
+> Logro conseguido
+
+< {0} already earned in this game file
+> {0} ya conseguidos en esta partida
+
+< A hidden achievement. Keep playing to find it.
+> Un logro oculto. Sigue jugando para descubrirlo.
+
+< Locked
+> Bloqueado
+
+< Start or load a game file to earn achievements.
+> Empieza o carga una partida para conseguir logros.
+
+< Achievements are off for this game file (Options, Game file).
+> Los logros están desactivados en esta partida (Opciones, Partida).
+
+< Earned clean: no state loaded, no faster game, no debug mode
+> Conseguido limpio: sin cargar estados, acelerar el juego ni usar el modo de depuración
+
+< All
+> Todos
+
+< Earned
+> Conseguidos
+
+< None here.
+> No hay ninguno.
+
+< Earned {0}
+> Conseguido el {0}
+
+< Shade
+> Tono
+
+< Hue
+> Matiz
+
+< Ready colors
+> Colores listos
+
+< OK
+> Aceptar
+
+< Original
+> Original
+
+< Cancel
+> Cancelar
+
+< Link's hair
+> El pelo de Link
+
+< Only the colors the Super Nintendo can show.
+> Solo los colores que puede mostrar la Super Nintendo.
+
+< Link's graphics in use have their own colors: his hair keeps them.
+> Los gráficos de Link que usas tienen sus propios colores: el pelo los conserva.
+
+< Continue
+> Continuar
+
+< Options
+> Opciones
+
+< Save
+> Guardar
+
+< Return to title screen
+> Volver a la pantalla de título
+
+< Quit the game
+> Salir del juego
+
+< Saved
+> Guardado
+
+< Save and return to title
+> Guardar y volver al título
+
+< Save and quit
+> Guardar y salir
+
+< Return without saving
+> Volver sin guardar
+
+< Quit without saving
+> Salir sin guardar
+
+< Yes, return to title
+> Sí, volver al título
+
+< Yes, quit
+> Sí, salir
+
+< Your progress since the last save is not saved yet.
+> Lo que has avanzado desde la última vez aún no está guardado.
+
+< Return to the title screen?
+> ¿Volver a la pantalla de título?
+
+< Quit the game?
+> ¿Salir del juego?
+
+< Paused
+> En pausa
+
+< Game file {0}
+> Partida {0}
+
+< No game file is played
+> No hay ninguna partida en curso
+
+< Progress not saved yet
+> Avance sin guardar
+
+< Mark this moment for bug report
+> Marcar este momento para informar de un error
+
+< Your bug report is saved
+> Tu informe de error está guardado
+
+< Post it on Discord with your report.
+> Publícalo en Discord con tu informe.
+
+< Your {0} bug reports are saved
+> Tus {0} informes de error están guardados
+
+< Post them on Discord.
+> Publícalos en Discord.
+
+< Marked for a bug report
+> Marcado para un informe de error
+
+< Keep playing and report it when you close the game, or report it now.
+> Sigue jugando e informa al cerrar el juego, o hazlo ahora.
+
+< Report now
+> Informar ahora
+
+< Keep playing
+> Seguir jugando
+
+< You marked 1 moment as a bug. Report it?
+> Has marcado 1 momento como error. ¿Quieres informar?
+
+< You marked {0} moments as bugs. Report them?
+> Has marcado {0} momentos como errores. ¿Quieres informar?
+
+< A replay of your session will load. Please move to the exact moment the bug happened, and click '{0}'.
+> Se cargará una repetición de tu sesión. Ve al momento exacto en que ocurrió el error y pulsa «{0}».
+
+< Show me
+> Enséñamelo
+
+< Abandon bug report and quit game
+> Descartar el informe y salir del juego
+
+< Create the bug log
+> Crear el registro del error
+
+< Next mark
+> Marca siguiente
+
+< Move to the exact moment the bug happened, then choose '{0}'
+> Ve al momento exacto en que ocurrió el error y elige «{0}»
+
+< Report {0}/{1}
+> Informe {0}/{1}
+
+< Report saved. Next mark: move to the exact moment, then choose '{0}'
+> Informe guardado. Marca siguiente: ve al momento exacto y elige «{0}»
+
+< Found a bug?
+> ¿Has encontrado un error?
+
+< Mark the moment you see it, then keep playing. You can report it when you close the game. Nothing is sent automatically.
+> Marca el momento en que lo veas y sigue jugando. Podrás informar al cerrar el juego. Nada se envía solo.
+
+< To mark a moment for a bug report:
+> Para marcar un momento e informar de un error:
+
+< Press {0} on keyboard or {1} on controller to mark the moment while playing, or in the {2} pause menu, choose '{3}'.
+> Pulsa {0} en el teclado o {1} en el mando para marcar el momento mientras juegas o, en el menú de {2}, elige «{3}».
+
+< Press {0} to mark the moment while playing, or in the pause menu, choose '{1}'.
+> Pulsa {0} para marcar el momento mientras juegas o, en el menú de pausa, elige «{1}».
+
+< In the pause menu, choose '{0}'.
+> En el menú de pausa, elige «{0}».
+
+< Touch the menu at the top right of the screen, then choose '{0}'.
+> Toca el menú de arriba a la derecha y elige «{0}».
+
+< Describe the bug
+> Describe el error
+
+< Name of the report (optional)
+> Nombre del informe (opcional)
+
+< What happened?
+> ¿Qué ha pasado?
+
+< What happened? Write a short description first
+> ¿Qué ha pasado? Escribe antes una descripción breve
+
+< Shift
+> Mayús
+
+< Space
+> Espacio
+
+< Delete
+> Borrar
+
+< The invite opens in your browser. If it does not, paste it there: the link is copied.
+> La invitación se abre en el navegador. Si no se abre, pégala allí: el enlace está copiado.
+
+< Join the Discord: {0}
+> Únete al Discord: {0}
+
+< In {0}, make a new thread with a short description of the bug as the title.
+> En {0}, abre un hilo nuevo con una descripción breve del error como título.
+
+< Attach the files to that thread: {0}
+> Adjunta los archivos a ese hilo: {0}
+
+< Open Discord
+> Abrir Discord
+
+< In {0}, make a new thread for each report, with what you wrote: it is at the top of its .txt file.
+> En {0}, abre un hilo nuevo por cada informe, con lo que escribiste: está al principio de su archivo .txt.
+
+< Attach the two files of each report (.txt and .tfreplay) to its own thread. They are in: {0}
+> Adjunta los dos archivos de cada informe (.txt y .tfreplay) a su propio hilo. Están en: {0}
+
+< Done
+> Hecho
+
+< No bug report to save
+> No hay ningún informe que guardar
+
+< A replay is being played: this is not your session.
+> Se está viendo una repetición: esta no es tu sesión.
+
+< The bug log is off. Turn it on in the options (SYSTEM), then report the bug when you see it again.
+> El registro de errores está desactivado. Actívalo en las opciones (SISTEMA) e informa cuando vuelvas a ver el error.
+
+< The bug log could not be written. Look in zelda_debug.log for the reason.
+> No se ha podido escribir el registro de errores. Mira el motivo en zelda_debug.log.
+
+< PAUSE
+> PAUSA
+
+< On
+> Sí
+
+< Off
+> No
+
+< restart
+> reiniciar
+
+< Applies at once.
+> Se aplica al momento.
+
+< Applies at the next start.
+> Se aplica en el próximo arranque.
+
+< Original game: {0}
+> Juego original: {0}
+
+< Original game settings
+> Ajustes del juego original
+
+< Restore…
+> Restaurar…
+
+< Puts every setting of this tab back as in the original Super Nintendo game.
+> Deja todos los ajustes de esta pestaña como en el juego original de Super Nintendo.
+
+< Puts every setting of this tab back as in the original Super Nintendo game. No filter no effect and a four by three picture. The window and screen settings are kept.
+> Deja todos los ajustes de esta pestaña como en el juego original de Super Nintendo: sin filtros ni efectos y con imagen 4:3. Los ajustes de ventana y pantalla se conservan.
+
+< Restore {0}…
+> Restaurar {0}…
+
+< As the original
+> Como el original
+
+< Restore the original game?
+> ¿Restaurar el juego original?
+
+< This setting of the tab goes back as in the original Super Nintendo game:
+> Este ajuste de la pestaña vuelve a estar como en el juego original de Super Nintendo:
+
+< These {0} settings of the tab go back as in the original Super Nintendo game:
+> Estos {0} ajustes de la pestaña vuelven a estar como en el juego original de Super Nintendo:
+
+< Restore
+> Restaurar
+
+< Works only with {0} on.
+> Solo funciona con {0} activado.
+
+< Works only with an FPS limit above 60.
+> Solo funciona con un límite de FPS superior a 60.
+
+< Works only with the Real world or the Parchment map.
+> Solo funciona con el mapa Mundo real o Pergamino.
+
+< Works only with a wide or taller screen.
+> Solo funciona con una pantalla ancha o más alta.
+
+< Works only with a wide screen: see Aspect ratio.
+> Solo funciona con una pantalla ancha: mira Relación de aspecto.
+
+< Changed: the original game has {0}
+> Cambiado: el juego original tiene {0}
+
+< 1 change waits for the next start
+> 1 cambio espera al próximo arranque
+
+< {0} changes wait for the next start
+> {0} cambios esperan al próximo arranque
+
+< Keep this display?
+> ¿Conservar esta pantalla?
+
+< The previous display comes back by itself in {0} s.
+> La pantalla anterior volverá sola en {0} s.
+
+< Keep
+> Conservar
+
+< Go back
+> Volver atrás
+
+< These options belong to game file {0}.
+> Estas opciones son de la partida {0}.
+
+< To add, update, turn off or remove mods: the launcher (My mods, and each profile's page).
+> Para añadir, actualizar, desactivar o quitar mods: el lanzador (Mis mods y la página de cada perfil).
+
+< No game file is played: these are the options a new game file starts with.
+> No hay ninguna partida en curso: con estas opciones empieza una partida nueva.
+
+< As on the console
+> Como en la consola
+
+< Light HD effects
+> Efectos HD ligeros
+
+< Every HD effect
+> Todos los efectos HD
+
+< Your own choices
+> A tu gusto
+
+< Items
+> Objetos
+
+< Map
+> Mapa
+
+< Menus
+> Menús
+
+< Which menu to show here?
+> ¿Qué menú quieres ver aquí?
+
+< Move the HUD
+> Mover el marcador
+
+< Hearts, items, counters, what your mods add: put each one where you want it.
+> Corazones, objetos, contadores y lo que añadan tus mods: pon cada cosa donde quieras.
+
+< Drag each piece where you want it.
+> Arrastra cada pieza a donde quieras.
+
+< Pick up
+> Coger
+
+< Move
+> Mover
+
+< Put down
+> Soltar
+
+< Put back
+> Devolver a su sitio
+
+< Put all back
+> Devolver todo a su sitio
+
+< Magic
+> Magia
+
+< Item
+> Objeto
+
+< Rupees
+> Rupias
+
+< Bombs
+> Bombas
+
+< Arrows
+> Flechas
+
+< Keys
+> Llaves
+
+< Life
+> Vida
+
+< Floor, big bomb
+> Piso, bomba grande
+
+< Messages of what is found
+> Avisos de lo que encuentras
+
+< Line of items
+> Fila de objetos
+
+< Items on L, R and X
+> Objetos en L, R y X
+
+< Buttons
+> Botones
+
+< No controller connected
+> No hay ningún mando conectado
+
+< Connected: {0}
+> Conectado: {0}
+
+< Keyboard
+> Teclado
+
+< Controller
+> Mando
+
+< Restore every button…
+> Restaurar todos los botones…
+
+< Restore every button?
+> ¿Restaurar todos los botones?
+
+< Every line of this page gets back the keys and controller buttons the game came with.
+> Cada línea de esta página recupera las teclas y los botones del mando que traía el juego.
+
+< Every button has its first key and controller button back.
+> Todos los botones vuelven a tener su tecla y su botón del mando originales.
+
+< Puts back the keys and controller buttons the game came with, for every line.
+> Recupera, en todas las líneas, las teclas y los botones del mando que traía el juego.
+
+< Press the new key. Escape cancels.
+> Pulsa la tecla nueva. Escape cancela.
+
+< Press the new controller button. Escape cancels.
+> Pulsa el botón nuevo del mando. Escape cancela.
+
+< Press a key…  {0}
+> Pulsa una tecla…  {0}
+
+< Press a button…  {0}
+> Pulsa un botón…  {0}
+
+< {0}: nothing bound now.
+> {0}: ahora no tiene nada asignado.
+
+< Nothing changed.
+> No ha cambiado nada.
+
+< {0} is the Super Nintendo {1}: choose another input.
+> {0} es el botón {1} de la Super Nintendo: elige otro.
+
+< {0} is kept for {1}: choose another input.
+> {0} está reservado para {1}: elige otro.
+
+< {0}: {1}. {2} gets {3} instead.
+> {0}: {1}. {2} pasa a tener {3}.
+
+< Up
+> Arriba
+
+< Down
+> Abajo
+
+< Left
+> Izquierda
+
+< Right
+> Derecha
+
+< Pause menu
+> Menú de pausa
+
+< Save state
+> Guardar estado
+
+< Load state
+> Cargar estado
+
+< Screenshot
+> Captura de pantalla
+
+< Faster while held
+> Más rápido mientras se mantiene
+
+< Keeps this exact moment
+> Guarda este momento exacto
+
+< Goes back to it
+> Vuelve a él
+
+< A picture of the screen
+> Una imagen de la pantalla
+
+< The game runs faster while it is held: one, or several together. How fast: Turbo speed, in Controls.
+> El juego va más rápido mientras se mantiene: uno o varios a la vez. Cuánto más rápido: Velocidad turbo, en Controles.
+
+< Keeps the exact moment you are at, in a place of its own: the states of F1 to F10 stay as they are.
+> Guarda el momento exacto en el que estás, en un sitio aparte: los estados de F1 a F10 se quedan como están.
+
+< Goes back to the moment kept with Save state. The achievements earned after it are not marked clean.
+> Vuelve al momento guardado con Guardar estado. Los logros que consigas después no se marcan como limpios.
+
+< Saves what you see on the screen as a picture.
+> Guarda como imagen lo que ves en la pantalla.
+
+< Left of 1
+> A la izquierda del 1
+
+< State saved
+> Estado guardado
+
+< State loaded
+> Estado cargado
+
+< No state saved yet
+> Aún no hay ningún estado guardado
+
+< Picture saved: {0}
+> Imagen guardada: {0}
+
+< your profile's Screenshots folder
+> la carpeta Screenshots de tu perfil
+
+< Pictures, Triforge folder
+> Imágenes, carpeta Triforge
+
+< The picture could not be saved
+> No se ha podido guardar la imagen
+
+< Lift, talk, read, dash
+> Levantar, hablar, leer, correr
+
+< Sword
+> Espada
+
+< Use the item
+> Usar el objeto
+
+< Switch items (Game file option)
+> Cambiar de objeto (opción de Partida)
+
+< Item menu
+> Menú de objetos
+
+< Mark a bug
+> Marcar un error
+
+< Marks this moment for a bug report while you play: one button, or several held together.
+> Marca este momento para informar de un error mientras juegas: un botón o varios a la vez.
+
+< A control of the mod {0}: one button, or several held together.
+> Un control del mod {0}: un botón o varios a la vez.
+
+< One, or more together
+> Uno o varios a la vez
+
+< Held together
+> A la vez
+
+< In the menus only
+> Solo en los menús
+
+< Confirm, then press the new input. An input another button had moves to it.
+> Acepta y pulsa el control nuevo. Si lo tenía otro botón, pasa a este.
+
+< What opens the pause menu: one button, or several held together. Escape always opens it too.
+> Lo que abre el menú de pausa: un botón o varios a la vez. Escape también lo abre siempre.
+
+< Held while playing: saves the game, then back to the game files.
+> Mantenido mientras juegas: guarda la partida y vuelve a la lista de partidas.
+
+< What confirms in the menus. The game itself keeps its own buttons. Enter always confirms too.
+> Lo que acepta en los menús. El juego conserva sus propios botones. Intro también acepta siempre.
+
+< What goes back in the menus. The game itself keeps its own buttons. Escape always goes back too.
+> Lo que vuelve atrás en los menús. El juego conserva sus propios botones. Escape también vuelve siempre.
+
+< Press one, or hold several together, then let go. Escape cancels.
+> Pulsa uno o mantén varios a la vez y suelta. Escape cancela.
+
+< Hold two to four together, then let go. Escape cancels.
+> Mantén de dos a cuatro a la vez y suelta. Escape cancela.
+
+< Hold them…  {0}
+> Mantenlos…  {0}
+
+< {0} alone is not enough: hold another one with it.
+> {0} solo no basta: mantén otro a la vez.
+
+< {0} alone is the Super Nintendo {1}: hold another one with it.
+> {0} solo es el botón {1} de la Super Nintendo: mantén otro a la vez.
+
+< {0} already has its own work in the menus: choose another key.
+> {0} ya tiene su función en los menús: elige otra tecla.
+
+< In the menus, Confirm and Go back are the game's own buttons again.
+> En los menús, Aceptar y Volver son otra vez los botones del juego.
+
+< Keyboard / controller
+> Teclado / mando
+
+< Change
+> Cambiar
+
+< PREVIEW
+> VISTA PREVIA
+
+< LIVE
+> EN DIRECTO
+
+< Getting the preview ready...
+> Preparando la vista previa...
+
+< This menu is empty.
+> Este menú está vacío.
+
+< Home
+> Inicio
+
+< Downloads
+> Descargas
+
+< Desktop
+> Escritorio
+
+< Documents
+> Documentos
+
+< Places
+> Sitios
+
+< The folder above
+> La carpeta superior
+
+< Save here
+> Guardar aquí
+
+< No {0} file here.
+> Aquí no hay ningún archivo {0}.
+
+< This folder cannot be opened.
+> No se puede abrir esta carpeta.
+
+< This file is too big.
+> Este archivo es demasiado grande.
+
+< The file could not be written here.
+> No se ha podido escribir aquí el archivo.
+
+< Triforge can read this folder, not write in it.
+> Triforge puede leer esta carpeta, pero no escribir en ella.
+
+< No mod opens this file
+> Ningún mod abre este archivo
+
+< This file could not be read
+> No se ha podido leer este archivo
+
+< Folder above
+> Carpeta superior
+
+< Game file {0}: other mods
+> Partida {0}: otros mods
+
+< This game file was saved with other mods than the ones installed now.
+> Esta partida se guardó con otros mods distintos de los instalados ahora.
+
+< Missing mods ({0})
+> Mods que faltan ({0})
+
+< What they keep for this file is not lost: it stays saved and comes back as soon as they are installed again. Until then what they add is not in the game: their items are not in the inventory, their places and characters are not there, their rules do not apply. If Link was in one of their worlds, he starts from the game's own places.
+> Lo que guardan de esta partida no se pierde: sigue guardado y vuelve en cuanto se instalen otra vez. Hasta entonces, lo que añaden no está en el juego: ni sus objetos en el inventario, ni sus lugares y personajes, ni sus reglas. Si Link estaba en uno de sus mundos, empieza en los lugares del propio juego.
+
+< Saving the file without them keeps their data as it is, and writes this list again without them.
+> Si guardas la partida sin ellos, sus datos se conservan como están y esta lista se escribe de nuevo sin ellos.
+
+< Other versions ({0})
+> Otras versiones ({0})
+
+< Each mod reads its data of this file again with its new version; most work on as before, a mod much changed may have reset some of what it kept.
+> Cada mod vuelve a leer sus datos de esta partida con su versión nueva; la mayoría sigue como antes, pero uno que haya cambiado mucho puede haber perdido parte de lo que guardaba.
+
+< Installed since ({0})
+> Instalados desde entonces ({0})
+
+< They start with this file as with a new one.
+> Empiezan con esta partida como con una nueva.
+
+< •  {0}  ({1}, version {2})
+> •  {0}  ({1}, versión {2})
+
+< •  {0}  ({1}): saved with {2}, installed {3}
+> •  {0}  ({1}): guardado con {2}, instalado {3}
+
+< Play anyway
+> Jugar de todos modos
+
+< KEYS {0}
+> LLAVES {0}
+
+< BIG KEY
+> LLAVE GRANDE
+
+< MAP
+> MAPA
+
+< COMPASS
+> BRÚJULA
+
+< {0}F
+> P{0}
+
+< B{0}
+> S{0}
+
+< Link's house
+> Casa de Link
+
+< Sanctuary
+> Santuario
+
+< Mountain cave
+> Cueva de la montaña
+
+< by Lejiww
+> de Lejiww
+
+< No mods: the original game
+> Sin mods: el juego original
+
+< {0} / {1} mods {2}
+> {0} / {1} mods {2}
+
+< initialized
+> iniciados
+
+< with their content
+> con su contenido
+
+< finished
+> terminados
+
+< ready
+> listos
+
+<   •  {0} could not load
+>   •  {0} no han podido cargarse
+
+<   •  {0} error
+>   •  {0} error
+
+<   •  {0} errors
+>   •  {0} errores
+
+<   •  {0} warning
+>   •  {0} aviso
+
+<   •  {0} warnings
+>   •  {0} avisos
+
+<   ({0} error)
+>   ({0} error)
+
+<   ({0} errors)
+>   ({0} errores)
+
+<   ({0} warning)
+>   ({0} aviso)
+
+<   ({0} warnings)
+>   ({0} avisos)
+
+<   •  starting in {0:0.0} s
+>   •  empieza en {0:0.0} s
+
+< Modding API {0}
+> API de mods {0}
+
+< Some mods had problems
+> Algunos mods han tenido problemas
+
+< + {0} more in the log ({1})
+> + {0} más en el registro ({1})
+
+< Enter / A: continue without them      L / Y: open the log      Esc: quit
+> Intro / A: seguir sin ellos      L / Y: abrir el registro      Esc: salir
+
+< A: continue without them      Select: quit
+> A: seguir sin ellos      Select: salir
+
+< Done, with errors
+> Terminado, con errores
+
+< Done: {0} mod could not load
+> Terminado: {0} mod no ha podido cargarse
+
+< Done: {0} mods could not load
+> Terminado: {0} mods no han podido cargarse
+
+< Starting
+> Arrancando
+
+< Building the mods
+> Preparando los mods
+
+< Looking for mods
+> Buscando mods
+
+< Checking mods
+> Comprobando mods
+
+< Initializing mods
+> Iniciando mods
+
+< Loading mods' content
+> Cargando el contenido de los mods
+
+< Finishing
+> Terminando
+
+< Waiting
+> Esperando
+
+< Initializing
+> Iniciando
+
+< Initialized
+> Iniciado
+
+< Loading content
+> Cargando contenido
+
+< Content loaded
+> Contenido cargado
+
+< Finished
+> Terminado
+
+< Ready
+> Listo
+
+< GAME FILE
+> PARTIDA
+
+< VIDEO
+> VÍDEO
+
+< HD EFFECTS
+> EFECTOS HD
+
+< AUDIO
+> AUDIO
+
+< CONTROLS
+> CONTROLES
+
+< SYSTEM
+> SISTEMA
+
+< MODS
+> MODS
+
+< Play time
+> Tiempo de juego
+
+< The time played on this game file. It stops while the game is paused: the pause menu, the item menu and the maps. A game file begun before its time was counted shows the time since, with a plus. Shown while a game file is played.
+> El tiempo jugado en esta partida. Se detiene mientras el juego está en pausa: el menú de pausa, el de objetos y los mapas. Una partida empezada antes de que se contara muestra el tiempo desde entonces, con un signo más. Se ve mientras hay una partida en curso.
+
+< Items on L and R
+> Objetos en L y R
+
+< L and R switch the equipped item. In the item menu, hold X, L or R to put the selected item on that button. B with it takes the item off again and gives the button its own work back. Y plus a direction reorders the items.
+> L y R cambian el objeto equipado. En el menú de objetos, mantén X, L o R para poner el objeto elegido en ese botón. B a la vez lo quita y devuelve al botón su función. Y más una dirección reordena los objetos.
+
+< Hold L or R to choose
+> Mantener L o R para elegir
+
+< With Items on L and R turned on, keep L or R down and your items show in a line, while the game waits. Left and right choose the one on Y. Hold Y with them to sort the line. Let go of L or R to play on.
+> Con Objetos en L y R activado, mantén L o R y tus objetos salen en fila mientras el juego espera. Izquierda y derecha eligen el de Y. Mantén Y a la vez para ordenar la fila. Suelta L o R para seguir jugando.
+
+< L and R: first four only
+> L y R: solo los cuatro primeros
+
+< With Items on L and R turned on, the L and R buttons only cycle through the first four items of the menu instead of all of them.
+> Con Objetos en L y R activado, los botones L y R solo recorren los cuatro primeros objetos del menú en vez de todos.
+
+< Show the items on L and R
+> Mostrar los objetos de L y R
+
+< With Items on L and R turned on, the items you put on L, R and X are shown at the top of the screen, under the one on Y.
+> Con Objetos en L y R activado, los objetos que pongas en L, R y X se ven arriba, debajo del de Y.
+
+< Turn while dashing
+> Girar al correr
+
+< Lets Link change direction while dashing with the Pegasus Boots. In the original game, a dash always goes straight until it hits something or is stopped.
+> Link puede cambiar de dirección mientras corre con las botas de Pegaso. En el juego original siempre corre en línea recta hasta que choca o algo lo para.
+
+< Mirror to the Dark World
+> Espejo hacia el Mundo Oscuro
+
+< The Magic Mirror can also warp Link from the Light World to the Dark World. In the original game, it only works from the Dark World back to the Light World.
+> El espejo mágico también lleva a Link del Mundo de la Luz al Mundo Oscuro. En el juego original solo sirve para volver del Mundo Oscuro al de la Luz.
+
+< Sword picks up items
+> La espada recoge objetos
+
+< A sword swing picks up hearts, rupees and other items lying on the ground, so you no longer have to walk over them.
+> Un golpe de espada recoge corazones, rupias y otros objetos del suelo, sin tener que pasar por encima.
+
+< Sword breaks pots
+> La espada rompe vasijas
+
+< With the Master Sword or a better sword, a swing breaks pots instead of only lifting them. The weakest sword keeps the original behavior.
+> Con la Espada Maestra o una mejor, un golpe rompe las vasijas en vez de tener que levantarlas. La espada más débil se comporta como en el original.
+
+< The first sword too
+> También la primera espada
+
+< With Sword breaks pots turned on, the first sword of the game breaks the pots too.
+> Con La espada rompe vasijas activado, la primera espada del juego también las rompe.
+
+< No low health beep
+> Sin pitido de poca vida
+
+< Turns off the repeated warning beep that plays while Link has very little health left.
+> Quita el pitido que se repite cuando a Link le queda muy poca vida.
+
+< Full counters in yellow
+> Contadores llenos en amarillo
+
+< The rupee, bomb and arrow counters turn yellow when they reach their maximum, so you know you cannot carry more.
+> Los contadores de rupias, bombas y flechas se ponen amarillos al llegar al máximo, para que sepas que no puedes llevar más.
+
+< Four bombs at once
+> Cuatro bombas a la vez
+
+< Up to four bombs can be on screen at the same time. The original game only allows two.
+> Puede haber hasta cuatro bombas a la vez en pantalla. El juego original solo permite dos.
+
+< Big wallet
+> Cartera grande
+
+< The wallet holds ten times more rupees than in the original game. The rupee counter grows to show the extra digit.
+> En la cartera caben diez veces más rupias que en el juego original. El contador crece para mostrar la cifra de más.
+
+< Carried items in front
+> Lo que llevas, delante
+
+< An item that Link carries over his head, such as a pot or a rock, stays visible in front of cell bars and wall tops. In the original game, part of it hides behind them.
+> Lo que Link lleva sobre la cabeza, como una vasija o una roca, se ve delante de las rejas y de lo alto de los muros. En el juego original, una parte queda detrás.
+
+< Mushroom taken once
+> La seta se coge una sola vez
+
+< The mushroom of the Lost Woods does not come back once Link took it. In the original game, it is there again until the witch's powder is ready.
+> La seta del Bosque Perdido no vuelve a salir cuando Link la ha cogido. En el juego original está allí otra vez hasta que la bruja tiene listos los polvos.
+
+< Big gifts to the pond
+> Regalos grandes al estanque
+
+< The fairy of the Pond of Happiness takes 100 rupees at once for one upgrade. Or enough for all the bomb or arrow upgrades you still miss: she gives them together and each one costs 100 rupees as before. In the original game, it is 5 to 50 rupees at a time.
+> El hada del Estanque de la Felicidad acepta 100 rupias de golpe por una mejora, o lo necesario para todas las mejoras de bombas o flechas que te falten: las da juntas y cada una cuesta 100 rupias, como siempre. En el juego original son de 5 a 50 rupias cada vez.
+
+< Open world
+> Mundo abierto
+
+< No screen change between the areas of the Light and the Dark World: the view follows Link from one to the next. Where the two areas do not look alike, the view fades out and in. Enemies move only while Link can see them.
+> Sin cambio de pantalla entre las zonas del Mundo de la Luz y del Mundo Oscuro: la vista sigue a Link de una a otra. Donde las dos zonas no se parecen, la vista se funde. Los enemigos solo se mueven mientras Link puede verlos.
+
+< Map fog
+> Niebla en el mapa
+
+< The world map shows only the places Link has been to. The rest stays under the clouds on the Real world map, and is not drawn yet on the Parchment. The places count from the start of the game file.
+> El mapa del mundo solo muestra los lugares donde ha estado Link. El resto queda bajo las nubes en el mapa Mundo real y sin dibujar en el Pergamino. Los lugares cuentan desde el principio de la partida.
+
+< Cancel the bird's flight
+> Cancelar el vuelo del pájaro
+
+< While choosing where the bird flies Link with the flute, pressing X cancels the trip and leaves Link where he was.
+> Mientras eliges adónde lleva el pájaro a Link con la flauta, X cancela el viaje y lo deja donde estaba.
+
+< Automatic translation
+> Traducción automática
+
+< Once Link has the Book of Mudora, press A to read the ancient Hylian texts, whatever item he has equipped. It works just as if he used the book: the Desert Palace opens, and the tablets of Ether and Bombos give their magic if he has the Master Sword. In the original game, the book must be equipped.
+> Cuando Link tiene el Libro de Mudora, pulsa A para leer los textos hylianos antiguos, lleve el objeto que lleve. Funciona igual que si usara el libro: el Palacio del Desierto se abre, y las tablillas de Éter y Bombos dan su magia si tiene la Espada Maestra. En el juego original hay que llevar el libro equipado.
+
+< Achievements are unlocked as this game file is played: the game's own and those of the mods. Each game file has its own. Off, nothing is unlocked and nothing pops up. They are listed in the pause menu.
+> Los logros se consiguen al jugar esta partida: los del juego y los de los mods. Cada partida tiene los suyos. Desactivado, no se consigue ninguno ni sale ningún aviso. Están en el menú de pausa.
+
+< Bug fixes
+> Corrección de errores
+
+< Fixes various bugs and glitches of the original game. These fixes do not change how the game plays.
+> Corrige varios errores del juego original. No cambia la forma de jugar.
+
+< Bug fixes that change play
+> Correcciones que cambian el juego
+
+< Fixes deeper bugs of the original game. Some well-known tricks and glitches that speedrunners use will no longer work.
+> Corrige errores más profundos del juego original. Algunos trucos conocidos que usan los speedrunners dejan de funcionar.
+
+< Picture quality
+> Calidad de imagen
+
+< Fast
+> Rápida
+
+< Balanced
+> Equilibrada
+
+< Beautiful
+> Bonita
+
+< Custom
+> A medida
+
+< The game as the Super Nintendo shows it, with nothing added. For a small phone, an old computer or a long battery life.
+> El juego como lo muestra la Super Nintendo, sin nada añadido. Para un móvil pequeño, un ordenador antiguo o gastar poca batería.
+
+< The HD effects that ask little: the water and its reflections, the light of the torches, the shadows of the clouds, the mist and the rain. For most devices.
+> Los efectos HD que piden poco: el agua y sus reflejos, la luz de las antorchas, las sombras de las nubes, la niebla y la lluvia. Para la mayoría de equipos.
+
+< Every HD effect, as sharp as your screen allows: the sky and the sun in the water, the light on its bottom, rooms lit by their torches alone, the haze of the Dark World. For a good graphics card.
+> Todos los efectos HD, con toda la nitidez de tu pantalla: el cielo y el sol en el agua, la luz en el fondo, salas iluminadas solo por sus antorchas, la bruma del Mundo Oscuro. Para una buena tarjeta gráfica.
+
+< Your own choices, made in this tab and in HD effects. They are kept when you try another one: come back here to find them again.
+> Lo que has elegido tú en esta pestaña y en Efectos HD. Se conserva cuando pruebas otra: vuelve aquí para recuperarlo.
+
+< Resolution
+> Resolución
+
+< The size of the game's window. Auto makes it as large as your screen comfortably allows. In fullscreen Auto keeps your screen as it is and a resolution switches the screen to it.
+> El tamaño de la ventana del juego. Auto la hace tan grande como quepa bien en tu pantalla. En pantalla completa, Auto deja la pantalla como está y una resolución la cambia a esa.
+
+< Render resolution
+> Resolución de dibujo
+
+< How finely the filters, the HD effects and the drawn world maps are made before the picture is enlarged to your screen. Full is the sharpest. Lower is faster. Without them it changes nothing. The menus stay sharp.
+> Con cuánto detalle se hacen los filtros, los efectos HD y los mapas del mundo dibujados antes de ampliar la imagen a tu pantalla. Completa es la más nítida. Una menor va más rápida. Sin ellos no cambia nada. Los menús siguen nítidos.
+
+< Full
+> Completa
+
+< Fill screen
+> Llenar la pantalla
+
+< Scales the picture to fill the window or the screen. Off keeps every pixel exactly the same size which can leave black borders around the picture.
+> Amplía la imagen hasta llenar la ventana o la pantalla. Desactivado, todos los píxeles miden exactamente lo mismo, y pueden quedar bordes negros alrededor.
+
+< Fullscreen
+> Pantalla completa
+
+< Shows the game on the whole screen instead of in a window.
+> Muestra el juego en toda la pantalla en vez de en una ventana.
+
+< Sharp
+> Nítido
+
+< Smooth
+> Suave
+
+< Sharpened smooth
+> Suave con realce
+
+< No filter. Every pixel is drawn exactly as the Super Nintendo made it.
+> Sin filtro. Cada píxel se dibuja tal como lo hacía la Super Nintendo.
+
+< Pixels stay crisp squares at any size. Only the seam between two pixels is softened so none looks bigger than the others.
+> Los píxeles siguen siendo cuadrados nítidos a cualquier tamaño. Solo se suaviza la unión entre dos para que ninguno parezca más grande que los demás.
+
+< Smooths the whole picture like the interpolation of the ZSNES emulator. Softer but a bit blurry.
+> Suaviza toda la imagen, como la interpolación del emulador ZSNES. Más suave, pero algo borroso.
+
+< Eagle from the ZSNES emulator. Doubles the picture and fills the corners of diagonal lines.
+> El Eagle del emulador ZSNES. Duplica la imagen y rellena las esquinas de las diagonales.
+
+< Scale two times from the ZSNES emulator. Doubles the picture and rounds the stairs of diagonal lines.
+> El Scale2x del emulador ZSNES. Duplica la imagen y redondea los escalones de las diagonales.
+
+< Two times SaI from the ZSNES emulator. Doubles the picture and smooths the edges of the drawings.
+> El 2xSaI del emulador ZSNES. Duplica la imagen y suaviza los bordes de los dibujos.
+
+< Super two times SaI from the ZSNES emulator. Smoother edges than two times SaI.
+> El Super 2xSaI del emulador ZSNES. Bordes más suaves que con 2xSaI.
+
+< Super Eagle from the ZSNES emulator. Smooth edges with a softer blend of the colors.
+> El Super Eagle del emulador ZSNES. Bordes suaves con una mezcla de colores más delicada.
+
+< The true HQ two times of Maxim Stepin as in the ZSNES emulator. Smooth edges that stay sharp.
+> El HQ2x auténtico de Maxim Stepin, como en el emulador ZSNES. Bordes suaves que siguen nítidos.
+
+< The xBRZ smoothing of the emulators. Rounds the edges of every drawing and keeps the colors crisp. Worked out at the real size of your screen so it fits any scale up to six times and past.
+> El suavizado xBRZ de los emuladores. Redondea los bordes de todos los dibujos y mantiene los colores limpios. Se calcula al tamaño real de tu pantalla, así que vale para cualquier escala, hasta seis aumentos y más.
+
+< Scale three times from the AdvanceMAME emulator. Triples the picture and rounds the stairs of diagonal lines.
+> El Scale3x del emulador AdvanceMAME. Triplica la imagen y redondea los escalones de las diagonales.
+
+< Bicubic interpolation. Smooth like Smooth but with sharper edges.
+> Interpolación bicúbica. Como Suave, pero con los bordes más nítidos.
+
+< Catmull-Rom interpolation. A sharp bicubic that keeps the details.
+> Interpolación Catmull-Rom. Una bicúbica nítida que conserva los detalles.
+
+< Mitchell interpolation. A balanced bicubic between sharp and soft.
+> Interpolación Mitchell. Una bicúbica a medio camino entre nítida y suave.
+
+< B-Spline interpolation. The softest bicubic with no ringing at all.
+> Interpolación B-Spline. La bicúbica más suave, sin halos.
+
+< Lanczos interpolation. The sharpest smooth scaling with a light ringing on the edges.
+> Interpolación Lanczos. La ampliación suave más nítida, con un ligero halo en los bordes.
+
+< Smooth scaling then a contrast adaptive sharpening like the one of FSR. Smooth but crisp.
+> Ampliación suave y después un realce según el contraste, como el de FSR. Suave pero nítida.
+
+< ScaleFX. Triples the picture and follows the slopes of the edges far. Keeps only the colors of the game.
+> ScaleFX. Triplica la imagen y sigue de lejos la inclinación de los bordes. Solo usa los colores del juego.
+
+< Super-xBR by Hyllian. Doubles the picture with smooth and clean edges then scales it to the screen.
+> Super-xBR, de Hyllian. Duplica la imagen con bordes suaves y limpios y la amplía a la pantalla.
+
+< The true HQ three times of Maxim Stepin. Triples the picture with smooth edges that stay sharp.
+> El HQ3x auténtico de Maxim Stepin. Triplica la imagen con bordes suaves que siguen nítidos.
+
+< The true HQ four times of Maxim Stepin. The finest of the HQ filters.
+> El HQ4x auténtico de Maxim Stepin. El más fino de los filtros HQ.
+
+< ScaleHQ. An edge smoothing close to the HQ filters but softer.
+> ScaleHQ. Un suavizado de bordes parecido a los filtros HQ, pero más ligero.
+
+< Screen effect
+> Efecto de pantalla
+
+< Scanlines
+> Líneas de barrido
+
+< Aperture grille
+> Rejilla de apertura
+
+< Shadow mask
+> Máscara de sombra
+
+< Slot mask
+> Máscara de ranuras
+
+< Bloom
+> Resplandor
+
+< Black and white
+> Blanco y negro
+
+< No screen effect. Works with any filter.
+> Sin efecto de pantalla. Vale con cualquier filtro.
+
+< Adds dark lines between the rows of pixels like an old television.
+> Añade líneas oscuras entre las filas de píxeles, como un televisor antiguo.
+
+< Looks like an old curved television with scanlines and colored stripes and a soft glow.
+> Parece un televisor antiguo y curvo, con líneas de barrido, franjas de color y un brillo suave.
+
+< Shows a fine grid between the pixels like the screen of a handheld console.
+> Muestra una rejilla fina entre los píxeles, como la pantalla de una consola portátil.
+
+< Looks like a Super Nintendo plugged in a television through the composite cable. Colors bleed a little sideways.
+> Parece una Super Nintendo conectada al televisor por el cable compuesto. Los colores se corren un poco hacia los lados.
+
+< The composite cable look shown on an old curved television. The most like the real thing.
+> El aspecto del cable compuesto en un televisor antiguo y curvo. Lo más parecido a la realidad.
+
+< A curved television in the manner of the CRT shader of Timothy Lottes. Soft beams and sharp scanlines and a shadow mask.
+> Un televisor curvo al estilo del efecto CRT de Timothy Lottes. Haces suaves, líneas de barrido nítidas y máscara de sombra.
+
+< The flat screen of a Trinitron television. Thin red green and blue stripes with scanlines.
+> La pantalla plana de un televisor Trinitron. Franjas finas rojas, verdes y azules con líneas de barrido.
+
+< The dots of a classic television. Red green and blue dots in triangles with scanlines.
+> Los puntos de un televisor clásico. Puntos rojos, verdes y azules en triángulos, con líneas de barrido.
+
+< The slots of an arcade monitor. Stripes broken into small bricks with scanlines.
+> Las ranuras de un monitor de recreativa. Franjas partidas en ladrillos pequeños, con líneas de barrido.
+
+< The composite cable look on the Lottes television.
+> El aspecto del cable compuesto en el televisor de Lottes.
+
+< The four green shades of the first Game Boy with its pixel grid.
+> Los cuatro tonos verdes de la primera Game Boy, con su rejilla de píxeles.
+
+< An old video tape. Colors bleed and a band of noise rolls down the picture.
+> Una cinta de vídeo vieja. Los colores se corren y una banda de ruido baja por la imagen.
+
+< The bright parts of the picture glow softly over their surroundings.
+> Las partes brillantes de la imagen resplandecen un poco sobre lo que las rodea.
+
+< The picture in black and white.
+> La imagen en blanco y negro.
+
+< The picture in the brown tones of an old photograph.
+> La imagen en los tonos marrones de una fotografía antigua.
+
+< Brightness
+> Brillo
+
+< How bright the game's picture is. Above 100%, the dark places get lighter the most: black stays black and white is not washed out. Below 100%, the whole picture is dimmer. The menus drawn over the game do not change.
+> Cuánto brilla la imagen del juego. Por encima del 100 %, lo que más se aclara son las zonas oscuras: el negro sigue negro y el blanco no se quema. Por debajo del 100 %, se oscurece toda la imagen. Los menús que se dibujan sobre el juego no cambian.
+
+< FPS limit
+> Límite de FPS
+
+< Most pictures shown per second. The game always runs at its normal speed of sixty frames per second, whatever you pick. A limit above what your screen can show follows the screen. Max draws as fast as it can: with VSync it follows the screen too.
+> El máximo de imágenes por segundo. El juego va siempre a su velocidad normal de sesenta fotogramas por segundo, elijas lo que elijas. Un límite mayor de lo que admite tu pantalla se ajusta a ella. Máx. dibuja tan rápido como puede: con VSync también se ajusta a la pantalla.
+
+< Max
+> Máx.
+
+< Waits for the screen to refresh before showing a picture, so no tearing line appears (with Max too). With an FPS limit at or above your screen's refresh rate, the pictures always follow the screen.
+> Espera a que la pantalla se refresque antes de mostrar una imagen, para que no se vean cortes (tampoco con Máx.). Con un límite de FPS igual o mayor que el refresco de tu pantalla, las imágenes siempre van con ella.
+
+< Motion smoothing
+> Suavizado de movimiento
+
+< With an FPS limit above 60, the pictures between two of the game's frames show the scrolling and the characters part of the way, so the motion looks as smooth as the screen allows. The game itself still runs at 60 frames per second; the picture shows about half a frame later.
+> Con un límite de FPS superior a 60, las imágenes entre dos fotogramas del juego muestran el desplazamiento y los personajes a mitad de camino, y el movimiento se ve tan suave como permita la pantalla. El juego sigue yendo a 60 fotogramas por segundo; la imagen sale con medio fotograma de retraso.
+
+< Aspect ratio
+> Relación de aspecto
+
+< Shows more of the world on the sides. Auto matches the shape of your screen or of the chosen resolution. Rooms stay dark past their walls.
+> Muestra más mundo a los lados. Auto se adapta a la forma de tu pantalla o de la resolución elegida. Las salas quedan a oscuras más allá de sus paredes.
+
+< Taller screen
+> Pantalla más alta
+
+< Shows sixteen more lines at the bottom of the picture.
+> Muestra dieciséis líneas más por debajo de la imagen.
+
+< Wide camera
+> Cámara ancha
+
+< With a wide or taller screen, the view stays inside the current area at its edges, so no black band shows. Link is then off center near the edges.
+> Con una pantalla ancha o más alta, la vista no se sale de la zona actual en los bordes, así que no se ve ninguna banda negra. Cerca de los bordes, Link queda descentrado.
+
+< Enemies as on the console
+> Enemigos como en la consola
+
+< With a wide or taller screen, the enemies wake up and move only once they are where the original 4:3 picture would show them, for those who know the game's timing by heart. Some then appear inside the picture instead of walking in from its edge.
+> Con una pantalla ancha o más alta, los enemigos solo se despiertan y se mueven cuando están donde los mostraría la imagen 4:3 original, para quien se sabe de memoria los tiempos del juego. Algunos aparecen entonces dentro de la imagen en vez de entrar por el borde.
+
+< HUD size
+> Tamaño del marcador
+
+< How big the hearts, the magic, the item, the counters and what your mods add to them are. Above 100% they grow as far as they fit side by side in the picture: a little in the original 4:3 picture, much more in a wide one.
+> El tamaño de los corazones, la magia, el objeto, los contadores y lo que les añadan tus mods. Por encima del 100 % crecen hasta donde quepan uno al lado del otro: un poco en la imagen 4:3 original y mucho más en una ancha.
+
+< Large counter numbers
+> Números grandes en los contadores
+
+< The numbers of rupees, bombs, arrows and keys are taller, with a dark line around them, so they read well over any ground. The rest of the display keeps its size: HUD size makes all of it bigger.
+> Los números de rupias, bombas, flechas y llaves son más altos y llevan un borde oscuro, para que se lean bien sobre cualquier fondo. El resto del marcador conserva su tamaño: Tamaño del marcador lo agranda todo.
+
+< Spread the HUD
+> Repartir el marcador
+
+< With a wide screen, the magic and the item go to the left of the picture, the counters to its middle and the hearts to its right, with the same space between them, instead of staying where the 4:3 picture ends.
+> Con una pantalla ancha, la magia y el objeto van a la izquierda de la imagen, los contadores al centro y los corazones a la derecha, con la misma separación, en vez de quedarse donde acaba la imagen 4:3.
+
+< Put each part of the game's display where you want it: the hearts, the magic, the item, the counters, the keys, and what your mods add. With the controller, the keyboard, the mouse or a finger.
+> Pon cada parte del marcador donde quieras: los corazones, la magia, el objeto, los contadores, las llaves y lo que añadan tus mods. Con el mando, el teclado, el ratón o el dedo.
+
+< Hair color
+> Color del pelo
+
+< The color of Link's hair, picked among the colors the Super Nintendo can show. Original is the game's own pink. Link drawn from other graphics keeps his own colors.
+> El color del pelo de Link, entre los que puede mostrar la Super Nintendo. Original es el rosa del propio juego. Si Link usa otros gráficos, conserva sus colores.
+
+< Show FPS
+> Mostrar los FPS
+
+< Frames per second of the display. How many pictures your screen shows each second. Title puts it in the window title and Screen in the top right corner.
+> Fotogramas por segundo de la pantalla: cuántas imágenes muestra cada segundo. Título lo pone en el título de la ventana y Pantalla, en la esquina superior derecha.
+
+< Title
+> Título
+
+< Screen
+> Pantalla
+
+< Show play time
+> Mostrar el tiempo de juego
+
+< The time played on the game file, as the FPS are shown. It stops while the game is paused. A plus after it: the game file was begun before its time was counted. Title puts it in the window title and Screen in the top right corner.
+> El tiempo jugado en la partida, como los FPS. Se detiene mientras el juego está en pausa. Con un signo más detrás: la partida se empezó antes de que se contara el tiempo. Título lo pone en el título de la ventana y Pantalla, en la esquina superior derecha.
+
+< Menu text size
+> Tamaño del texto de los menús
+
+< The size of the text in the engine's menus: the pause menu, the options, the achievements and the mods' pages. Larger reads better from a sofa or on a small screen. The game's own text keeps its size, and its display has an option of its own: HUD size.
+> El tamaño del texto en los menús de Triforge: el de pausa, las opciones, los logros y las páginas de los mods. Más grande se lee mejor desde el sofá o en una pantalla pequeña. El texto del juego conserva su tamaño, y su marcador tiene una opción propia: Tamaño del marcador.
+
+< Large
+> Grande
+
+< Larger
+> Muy grande
+
+< Show UPS
+> Mostrar las UPS
+
+< Updates per second of the game. How many game frames run each second. Sixty is the normal Super Nintendo speed. Title puts it in the window title and Screen in the top right corner.
+> Actualizaciones por segundo del juego: cuántos fotogramas del juego se calculan cada segundo. Sesenta es la velocidad normal de la Super Nintendo. Título lo pone en el título de la ventana y Pantalla, en la esquina superior derecha.
+
+< World map
+> Mapa del mundo
+
+< Original HD
+> Original HD
+
+< Real world
+> Mundo real
+
+< Parchment
+> Pergamino
+
+< The map of the Light and the Dark World (the X button, the flute) as the Super Nintendo shows it.
+> El mapa del Mundo de la Luz y del Mundo Oscuro (el botón X, la flauta) como lo muestra la Super Nintendo.
+
+< The game's own map drawn at a much higher resolution than the Super Nintendo could: the same picture, sharp.
+> El mapa del propio juego, dibujado con mucha más resolución de la que podía dar la Super Nintendo: la misma imagen, nítida.
+
+< Enhancement. The map shows the real world, drawn with the game's own tiles and colors, every screen as Link sees it, as sharp as the screen allows, seen slightly tilted, its edges a shore that goes round every tree and hill, clouds drifting over it and casting their shadows; Link, the dungeons and every mark stay where they are. The game itself is not changed.
+> Mejora. El mapa muestra el mundo real, dibujado con los tiles y colores del juego: cada pantalla como la ve Link, con toda la nitidez de la pantalla, un poco inclinado, con una orilla que rodea árboles y colinas y nubes que pasan y dan sombra. Link, las mazmorras y todas las marcas siguen en su sitio. El juego no cambia.
+
+< Enhancement. The real world, drawn with the game's own tiles and colors, inked on an old parchment lying on a wooden table: its edges worn and browned, an ink frame around the world, a compass rose in its corner; Link, the dungeons and every mark stay where they are. The game itself is not changed.
+> Mejora. El mundo real, dibujado con los tiles y colores del juego, a tinta sobre un pergamino viejo que está en una mesa de madera: bordes gastados y tostados, un marco de tinta alrededor del mundo y una rosa de los vientos en la esquina. Link, las mazmorras y todas las marcas siguen en su sitio. El juego no cambia.
+
+< Place names
+> Nombres de los lugares
+
+< The names of the places (Kakariko Village, Hyrule Castle, Lake Hylia...) written on the world map: in ink on the Parchment map, and if you want also as small labels on the Real world map. With the map fog, only the places Link has seen.
+> Los nombres de los lugares (Aldea Kakariko, Castillo de Hyrule, Lago Hylia...) escritos en el mapa del mundo: a tinta en el mapa Pergamino y, si quieres, también en rótulos pequeños en el mapa Mundo real. Con la niebla en el mapa, solo los lugares que ha visto Link.
+
+< On parchment
+> En el pergamino
+
+< Always
+> Siempre
+
+< HD zoom effects
+> Efectos de zoom HD
+
+< Draws the game's other zoom and rotation effects (the title's Triforce, the ending...) at a much higher resolution than the Super Nintendo could. The world map has its own choice.
+> Dibuja los demás efectos de zoom y giro del juego (la Trifuerza del título, el final...) con mucha más resolución de la que podía dar la Super Nintendo. El mapa del mundo tiene su propia opción.
+
+< HD water
+> Agua HD
+
+< Enhancement. Lakes, rivers and moats get smooth waves drawn at the full size of your screen. The water bends what lies under it, and rain makes rings on it. The game itself is not changed.
+> Mejora. Los lagos, los ríos y los fosos tienen olas suaves dibujadas al tamaño real de tu pantalla. El agua deforma lo que hay debajo y la lluvia forma ondas. El juego no cambia.
+
+< Water surface
+> Superficie del agua
+
+< Enhancement. With HD water, the water is drawn anew at the full size of your screen in the color of each place, deeper and darker away from the shore, with fine moving waves. Off, the effects are laid over the game's own water.
+> Mejora. Con Agua HD, el agua se dibuja de nuevo al tamaño real de tu pantalla con el color de cada lugar, más honda y oscura lejos de la orilla y con olas finas en movimiento. Desactivado, los efectos se ponen sobre el agua del juego.
+
+< Water style
+> Estilo del agua
+
+< Enhancement. The look of the HD water surface. Realistic has the waves of real water and keeps the shallow water you can walk in clearly apart from the deep water.
+> Mejora. El aspecto de la superficie del agua HD. Realista tiene las olas del agua de verdad y distingue bien la zona que se puede pisar de la profunda.
+
+< Painted
+> Pintada
+
+< Realistic
+> Realista
+
+< Foam on the shores
+> Espuma en las orillas
+
+< Enhancement. With the HD water surface, soft foam laps along the shores.
+> Mejora. Con la superficie del agua HD, una espuma suave baña las orillas.
+
+< Mist over lakes
+> Niebla sobre los lagos
+
+< Enhancement. With HD water, now and then a thin veil of mist drifts low over lakes and rivers. Never in the rain.
+> Mejora. Con Agua HD, de vez en cuando un velo fino de niebla pasa sobre los lagos y los ríos. Nunca cuando llueve.
+
+< Reflections
+> Reflejos
+
+< Enhancement. With HD water, Link, the enemies and the people standing by the water are mirrored in it, and the reflection ripples with the waves.
+> Mejora. Con Agua HD, Link, los enemigos y la gente que está junto al agua se reflejan en ella, y el reflejo se mueve con las olas.
+
+< Sky in the water
+> Cielo en el agua
+
+< Enhancement. With HD water, the sky and the clouds passing over are mirrored in the water. The same clouds as their shadows. Grey in the rain. Indoors, the dim light of the room.
+> Mejora. Con Agua HD, el cielo y las nubes que pasan se reflejan en el agua: las mismas nubes que dan sombra. Gris cuando llueve. En interiores, la luz tenue de la sala.
+
+< Sun glints
+> Destellos del sol
+
+< Enhancement. With HD water, the sun shines softly on the waves. No glints under the shadow of a cloud. Indoors, the light of the room glints faintly.
+> Mejora. Con Agua HD, el sol brilla suavemente en las olas. No hay destellos bajo la sombra de una nube. En interiores, la luz de la sala brilla un poco.
+
+< Caustics
+> Cáusticas
+
+< Enhancement. With HD water, faint moving patterns of light play on the bottom of shallow water.
+> Mejora. Con Agua HD, dibujos tenues de luz se mueven en el fondo del agua poco profunda.
+
+< Torches and lamps light
+> Luz de antorchas y faroles
+
+< Enhancement. Torches, flames and fire glow softly. In dark rooms, the lantern casts a smooth flickering light around Link, toward where he looks, instead of the hard cone.
+> Mejora. Las antorchas, las llamas y el fuego dan un brillo suave. En las salas oscuras, el farol da una luz que parpadea alrededor de Link, hacia donde mira, en vez del cono duro.
+
+< Light strength
+> Intensidad de la luz
+
+< With HD lights, how strong the glow of the flames is and how much they color what is around them. Less keeps the room closer to its own colors.
+> Con las luces HD, cuánto brillan las llamas y cuánto tiñen lo que las rodea. Menos deja la sala más cerca de sus propios colores.
+
+< Room ambience
+> Ambiente de las salas
+
+< Enhancement. With HD lights, the lit rooms are in a dim light: their torches glow, Link's lamp lights around him, and the more torches burn, the brighter the room. The dark rooms stay as the game has them.
+> Mejora. Con las luces HD, las salas iluminadas quedan en penumbra: brillan sus antorchas, el farol de Link alumbra a su alrededor y, cuantas más antorchas arden, más luz hay. Las salas oscuras se quedan como en el juego.
+
+< Cloud shadows
+> Sombras de las nubes
+
+< Enhancement. The shadows of big soft clouds drift with the wind over the overworld, but not under the trees of the Lost Woods. More clouds in the rain and in the Dark World.
+> Mejora. Las sombras de nubes grandes y suaves pasan con el viento por el mundo exterior, pero no bajo los árboles del Bosque Perdido. Hay más nubes cuando llueve y en el Mundo Oscuro.
+
+< Dark World miasma
+> Miasma del Mundo Oscuro
+
+< Enhancement. In the Dark World, a purple haze creeps over the ground, and dim sparks of dark magic drift up into the air.
+> Mejora. En el Mundo Oscuro, una bruma morada se arrastra por el suelo y unas chispas tenues de magia oscura suben por el aire.
+
+< Atmosphere
+> Atmósfera
+
+< Enhancement. Mist floats in the Lost Woods. Fine rain falls during the storm, and the Dark World looks colder.
+> Mejora. La niebla flota en el Bosque Perdido. Durante la tormenta cae una lluvia fina, y el Mundo Oscuro se ve más frío.
+
+< Soft shadows
+> Sombras suaves
+
+< Enhancement. Enemies and people that have no shadow of their own get a soft shadow on the ground under their feet.
+> Mejora. Los enemigos y las personas que no tienen sombra propia tienen una suave bajo los pies.
+
+< No sprite limit
+> Sin límite de sprites
+
+< Removes the console's limits of sprites. Objects no longer flicker or vanish when many are on screen at the same time. On by itself with a wide picture, which shows more enemies than the original.
+> Quita el límite de sprites de la consola. Los objetos ya no parpadean ni desaparecen cuando hay muchos a la vez en pantalla. Se activa solo con una imagen ancha, que muestra más enemigos que el original.
+
+< Music
+> Música
+
+< Plays the background music. Turn it off to keep only the sound effects while you play. The game itself is not changed, so music cues still happen silently.
+> Pone la música de fondo. Desactívala para jugar solo con los efectos de sonido. El juego no cambia: la música sigue su curso en silencio.
+
+< Sound effects
+> Efectos de sonido
+
+< Plays the sound effects, such as sword swings, menu sounds and enemy noises. Turn it off to keep only the music.
+> Pone los efectos de sonido, como los golpes de espada, los menús y los ruidos de los enemigos. Desactívalos para dejar solo la música.
+
+< Effects to the sides
+> Efectos a los lados
+
+< The game plays a sound at the side of the screen almost only in the speaker of that side. On headphones, a sword swing or an enemy there can seem faint. Softer keeps the side, but plays more in the other speaker. Off plays every effect in both speakers alike.
+> El juego pone los sonidos de un lado de la pantalla casi solo en el altavoz de ese lado. Con auriculares, un golpe de espada o un enemigo pueden oírse poco. Más suave conserva el lado, pero suena más en el otro altavoz. No pone todos los efectos igual en los dos.
+
+< Softer
+> Más suave
+
+< Volume
+> Volumen
+
+< How loud the whole sound plays, music and sound effects together.
+> El volumen de todo el sonido, música y efectos a la vez.
+
+< Music pack volume
+> Volumen del paquete de música
+
+< How loud a music pack plays beside the game's own sound. Turn it down if the pack covers the sword and the enemies. The music and sounds of other mods follow it too.
+> El volumen de un paquete de música respecto al sonido del juego. Bájalo si tapa la espada y los enemigos. La música y los sonidos de otros mods también lo siguen.
+
+< Sound quality
+> Calidad del sonido
+
+< How many sound samples are played per second. 32000 Hz is the Super Nintendo's own; 44100 Hz and 48000 Hz suit most sound cards. Taken at the next start.
+> Cuántas muestras de sonido se reproducen por segundo. 32000 Hz es la de la Super Nintendo; 44100 Hz y 48000 Hz van bien con casi todas las tarjetas de sonido. Se aplica en el próximo arranque.
+
+< Change buttons
+> Cambiar los botones
+
+< The keyboard key and the controller button of each Super Nintendo button. Also what opens the pause menu and what saves and quits at once (several held together), and what confirms and goes back in the menus only. Every connected controller uses the same buttons. In the menus the arrows, Enter, Escape, Q and E always work too.
+> La tecla y el botón del mando de cada botón de la Super Nintendo. También lo que abre el menú de pausa, lo que guarda y sale de golpe (varios a la vez) y lo que acepta y vuelve solo en los menús. Todos los mandos conectados usan los mismos botones. En los menús también funcionan siempre las flechas, Intro, Escape, Q y E.
+
+< Game speed
+> Velocidad del juego
+
+< Normal runs the game at the Super Nintendo speed. Two runs the whole game twice as fast all the time, with faster sound too. The turbo key still goes faster. Playing faster than the console means the achievements earned after it are not marked clean until the game file is opened again.
+> Normal lleva el juego a la velocidad de la Super Nintendo. Dos lleva todo el juego al doble de velocidad, sonido incluido. La tecla turbo va aún más rápido. Si juegas más rápido que la consola, los logros que consigas después no se marcan como limpios hasta que vuelvas a abrir la partida.
+
+< While the turbo key or button is held, the game runs faster, as set by Turbo speed. The key is the one left of the one key until you choose another under Change buttons, where a controller button can do it too. On a French keyboard, it is the square key under Escape. Holding it while a game file is played means the achievements earned after it are not marked clean until the game file is opened again.
+> Mientras se mantiene la tecla o el botón turbo, el juego va más rápido, según Velocidad turbo. Es la tecla a la izquierda del 1 hasta que elijas otra en Cambiar los botones, donde también puede serlo un botón del mando. Si la usas con una partida en curso, los logros que consigas después no se marcan como limpios hasta que vuelvas a abrir la partida.
+
+< Turbo speed
+> Velocidad turbo
+
+< How much faster the game runs while the turbo key is held. Two four or eight times the normal speed. The sound plays faster too like a fast forward.
+> Cuánto más rápido va el juego mientras se mantiene la tecla turbo: dos, cuatro u ocho veces la velocidad normal. El sonido también se acelera, como al pasar una cinta hacia delante.
+
+< Swap A/B and X/Y
+> Intercambiar A/B y X/Y
+
+< On your controller, A and B change places, and so do X and Y. Turn it on if they are the wrong way round, as they can be on a Nintendo or a Super Nintendo style controller.
+> En tu mando, A y B cambian de sitio, y también X e Y. Actívalo si están al revés, como puede pasar con un mando de Nintendo o de estilo Super Nintendo.
+
+< Stick moves Link
+> La palanca mueve a Link
+
+< A controller's left stick moves Link as the cross does. Off: only the cross moves him.
+> La palanca izquierda del mando mueve a Link igual que la cruceta. Desactivado, solo lo mueve la cruceta.
+
+< Stick dead zone
+> Zona muerta de la palanca
+
+< How far a stick must be pushed before it counts. More if Link moves on his own with a worn stick; less for a light touch.
+> Cuánto hay que mover la palanca para que cuente. Más, si Link se mueve solo porque la palanca está gastada; menos, para que responda al menor toque.
+
+< Controller in the background
+> Mando en segundo plano
+
+< The controller still plays while another window is in front: a chat, a guide or the program that streams your game. The keyboard and the mouse only play while the game's own window is in front.
+> El mando sigue funcionando aunque haya otra ventana delante: un chat, una guía o el programa con el que emites el juego. El teclado y el ratón solo funcionan con la ventana del juego delante.
+
+< Vibration
+> Vibración
+
+< The controller shakes when a mod asks for it, such as a fish biting. The game itself has no vibration.
+> El mando vibra cuando lo pide un mod, por ejemplo cuando pica un pez. El juego en sí no tiene vibración.
+
+< Autosave
+> Autoguardado
+
+< When you quit, the exact moment you are at is kept apart from your game files (a save state), and the next start resumes right there. Your game files themselves are only written when you save in the game. Resuming this way counts as a loaded state: the achievements earned after it are not marked clean until the game file is opened again from the file select.
+> Al salir, el momento exacto en el que estás se guarda aparte de tus partidas (un estado guardado), y el próximo arranque sigue justo ahí. Tus partidas solo se escriben cuando guardas en el juego. Seguir así cuenta como cargar un estado: los logros que consigas después no se marcan como limpios hasta que vuelvas a abrir la partida desde la lista.
+
+< Skip the intro
+> Saltar la introducción
+
+< Pressing a button during the opening story and the title sequence jumps straight to the file select screen instead of waiting.
+> Al pulsar un botón durante la historia inicial y el título, se pasa directamente a la elección de partida.
+
+< Dim flashes
+> Atenuar los destellos
+
+< Softens the bright full-screen flashes, such as lightning, as in the Virtual Console releases. Easier on the eyes.
+> Suaviza los destellos fuertes a toda pantalla, como los relámpagos, igual que en las versiones de la Consola Virtual. Cansa menos la vista.
+
+< Debug menu
+> Menú de depuración
+
+< Shows the Debug options under this page: the mod makers' tools, and the replays of bug reports, to watch or play again. Turning it off turns the debug mode off too. You do not need it to report a bug: use Mark this moment for bug report in the pause menu.
+> Muestra las opciones de depuración debajo de esta página: las herramientas de quienes hacen mods y las repeticiones de los informes de error, para verlas o jugarlas otra vez. Al desactivarlo también se quita el modo de depuración. No hace falta para informar de un error: usa Marcar este momento para informar de un error, en el menú de pausa.
+
+< Speed test
+> Prueba de velocidad
+
+< Plays three busy places of the game by itself for about two minutes, with each picture quality (Fast, Balanced, Beautiful), then with Beautiful in a wide picture, and tells how well this device runs each: which one to choose. Your game waits and comes back as it was. Nothing is sent anywhere.
+> Juega sola durante unos dos minutos tres sitios del juego con mucho movimiento, con cada calidad de imagen (Rápida, Equilibrada, Bonita) y luego con Bonita en una imagen ancha, y dice qué tal va cada una en este equipo y cuál elegir. Tu partida espera y vuelve como estaba. No se envía nada.
+
+< Benchmark
+> Prueba de rendimiento
+
+< Link follows a recorded walk by himself while this device draws as many pictures as it can. Tells the average and the lowest FPS, what each step of the picture and each mod takes, and which settings to change. Mods can bring their own. Your game waits and comes back as it was. Nothing is sent anywhere.
+> Link sigue solo un recorrido grabado mientras este equipo dibuja todas las imágenes que puede. Da los FPS medios y los mínimos, lo que cuestan cada paso de la imagen y cada mod, y qué ajustes cambiar. Los mods pueden traer las suyas. Tu partida espera y vuelve como estaba. No se envía nada.
+
+< Debug mode
+> Modo de depuración
+
+< The tools of the mod makers: the inspector over the game, live. Always on when the game is started from a mod's project in Visual Studio. While it is on, the achievements earned are not marked clean.
+> Las herramientas de quienes hacen mods: el inspector sobre el juego, en directo. Siempre activado si el juego se inicia desde un proyecto de mod en Visual Studio. Mientras está activado, los logros que consigas no se marcan como limpios.
+
+< Replay
+> Repetición
+
+< Opens a replay (.tfreplay), from a bug report or from this profile's own bug log: go to any moment of it, at any speed, and play on from there. Your saves are not touched.
+> Abre una repetición (.tfreplay) de un informe de error o del registro de errores de este perfil: ve a cualquier momento, a cualquier velocidad, y sigue jugando desde ahí. Tus partidas no se tocan.

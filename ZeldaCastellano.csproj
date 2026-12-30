@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Se compila contra las DLL de un Triforge instalado. Ver compilar.sh, o:
+    dotnet build -p:TriforgeDir=/ruta/de/Triforge/
+  -->
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>1.1.5</Version>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <PathMap>$(MSBuildProjectDirectory)/=/_/ZeldaCastellano/</PathMap>
+    <Deterministic>true</Deterministic>
+    <DebugType>none</DebugType>
+    <EnableSourceLink>false</EnableSourceLink>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Triforge.Api" HintPath="$(TriforgeDir)Triforge.Api.dll" Private="false" />
+    <Reference Include="MonoGame.Framework" HintPath="$(TriforgeDir)MonoGame.Framework.dll" Private="false" />
+    <Reference Include="Triforge.Presentation" HintPath="$(TriforgeDir)Triforge.Presentation.dll" Private="false" />
+    <None Include="CREDITS.txt;THIRD-PARTY-NOTICES.txt;LICENSE" CopyToOutputDirectory="PreserveNewest" />
+    <Using Include="Triforge.Api.Game" Alias="Game" />
+    <EmbeddedResource Include="Textos/*.txt" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

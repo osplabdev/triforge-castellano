@@ -1,0 +1,100 @@
+# Logros: identificador|nombre|descripción
+sword|Armado y listo|Consigue una espada.
+princess|Fuera de la mazmorra|Lleva a la princesa Zelda sana y salva al Santuario.
+master_sword|El azote del mal|Saca la Espada Maestra de su pedestal.
+agahnim|Cae el mago|Derrota a Agahnim en lo alto del Castillo de Hyrule.
+dark_world|El otro lado|Pisa el Mundo Oscuro.
+tempered|Forjada de nuevo|Haz que los herreros templen tu espada.
+golden_sword|Oro reluciente|Consigue la Espada Dorada.
+face_ganon|La batalla final|Enfréntate a Ganon en el fondo de la Pirámide.
+triforce|La Trifuerza|Derrota a Ganon y toca la Trifuerza.
+eastern|Colgante del Valor|Gana el colgante del Palacio del Este.
+desert|Colgante del Poder|Gana el colgante del Palacio del Desierto.
+hera|Colgante de la Sabiduría|Gana el colgante de la Torre de Hera.
+darkness|Cristal de la Oscuridad|Gana el cristal del Palacio de la Oscuridad.
+swamp|Cristal del Pantano|Gana el cristal del Palacio del Pantano.
+skull|Cristal del Bosque|Gana el cristal del Bosque de los Huesos.
+thieves|Cristal de los Ladrones|Gana el cristal de la Guarida de los Ladrones.
+ice|Cristal del Hielo|Gana el cristal del Palacio de Hielo.
+mire|Cristal del Lodazal|Gana el cristal del Pantano del Mal.
+turtle|Cristal de la Tortuga|Gana el cristal de la Roca Tortuga.
+pendants|Tres virtudes|Gana los tres colgantes.
+crystals|Siete doncellas|Libera a las siete doncellas de sus cristales.
+eastern_flawless|Intacto: los Caballeros Armos|Vence a los Caballeros Armos en el Palacio del Este sin que te hieran.
+desert_flawless|Intacto: los Lanmolas|Vence a los Lanmolas en el Palacio del Desierto sin que te hieran.
+hera_flawless|Intacto: Moldorm|Vence a Moldorm en la Torre de Hera sin que te hiera.
+darkness_flawless|Intacto: el Rey Helmasaurio|Vence al Rey Helmasaurio en el Palacio de la Oscuridad sin que te hiera.
+swamp_flawless|Intacto: Arrghus|Vence a Arrghus en el Palacio del Pantano sin que te hiera.
+skull_flawless|Intacto: Mothula|Vence a Mothula en el Bosque de los Huesos sin que te hiera.
+thieves_flawless|Intacto: Blind|Vence a Blind en la Guarida de los Ladrones sin que te hiera.
+ice_flawless|Intacto: Kholdstare|Vence a Kholdstare en el Palacio de Hielo sin que te hiera.
+mire_flawless|Intacto: Vitreous|Vence a Vitreous en el Pantano del Mal sin que te hiera.
+turtle_flawless|Intacto: Trinexx|Vence a Trinexx en la Roca Tortuga sin que te hiera.
+agahnim_flawless|Intacto: Agahnim|Derrota a Agahnim en el Castillo de Hyrule sin que te hiera.
+ganon_flawless|Intacto: Ganon|Derrota a Ganon sin que te hiera.
+bow|Arco y flecha|Consigue el arco.
+silver_arrows|Punta de plata|Consigue las flechas de plata.
+boomerang|Siempre vuelve|Consigue el bumerán.
+red_boomerang|Más rápido que antes|Consigue el bumerán mágico.
+hookshot|Enganchado|Consigue el gancho.
+mushroom|Ir a por setas|Encuentra la seta.
+powder|Una pizca de magia|Consigue los polvos mágicos.
+fire_rod|Jugar con fuego|Consigue la vara de fuego.
+ice_rod|Manos frías|Consigue la vara de hielo.
+bombos|Anillo de llamas|Consigue el medallón Bombos.
+ether|Señor de la tormenta|Consigue el medallón Éter.
+quake|Tiembla la tierra|Consigue el medallón Temblor.
+lamp|Hágase la luz|Consigue el farol.
+hammer|A martillazos|Consigue el martillo mágico.
+shovel|A cavar|Consigue la pala.
+flute|Una canción para el pájaro|Consigue la flauta.
+bird|A volar|Despierta al pájaro para que acuda a la flauta.
+bug_net|Cazabichos|Consigue la red cazabichos.
+book|Perdido en la traducción|Consigue el Libro de Mudora.
+somaria|Constructor de bloques|Consigue el bastón de Somaria.
+byrna|Protegido por la magia|Consigue el bastón de Byrna.
+cape|Ahora me ves...|Consigue la capa mágica.
+mirror|Espejito, espejito|Consigue el espejo mágico.
+power_glove|Buen agarre|Consigue el guante de poder.
+titans_mitt|Fuerza de titán|Consigue el guante de titán.
+boots|A toda prisa|Consigue las botas de Pegaso.
+flippers|Sigue nadando|Consigue las aletas de zora.
+moon_pearl|Tu verdadero ser|Consigue la Perla Lunar.
+fire_shield|A prueba de fuego|Consigue el escudo rojo.
+mirror_shield|Reflectante|Consigue el escudo espejo.
+blue_mail|Vestido de azul|Consigue la cota azul.
+red_mail|Verlo todo rojo|Consigue la cota roja.
+bottle|Bien envasado|Encuentra un frasco.
+four_bottles|Coleccionista de frascos|Ten los cuatro frascos.
+fairy_bottle|Un hada en un frasco|Atrapa un hada en un frasco.
+good_bee|La abeja buena|Atrapa la abeja dorada en un frasco.
+alchemist|Alquimista|Lleva a la vez una poción roja, una verde y una azul.
+ten_hearts|Gran corazón|Llega a diez corazones.
+twenty_hearts|Corazón de héroe|Llega a veinte corazones.
+half_magic|A mitad de precio|Reduce a la mitad la magia que gastan tus objetos.
+upgrade|Deseos concedidos|Lanza rupias suficientes a una gran hada para llevar más bombas o flechas.
+max_bombs|Experto en demoliciones|Lleva todas las bombas que permiten las hadas.
+max_arrows|Carcaj lleno|Lleva todas las flechas que permiten las hadas.
+rich|Forrado|Ten 999 rupias.
+inventory|Bien equipado|Llena cada hueco del menú de objetos con su mejor objeto.
+lost_woods|Perdido en el bosque|Entra en el Bosque Perdido.
+death_mountain|El camino de la montaña|Sube a la Montaña de la Muerte.
+desert_wanderer|Errante del desierto|Cruza el Desierto del Misterio.
+lake_hylia|Junto al lago|Llega al Lago Hylia.
+zora|El dominio de los zora|Encuentra la cascada donde vive el rey zora.
+pyramid|La Pirámide del Poder|Súbete a la Pirámide del Mundo Oscuro.
+bunny|Todo orejas|Conviértete en conejo en el Mundo Oscuro.
+game_over|No del todo muerto|Llega a la pantalla de fin de la partida.
+net_gain|Red de seguridad|Derrota a Agahnim en el Castillo de Hyrule sin usar la espada: devuélvele su magia con la red cazabichos.
+fowl_play|Juego de gallinas|Enfada a las gallinas y sobrevive a su venganza durante 30 segundos.
+make_a_wish|Pide un deseo|Lanza 100 rupias al Estanque de la Felicidad.
+spotless_courage|Valor impecable|Supera el Palacio del Este sin recibir un solo golpe.
+spotless_crystal|Cristal impecable|Supera una mazmorra del Mundo Oscuro sin recibir un solo golpe.
+quick_rescue|Rescate rápido|Lleva a la princesa Zelda al Santuario en menos de 20 minutos de juego.
+in_a_flash|Visto y no visto|Saca la Espada Maestra en menos de una hora de juego.
+speed_hero|Héroe veloz|Derrota a Ganon en menos de tres horas de juego.
+never_say_die|Nunca te rindas|Derrota a Ganon sin morir ni una vez en esta partida.
+three_hearts|Héroe de tres corazones|Derrota a Ganon con tres corazones como mucho.
+purist|Purista|Derrota a Ganon con la Espada Maestra sin templar.
+green_tunic|Túnica verde|Derrota a Ganon con la cota verde.
+purple_chest|El cofre morado|Haz que el cerrajero abra el cofre morado.

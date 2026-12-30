@@ -1,0 +1,24 @@
+TRADUCCIÓN AL CASTELLANO DE A LINK TO THE PAST - mod para Triforge
+
+El juego
+  The Legend of Zelda: A Link to the Past, su historia, sus personajes y sus diálogos son de Nintendo.
+  Los diálogos de este mod son una traducción de aficionados del texto inglés del juego. osplab no reclama ningún derecho sobre
+  ellos, y la licencia MIT del mod no los cubre.
+  El mod no contiene la ROM ni gráficos, música o datos del juego: cada jugador pone su copia.
+
+La traducción, el código y las imágenes
+  osplab (https://github.com/osplabdev). Código, sombreador e imágenes: licencia MIT.
+  Traducción y código hechos con la ayuda de Claude, el modelo de IA de Anthropic.
+  El rótulo del banner usa la letra Inter, de The Inter Project Authors (https://github.com/rsms/inter), SIL Open Font License 1.1.
+
+Los menús de Triforge
+  Los textos ingleses de los menús, las opciones, los logros y el lanzador son de Triforge, de Lejiww
+  (https://github.com/Lejiww/Triforge), licencia MIT.
+  es.po parte de la traducción oficial de Triforge al español, de Gabriel160805 (https://github.com/Gabriel160805), licencia MIT.
+  Encima van los textos propios de este mod.
+
+La base técnica
+  Triforge es una adaptación de zelda3, de snesrev y colaboradores (https://github.com/snesrev/zelda3), licencia MIT.
+  La numeración de los diálogos es la de su volcado de textos.
+
+Este mod es obra de aficionados. No lo ha hecho, aprobado ni patrocinado Nintendo, ni los autores de Triforge.

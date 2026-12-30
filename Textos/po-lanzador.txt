@@ -1,0 +1,1639 @@
+# Textos de la ventana del lanzador (es.po).
+
+< {0} file
+> {0} archivo
+
+< {0} files
+> {0} archivos
+
+< {0} game file
+> {0} partida
+
+< {0} game files
+> {0} partidas
+
+< {0} copy
+> {0} copia
+
+< {0} copies
+> {0} copias
+
+< {0} update
+> {0} actualización
+
+< {0} updates
+> {0} actualizaciones
+
+< {0} download
+> {0} descarga
+
+< {0} downloads
+> {0} descargas
+
+< {0} profile
+> {0} perfil
+
+< {0} profiles
+> {0} perfiles
+
+< {0} item
+> {0} elemento
+
+< {0} items
+> {0} elementos
+
+< Something went wrong.
+> Algo ha ido mal.
+
+< This mod is no longer there.
+> Este mod ya no está.
+
+< Jan
+> ene
+
+< Feb
+> feb
+
+< Mar
+> mar
+
+< Apr
+> abr
+
+< May
+> may
+
+< Jun
+> jun
+
+< Jul
+> jul
+
+< Aug
+> ago
+
+< Sep
+> sep
+
+< Oct
+> oct
+
+< Nov
+> nov
+
+< Dec
+> dic
+
+< today {0}
+> hoy a las {0}
+
+< yesterday {0}
+> ayer a las {0}
+
+< File {0}
+> Partida {0}
+
+< Not for this version of Triforge
+> No es para esta versión de Triforge
+
+< From the catalogue
+> Del catálogo
+
+< Comes with Triforge
+> Viene con Triforge
+
+< Added by you
+> Añadido por ti
+
+< The title screen
+> La pantalla de título
+
+< Water
+> Agua
+
+< A lit room
+> Una sala iluminada
+
+< Outdoors
+> Exteriores
+
+< The Dark World
+> El Mundo Oscuro
+
+< The map
+> El mapa
+
+< That did not work
+> No ha funcionado
+
+< Drop your ROM here
+> Suelta aquí tu ROM
+
+< .sfc or .smc
+> .sfc o .smc
+
+< Choose the file…
+> Elegir el archivo…
+
+< Reading your ROM…
+> Leyendo tu ROM…
+
+< Your copy of the game
+> Tu copia del juego
+
+< Add game data
+> Añadir datos del juego
+
+< Triforge plays
+> Triforge juega a
+
+< from your own copy of it. Choose the game data of “{0}”.
+> con tu propia copia. Elige los datos del juego de «{0}».
+
+< Triforge makes the game data from your own ROM of
+> Triforge crea los datos del juego con tu propia ROM de
+
+< or another ROM
+> u otra ROM
+
+< Already there: {0}
+> Ya está: {0}
+
+< ✓ Added: {0}
+> ✓ Añadido: {0}
+
+< This file is not a ROM of A Link to the Past.
+> Este archivo no es una ROM de A Link to the Past.
+
+< Which game?
+> ¿Qué juego?
+
+< Play
+> Jugar
+
+< Empty
+> Vacío
+
+< Project
+> Proyecto
+
+< empty game
+> juego vacío
+
+< Game
+> Juego
+
+< the real game ({0})
+> el juego real ({0})
+
+< Changed
+> Modificado
+
+< from {0}
+> de {0}
+
+< The Game Data Editor: every map of the game: the worlds, the dungeons, the houses, drawn as the game draws them.
+> El editor de datos del juego: todos los mapas, los mundos, las mazmorras y las casas, dibujados como los dibuja el juego.
+
+< Tools
+> Herramientas
+
+< Make a game of your own from A Link to the Past, without writing code.
+> Haz tu propio juego a partir de A Link to the Past, sin escribir código.
+
+< The GD Editor (Game Data Editor) changes the game itself: draw its maps, place its people, chests and enemies, write what they say and what happens.
+> El GD Editor (editor de datos del juego) cambia el propio juego: dibuja sus mapas, coloca a su gente, sus cofres y enemigos, y escribe lo que dicen y lo que pasa.
+
+< Start from an empty field, from the real game, or from a small example.
+> Empieza con un campo vacío, con el juego real o con un ejemplo pequeño.
+
+< Your game is a project of its own: your copy of the game stays as it is.
+> Tu juego es un proyecto aparte: tu copia del juego se queda como está.
+
+< Play it in any profile, and share it with other players.
+> Juégalo en cualquier perfil y compártelo con otros jugadores.
+
+< Open the GD Editor
+> Abrir el GD Editor
+
+< Your projects
+> Tus proyectos
+
+< No project yet.
+> Aún no hay ningún proyecto.
+
+< Open the GD Editor and choose “New project” to start one. It will be listed here.
+> Abre el GD Editor y elige «New project» para empezar uno. Aparecerá aquí.
+
+< Played by {0}
+> Lo usa {0}
+
+< In no profile
+> En ningún perfil
+
+< Find a game data
+> Buscar datos del juego
+
+< Find a game data…
+> Buscar datos del juego…
+
+< Original game data
+> Datos del juego original
+
+< Nothing by that name.
+> No hay nada con ese nombre.
+
+< Name
+> Nombre
+
+< Empty game
+> Juego vacío
+
+< The real game
+> El juego real
+
+< An example
+> Un ejemplo
+
+< My game
+> Mi juego
+
+< New project
+> Proyecto nuevo
+
+< Create and open
+> Crear y abrir
+
+< ✓ Made: {0}
+> ✓ Creado: {0}
+
+< English
+> Inglés
+
+< English (Europe)
+> Inglés (Europa)
+
+< Japanese
+> Japonés
+
+< French
+> Francés
+
+< French (Canada)
+> Francés (Canadá)
+
+< German
+> Alemán
+
+< Spanish
+> Español
+
+< Italian
+> Italiano
+
+< Dutch
+> Neerlandés
+
+< Swedish
+> Sueco
+
+< Russian
+> Ruso
+
+< Portuguese
+> Portugués
+
+< Polish
+> Polaco
+
+< Rename
+> Cambiar el nombre
+
+< Remove
+> Quitar
+
+< Version
+> Versión
+
+< Language
+> Idioma
+
+< Profiles
+> Perfiles
+
+< Added
+> Añadido
+
+< Size
+> Tamaño
+
+< Actions
+> Acciones
+
+< No game data yet.
+> Aún no hay datos del juego.
+
+< Add your ROM of A Link to the Past with the button above: Triforge needs it to play.
+> Añade tu ROM de A Link to the Past con el botón de arriba: Triforge la necesita para jugar.
+
+< A game someone made with the GD Editor (.tfgame), played with your own ROM
+> Un juego hecho con el GD Editor (.tfgame), que se juega con tu propia ROM
+
+< Game data
+> Datos del juego
+
+< Game data is the game itself as Triforge plays it, made from your own ROM of A Link to the Past. Each profile plays one.
+> Los datos del juego son el propio juego tal como lo usa Triforge, creados con tu ROM de A Link to the Past. Cada perfil usa unos.
+
+< Add a shared game…
+> Añadir un juego compartido…
+
+< + Add game data
+> + Añadir datos del juego
+
+< Reading the ROM
+> Leyendo la ROM
+
+< The world, the dungeons and the music
+> El mundo, las mazmorras y la música
+
+< The pictures and the text
+> Las imágenes y el texto
+
+< Loading data
+> Cargando datos
+
+< Welcome
+> Te damos la bienvenida
+
+< To play, choose your copy of
+> Para jugar, elige tu copia de
+
+< Choose another copy of
+> Elige otra copia de
+
+< Making the game data
+> Creando los datos del juego
+
+< Recognised
+> Reconocida
+
+< Ready to play
+> Todo listo para jugar
+
+< Let's go
+> Vamos allá
+
+< “{0}” has been added.
+> «{0}» se ha añadido.
+
+< Other versions of the game can be added at any time from
+> Puedes añadir otras versiones del juego cuando quieras desde
+
+< in the menu.
+> en el menú.
+
+< Each profile chooses which game data it plays, next to its
+> Cada perfil elige con qué datos juega, junto a su botón
+
+< button.
+> .
+
+< My mods
+> Mis mods
+
+< Browse
+> Explorar
+
+< Minimize
+> Minimizar
+
+< Maximize
+> Maximizar
+
+< Close
+> Cerrar
+
+< Pages
+> Páginas
+
+< Settings
+> Ajustes
+
+< Playing…
+> Jugando…
+
+< Triforge is not complete: install it again.
+> Triforge no está completo: instálalo otra vez.
+
+< Add your ROM to play.
+> Añade tu ROM para jugar.
+
+< No game file yet: a new adventure starts.
+> Aún no hay partidas: empieza una aventura nueva.
+
+< Last game: file {0} “
+> Última partida: archivo {0} «
+
+< See what is new
+> Ver las novedades
+
+< A Triforge made for this computer is available.
+> Hay un Triforge hecho para este ordenador.
+
+< Triforge {0} is available.
+> Triforge {0} está disponible.
+
+< Your software center (Discover, GNOME Software…) installs it: look for updates there.
+> Lo instala tu centro de software (Discover, GNOME Software…): busca allí las actualizaciones.
+
+< Update
+> Actualizar
+
+< Close the game first
+> Cierra antes el juego
+
+< Triforge cannot be updated while a game runs.
+> Triforge no se puede actualizar con un juego abierto.
+
+< Updating to Triforge {0}
+> Actualizando a Triforge {0}
+
+< Downloading…
+> Descargando…
+
+< Triforge was not updated
+> Triforge no se ha actualizado
+
+< Open the download page
+> Abrir la página de descargas
+
+< ✓ Triforge {0} is installed
+> ✓ Triforge {0} está instalado
+
+< There is a better Triforge for this computer
+> Hay un Triforge mejor para este ordenador
+
+< Triforge {0} is available
+> Triforge {0} está disponible
+
+< Later
+> Más tarde
+
+< Get it
+> Conseguirlo
+
+< Update now
+> Actualizar ahora
+
+< Your profiles, game files and mods stay as they are.
+> Tus perfiles, partidas y mods se quedan como están.
+
+< Your profiles' folder cannot be found.
+> No se encuentra la carpeta de tus perfiles.
+
+< Is the drive plugged in, or your cloud drive started? Nothing is lost: your profiles are still in that folder.
+> ¿Está conectado el disco o en marcha tu nube? No se ha perdido nada: tus perfiles siguen en esa carpeta.
+
+< Try again
+> Reintentar
+
+< Choose another folder…
+> Elegir otra carpeta…
+
+< Use this computer's folder
+> Usar la carpeta de este ordenador
+
+< No profile yet
+> Aún no hay perfiles
+
+< A profile holds its own mods, game files and options. Make one to play.
+> Un perfil tiene sus propios mods, partidas y opciones. Crea uno para jugar.
+
+< + New profile
+> + Perfil nuevo
+
+< Profile
+> Perfil
+
+< ▶ Selected
+> ▶ Elegido
+
+< News
+> Noticias
+
+< Reading the news…
+> Leyendo las noticias…
+
+< Older news
+> Noticias anteriores
+
+< No news for now.
+> No hay noticias por ahora.
+
+< See the project's page
+> Ver la página del proyecto
+
+< New profile
+> Perfil nuevo
+
+< Ready for another adventure?
+> ¿Listo para otra aventura?
+
+< Your profiles
+> Tus perfiles
+
+< New
+> Nuevo
+
+< Better
+> Mejorado
+
+< Fixed
+> Corregido
+
+< Read more
+> Leer más
+
+< Trial version
+> Versión de prueba
+
+< Good night
+> Buenas noches
+
+< Good morning
+> Buenos días
+
+< Good afternoon
+> Buenas tardes
+
+< Good evening
+> Buenas noches
+
+< Delete this profile
+> Eliminar este perfil
+
+< Play this profile
+> Jugar con este perfil
+
+< No notes yet.
+> Aún no hay notas.
+
+< No profile yet. A profile holds its own mods, game files and options: make one to play.
+> Aún no hay perfiles. Un perfil tiene sus propios mods, partidas y opciones: crea uno para jugar.
+
+< Import a profile
+> Importar un perfil
+
+< {0} still coming from your other computer.
+> {0} aún por llegar de tu otro ordenador.
+
+< One more profile is
+> Un perfil más está
+
+< + Add game data…
+> + Añadir datos del juego…
+
+< The game this profile plays, made from your ROM
+> El juego de este perfil, creado con tu ROM
+
+< Choose…
+> Elegir…
+
+< Last played
+> Última vez
+
+< No mod: the original game, as it was.
+> Sin mods: el juego original, tal como era.
+
+< Browse mods
+> Explorar mods
+
+< Will not load
+> No se cargará
+
+< + {0} more
+> + {0} más
+
+< Play this profile to get pictures of it.
+> Juega con este perfil para tener imágenes de él.
+
+< My notes
+> Mis notas
+
+< Anything you want to remember: where you are, what's next, a seed to try...
+> Lo que quieras recordar: dónde estás, qué viene después, una semilla que probar...
+
+< Game files
+> Partidas
+
+< ✓ Saved
+> ✓ Guardado
+
+< See all
+> Ver todo
+
+< Manage
+> Gestionar
+
+< Picture
+> Imagen
+
+< Backups
+> Copias de seguridad
+
+< None yet: play this profile.
+> Aún no hay ninguna: juega con este perfil.
+
+< Last copy {0}
+> Última copia: {0}
+
+< {0} kept
+> {0} guardadas
+
+< No copy yet.
+> Aún no hay copias.
+
+< Bring one back
+> Recuperar una
+
+< Its page
+> Su página
+
+< Remove from this profile
+> Quitar de este perfil
+
+< by {0}
+> de {0}
+
+< No update is offered for it. Install its last version from its page to follow updates again.
+> No se le ofrecen actualizaciones. Instala su última versión desde su página para volver a recibirlas.
+
+< Kept at {0}
+> Se queda en la {0}
+
+< Update available: {0}
+> Actualización disponible: {0}
+
+< What is new
+> Novedades
+
+< Turn on
+> Activar
+
+< Turn off (it stays in the profile)
+> Desactivar (sigue en el perfil)
+
+< None by that name.
+> No hay ninguno con ese nombre.
+
+< No mod in this profile.
+> No hay mods en este perfil.
+
+< It plays the original game, as it was. Find mods in Browse, or install one you already have from My mods.
+> Juega al original, tal como era. Busca mods en Explorar o instala uno que ya tengas desde Mis mods.
+
+< {0} Look for an update, or turn {1} off.
+> {0} Busca una actualización o desactiva {1}.
+
+< {0} was made for another version of Triforge and will not load.
+> {0} se hizo para otra versión de Triforge y no se cargará.
+
+< {0} mods were made for another version of Triforge and will not load.
+> {0} mods se hicieron para otra versión de Triforge y no se cargarán.
+
+< Search this profile's mods
+> Buscar en los mods de este perfil
+
+< Search this profile's mods…
+> Buscar en los mods de este perfil…
+
+< + Add mods
+> + Añadir mods
+
+< Update all ({0})
+> Actualizar todo ({0})
+
+< Open the folder
+> Abrir la carpeta
+
+< Show in Files
+> Mostrar en Archivos
+
+< ⏱ {0} played
+> ⏱ {0} de juego
+
+< Last played {0}
+> Última vez: {0}
+
+< Never played
+> Sin jugar
+
+< {0} / {1} achievements
+> {0} / {1} logros
+
+< Duplicate
+> Duplicar
+
+< Share…
+> Compartir…
+
+< Export the game files…
+> Exportar las partidas…
+
+< Import game files…
+> Importar partidas…
+
+< Play it from Steam…
+> Jugar desde Steam…
+
+< Delete this profile…
+> Eliminar este perfil…
+
+< This profile
+> Este perfil
+
+< Back up
+> Hacer una copia
+
+< More
+> Más
+
+< Overview
+> Resumen
+
+< Game options
+> Opciones del juego
+
+< Reading the achievements…
+> Leyendo los logros…
+
+< No achievement yet.
+> Aún no hay logros.
+
+< The game lists them the first time this profile is played: press Play, then come back.
+> El juego los anota la primera vez que se juega con este perfil: pulsa Jugar y vuelve.
+
+< A secret, until it is earned.
+> Un secreto, hasta que se consiga.
+
+< To earn
+> Por conseguir
+
+< {0} of {1}
+> {0} de {1}
+
+< ★ earned without save states or turbo
+> ★ conseguido sin estados guardados ni turbo
+
+< The original game
+> El juego original
+
+< Search my mods
+> Buscar en mis mods
+
+< Search…
+> Buscar…
+
+< + Add a .tfmod
+> + Añadir un .tfmod
+
+< Reading the mods…
+> Leyendo los mods…
+
+< Updates
+> Actualizaciones
+
+< Built here
+> Compilado aquí
+
+< Install…
+> Instalar…
+
+< No mod yet.
+> Aún no hay mods.
+
+< Find mods in Browse. If you already have a .tfmod file, add it with “Add a .tfmod” or drop it on this window.
+> Busca mods en Explorar. Si ya tienes un archivo .tfmod, añádelo con «Añadir un .tfmod» o suéltalo en esta ventana.
+
+< Reading the mod…
+> Leyendo el mod…
+
+< This mod
+> Este mod
+
+< Back to {0}
+> Volver a {0}
+
+< (installed with it)
+> (se instala con él)
+
+< (not in the catalogue)
+> (no está en el catálogo)
+
+< No other mod
+> Ningún otro mod
+
+< About
+> Acerca de
+
+< Needs
+> Necesita
+
+< Author
+> Autor
+
+< License
+> Licencia
+
+< Website
+> Página web
+
+< Source
+> Código
+
+< Comes from
+> Viene de
+
+< The catalogue
+> El catálogo
+
+< A mod is a program. The catalogue lists what authors publish; it does not check their code. Install mods from people you trust.
+> Un mod es un programa. El catálogo muestra lo que publican los autores; no revisa su código. Instala mods de gente en la que confíes.
+
+< Remove from the library…
+> Quitar de la biblioteca…
+
+< In your library
+> En tu biblioteca
+
+< Not in the catalogue
+> No está en el catálogo
+
+< Install {0}…
+> Instalar {0}…
+
+< What is new in {0}
+> Novedades de la {0}
+
+< This mod was built on this computer: it has no package, so there is nothing more to show.
+> Este mod se compiló en este ordenador: no tiene paquete, así que no hay nada más que mostrar.
+
+< Installing an older version keeps a profile at that version: useful to join a multiplayer game that plays it.
+> Al instalar una versión anterior, el perfil se queda en ella: sirve para unirse a una partida multijugador que la use.
+
+< No notes about its versions.
+> No hay notas sobre sus versiones.
+
+< {0} {1} was made for another version of Triforge and will not load.{2}
+> {0} {1} se hizo para otra versión de Triforge y no se cargará.{2}
+
+< Look for another version in the Versions tab.
+> Busca otra versión en la pestaña Versiones.
+
+< Picture {0}, bigger
+> Imagen {0}, más grande
+
+< No pictures.
+> Sin imágenes.
+
+< Versions{0}
+> Versiones{0}
+
+< Ways to play
+> Formas de jugar
+
+< World and dungeons
+> Mundo y mazmorras
+
+< Items and menus
+> Objetos y menús
+
+< Graphics
+> Gráficos
+
+< Music and sound
+> Música y sonido
+
+< Comfort
+> Comodidad
+
+< Languages
+> Idiomas
+
+< Latest
+> Más recientes
+
+< Most downloaded
+> Más descargados
+
+< A to Z
+> De la A a la Z
+
+< Installed
+> Instalados
+
+< Update available
+> Actualización disponible
+
+< Mods published by their authors. A mod is a program: install mods from people you trust.
+> Mods publicados por sus autores. Un mod es un programa: instala mods de gente en la que confíes.
+
+< Reading the catalogue…
+> Leyendo el catálogo…
+
+< Reading…
+> Leyendo…
+
+< The catalogue cannot be read.
+> No se puede leer el catálogo.
+
+< The catalogue could not be reached.
+> No se ha podido llegar al catálogo.
+
+< Check your internet connection, then try again. The mods you already have still work, and a .tfmod file can be added from My mods.
+> Comprueba la conexión a internet y vuelve a intentarlo. Los mods que ya tienes siguen funcionando, y puedes añadir un archivo .tfmod desde Mis mods.
+
+< Search the catalogue
+> Buscar en el catálogo
+
+< Refresh
+> Actualizar la lista
+
+< The catalogue could not be reached: this is the list as it was last read.
+> No se ha podido llegar al catálogo: esta es la lista de la última vez.
+
+< No mod in the catalogue yet.
+> Aún no hay mods en el catálogo.
+
+< Mods appear here when their authors publish them. If you have a .tfmod file, add it from My mods.
+> Los mods aparecen aquí cuando los publican sus autores. Si tienes un archivo .tfmod, añádelo desde Mis mods.
+
+< Publish a mod
+> Publicar un mod
+
+< Order
+> Orden
+
+< Kinds of mods
+> Tipos de mods
+
+< None by that name. Try another word, or choose “All”.
+> No hay ninguno con ese nombre. Prueba otra palabra o elige «Todos».
+
+< Playing
+> En partida
+
+< The launcher
+> El lanzador
+
+< The launcher, and the menus Triforge adds to the game.
+> El lanzador y los menús que Triforge añade al juego.
+
+< Yours is not there? Any player can add it.
+> ¿No está el tuyo? Cualquier jugador puede añadirlo.
+
+< Your profiles' folder
+> La carpeta de tus perfiles
+
+< Another folder
+> Otra carpeta
+
+< The same one of your cloud drive on each of your computers, and your profiles follow you.
+> Elige la misma carpeta de tu nube en todos tus ordenadores y tus perfiles irán contigo.
+
+< Removed profiles and mods
+> Perfiles y mods quitados
+
+< Delete for good…
+> Eliminar del todo…
+
+< Guides
+> Guías
+
+< Project page
+> Página del proyecto
+
+< The guides and the project page open in your browser.
+> Las guías y la página del proyecto se abren en el navegador.
+
+< While playing
+> Mientras juegas
+
+< Hide the launcher
+> Ocultar el lanzador
+
+< Keep it open
+> Dejarlo abierto
+
+< Close it
+> Cerrarlo
+
+< Back up before each game
+> Hacer una copia antes de cada partida
+
+< Backups kept per profile
+> Copias que se guardan por perfil
+
+< Opens on
+> Se abre en
+
+< Last profile
+> El último perfil
+
+< Reduce motion
+> Menos movimiento
+
+< No animation in the launcher.
+> Sin animaciones en el lanzador.
+
+< From the file you added.
+> Del archivo que añadiste.
+
+< A folder you chose
+> Una carpeta elegida por ti
+
+< On this computer
+> En este ordenador
+
+< Back on this computer only
+> Volver a solo este ordenador
+
+< Bring them back…
+> Recuperarlos…
+
+< None
+> Nada
+
+< No newer version announced.
+> No hay ninguna versión más nueva.
+
+< Other licenses
+> Otras licencias
+
+< Touch screen
+> Pantalla táctil
+
+< Video
+> Vídeo
+
+< HD effects
+> Efectos HD
+
+< Controls
+> Controles
+
+< System
+> Sistema
+
+< New games
+> Partidas nuevas
+
+< Reading the game's options…
+> Leyendo las opciones del juego…
+
+< {0}: previous choice
+> {0}: opción anterior
+
+< {0}: next choice
+> {0}: opción siguiente
+
+< Not the original game's
+> No es lo del juego original
+
+< next start
+> próximo arranque
+
+< Takes effect when the game restarts.
+> Se aplica cuando el juego vuelve a arrancar.
+
+< For new game files.
+> Para las partidas nuevas.
+
+< Back to the original game's
+> Volver a lo del juego original
+
+< Updating the mods
+> Actualizando los mods
+
+< Updated, with problems
+> Actualizados, con problemas
+
+< The mods could not be updated
+> No se han podido actualizar los mods
+
+< ✓ Updated: {0}
+> ✓ Actualizados: {0}
+
+< Opening the GD Editor…
+> Abriendo el GD Editor…
+
+< Not shown
+> No se muestra
+
+< Its author wrote nothing about it.
+> Su autor no ha escrito nada sobre él.
+
+< Update to {0}
+> Actualizar a la {0}
+
+< No game data yet
+> Aún no hay datos del juego
+
+< Add your ROM of A Link to the Past first (Game data).
+> Añade antes tu ROM de A Link to the Past (Datos del juego).
+
+< Tool
+> Herramienta
+
+< Add your ROM first
+> Añade antes tu ROM
+
+< Not added
+> No añadido
+
+< “{0}” is added
+> «{0}» se ha añadido
+
+< Play it in this profile? (It can be chosen in any profile, as its game data.)
+> ¿Jugarlo en este perfil? (Se puede elegir en cualquiera, como sus datos del juego.)
+
+< Not now
+> Ahora no
+
+< Play it here
+> Jugarlo aquí
+
+< Rename this game data
+> Cambiar el nombre de estos datos
+
+< {0} will ask for game data before playing.
+> {0} pedirá datos del juego antes de jugar.
+
+< Remove “{0}”?
+> ¿Quitar «{0}»?
+
+< It can be added again from its ROM.{0}
+> Se puede volver a añadir desde su ROM.{0}
+
+< {0} {1} will not load
+> {0} {1} no se cargará
+
+< Install anyway
+> Instalar de todos modos
+
+< {0} {1} was made for another version of Triforge and will not load.
+> {0} {1} se hizo para otra versión de Triforge y no se cargará.
+
+< {0} Without them {1} may not work. If you have their .tfmod files, add them from My mods.
+> {0} Sin ellos, puede que {1} no funcione. Si tienes sus archivos .tfmod, añádelos desde Mis mods.
+
+< Install all
+> Instalar todo
+
+< They are downloaded and installed with it.
+> Se descargan e instalan con él.
+
+< Downloading {0}
+> Descargando {0}
+
+< Not installed
+> No instalado
+
+< Already in it
+> Ya está en él
+
+< Update {0} → {1}
+> Actualizar {0} → {1}
+
+< Replaces {0}
+> Sustituye a la {0}
+
+< Off: turned on
+> Desactivado: se activa
+
+< Install {0} {1}
+> Instalar {0} {1}
+
+< In which profiles? They will stay at {0} until you install another version.
+> ¿En qué perfiles? Se quedarán en la {0} hasta que instales otra versión.
+
+< In which profiles?
+> ¿En qué perfiles?
+
+< Install
+> Instalar
+
+< A new profile
+> Un perfil nuevo
+
+< Install in {0}
+> Instalar en {0}
+
+< Choose a profile
+> Elige un perfil
+
+< Installing {0}…
+> Instalando {0}…
+
+< ✓ {0} installed in {1}
+> ✓ {0} instalado en {1}
+
+< Remove {0} from the library?
+> ¿Quitar {0} de la biblioteca?
+
+< The profiles that have it keep it.
+> Los perfiles que lo tienen lo conservan.
+
+< Updating the mod
+> Actualizando el mod
+
+< Updated
+> Actualizado
+
+< {0}: back to the original game's?
+> {0}: ¿volver a lo del juego original?
+
+< Every option of this page goes back to the original game's.
+> Todas las opciones de esta página vuelven a estar como en el juego original.
+
+< Reset
+> Restablecer
+
+< A mod will not load
+> Un mod no se cargará
+
+< Some mods will not load
+> Algunos mods no se cargarán
+
+< Look for an update among the profile's mods.
+> Busca una actualización entre los mods del perfil.
+
+< Create
+> Crear
+
+< Not from the catalogue
+> No es del catálogo
+
+< Import “{0}”?
+> ¿Importar «{0}»?
+
+< Import
+> Importar
+
+< Profile imported
+> Perfil importado
+
+< Rename the profile
+> Cambiar el nombre del perfil
+
+< Profile copied
+> Perfil copiado
+
+< Shared as {0}
+> Compartido como {0}
+
+< Copy
+> Copiar
+
+< Play it from Steam
+> Jugar desde Steam
+
+< The game starts on “{0}” at once, without this window. When you close it, you are back in Steam.
+> El juego arranca directamente en «{0}», sin esta ventana. Al cerrarlo, vuelves a Steam.
+
+< 1. In Steam, press “Add a game”, “Add a non-Steam game”, “Browse”, and choose this file:
+> 1. En Steam, pulsa «Añadir un juego», «Añadir un juego que no es de Steam», «Examinar» y elige este archivo:
+
+< ✓ File copied
+> ✓ Archivo copiado
+
+< 1. In your applications' menu, right-click Triforge and choose “Add to Steam”.
+> 1. En el menú de aplicaciones, haz clic derecho en Triforge y elige «Añadir a Steam».
+
+< 2. In Steam, right-click it, choose “Properties”, and paste this in its launch options:
+> 2. En Steam, haz clic derecho en él, elige «Propiedades» y pega esto en sus parámetros de lanzamiento:
+
+< 2. In Steam, right-click it, choose “Properties”, and paste this at the end of its launch options:
+> 2. En Steam, haz clic derecho en él, elige «Propiedades» y pega esto al final de sus parámetros de lanzamiento:
+
+< ✓ Launch options copied
+> ✓ Parámetros de lanzamiento copiados
+
+< It could not be copied.
+> No se ha podido copiar.
+
+< Delete "{0}"?
+> ¿Eliminar «{0}»?
+
+< Its mods, game files, settings and notes go with it.
+> También se van sus mods, partidas, ajustes y notas.
+
+< It goes away on your other computers too.
+> También desaparece de tus otros ordenadores.
+
+< Profile deleted
+> Perfil eliminado
+
+< Choose
+> Elegir
+
+< Not there yet
+> Aún no está
+
+< Use this computer's folder?
+> ¿Usar la carpeta de este ordenador?
+
+< Use it
+> Usarla
+
+< Delete them for good?
+> ¿Eliminarlos del todo?
+
+< Delete for good
+> Eliminar del todo
+
+< {0} ({1}). This cannot be undone.
+> {0} ({1}). No se puede deshacer.
+
+< Deleted
+> Eliminado
+
+< Remove {0}?
+> ¿Quitar {0}?
+
+< It leaves this profile.
+> Deja de estar en este perfil.
+
+< Copy made
+> Copia hecha
+
+< Bring a copy back
+> Recuperar una copia
+
+< It takes the place of the current game files.
+> Sustituye a las partidas actuales.
+
+< Bring it back
+> Recuperarla
+
+< Copy brought back
+> Copia recuperada
+
+< Exported as {0}
+> Exportado como {0}
+
+< Import game files?
+> ¿Importar partidas?
+
+< They take the place of the current game files.
+> Sustituyen a las partidas actuales.
+
+< Choose the file
+> Elegir el archivo
+
+< Game files imported
+> Partidas importadas
+
+< Add {0} {1}?
+> ¿Añadir {0} {1}?
+
+< Add it
+> Añadirlo
+
+< This mod does not come from the catalogue. A mod is a program: only add mods from people you trust.
+> Este mod no viene del catálogo. Un mod es un programa: añade solo mods de gente en la que confíes.
+
+< ✓ Added:
+> ✓ Añadido:
+
+< Some files could not be added
+> Algunos archivos no se han podido añadir
+
+< Files
+> Archivos
+
+< {0}: this file is too big to be a mod.
+> {0}: este archivo es demasiado grande para ser un mod.
+
+< {0} is too big.
+> {0} es demasiado grande.
+
+< Adding {0}… {1}%
+> Añadiendo {0}… {1}%
+
+< No profile opens {0}
+> Ningún perfil abre {0}
+
+< None of your profiles has a mod for this kind of file. Add the mod it was made for to a profile, then open the file again.
+> Ninguno de tus perfiles tiene un mod para este tipo de archivo. Añade a un perfil el mod para el que se hizo y vuelve a abrirlo.
+
+< Given to the game: {0}
+> Pasado al juego: {0}
+
+< The profile being played does not open {0}
+> El perfil en uso no abre {0}
+
+< Close the game, then open the file again with {0}.
+> Cierra el juego y vuelve a abrir el archivo con {0}.
+
+< The game starts{0} and shows {1}.
+> El juego arranca{0} y muestra {1}.
+
+< Open {0}?
+> ¿Abrir {0}?
+
+< {0} With which profile?
+> {0} ¿Con qué perfil?
+
+< The game did not start
+> El juego no ha arrancado
+
+< The game stopped on an error
+> El juego se ha parado por un error
+
+< Copy the report
+> Copiar el informe
+
+< Sorry about that. A report was written in the folder of the profile “{0}” ({1}): what happened, your system and the mods that were on. Sent with a few words on what you were doing, on Triforge's Discord or its GitHub page, it helps to correct the error.
+> Lo sentimos. Se ha escrito un informe en la carpeta del perfil «{0}» ({1}): lo que ha pasado, tu sistema y los mods activos. Si lo envías con unas palabras sobre lo que hacías, al Discord de Triforge o a su página de GitHub, ayudará a corregir el error.
+
+< The report
+> El informe
+
+< ✓ Report copied
+> ✓ Informe copiado
+
+< It could not be copied: the file is in the folder of the profile.
+> No se ha podido copiar: el archivo está en la carpeta del perfil.
+
+< Putting it in place… Triforge opens again by itself.
+> Poniéndolo en su sitio… Triforge se vuelve a abrir solo.
+
+< Reading your profiles…
+> Leyendo tus perfiles…
+
+< Getting the pictures ready…
+> Preparando las imágenes…
+
+< {0} played
+> {0} de juego
+
+< {0} of {1} achievements
+> {0} de {1} logros
+
+< Play {0}
+> Jugar a {0}
+
+< All the profiles ({0})
+> Todos los perfiles ({0})
+
+< last played {0}
+> última vez: {0}
+
+< never played
+> sin jugar
+
+< More for this profile
+> Más sobre este perfil
+
+< The game
+> El juego
+
+< Choose the game it plays
+> Elegir a qué juego juega
+
+< {0} on
+> {0} activados
+
+< {0} off
+> {0} desactivados
+
+< None: the original game
+> Ninguno: el juego original
+
+< One will not load
+> Uno no se cargará
+
+< The catalogue could not be read.
+> No se ha podido leer el catálogo.
+
+< The catalogue is made for a newer Triforge: update Triforge to browse it.
+> El catálogo es para un Triforge más nuevo: actualiza Triforge para verlo.
+
+< There is no profile called “{0}”.
+> No hay ningún perfil que se llame «{0}».
+
+< This game data is no longer there.
+> Estos datos del juego ya no están.
+
+< This game data could not be read.
+> No se han podido leer estos datos del juego.
+
+< The game data of your ROM could not be made.
+> No se han podido crear los datos del juego con tu ROM.
+
+< This file is empty: it holds no game.
+> Este archivo está vacío: no contiene ningún juego.
+
+< This ROM is not one Triforge knows. It needs an unmodified A Link to the Past: {0}.
+> Triforge no conoce esta ROM. Necesita un A Link to the Past sin modificar: {0}.
+
+< This is A Link to the Past ({0}). Triforge cannot play this version yet: choose {1}.
+> Esto es A Link to the Past ({0}). Triforge aún no puede usar esta versión: elige {1}.
+
+< The game's data could not be made from this ROM:
+> No se han podido crear los datos del juego con esta ROM:
+
+< The game's files are missing. Install Triforge again.
+> Faltan archivos del juego. Instala Triforge otra vez.
+
+< The GD Editor is missing. Install Triforge again.
+> Falta el GD Editor. Instala Triforge otra vez.
+
+< Choose this profile's ROM first.
+> Elige antes la ROM de este perfil.
+
+< The game could not start.
+> El juego no ha podido arrancar.
+
+< There is no translation in this file.
+> No hay ninguna traducción en este archivo.
+
+< This mod is not in the library.
+> Este mod no está en la biblioteca.
+
+< {0} {1} could not be installed: the game stopped before it was done. The profile keeps what it had.
+> {0} {1} no se ha podido instalar: el juego se paró antes de terminar. El perfil conserva lo que tenía.
+
+< The mods could not be installed: the game stopped before it was done.
+> No se han podido instalar los mods: el juego se paró antes de terminar.
+
+< This file is no longer there.
+> Este archivo ya no está.
+
+< There is not enough room on the disk: about 1 GB is needed.
+> No hay sitio suficiente en el disco: hace falta 1 GB más o menos.
+
+< Your A Link to the Past ROM
+> Tu ROM de A Link to the Past
+
+< SNES ROM
+> ROM de SNES
+
+< Triforge game
+> Juego de Triforge
+
+< Choose a folder for your profiles
+> Elige una carpeta para tus perfiles
+
+< Share the profile (its mods and settings, no game file)
+> Compartir el perfil (sus mods y ajustes, sin partidas)
+
+< Triforge profile
+> Perfil de Triforge
+
+< Add mods to the library
+> Añadir mods a la biblioteca
+
+< Triforge mod
+> Mod de Triforge
+
+< Export the game files
+> Exportar las partidas
+
+< Import game files
+> Importar partidas
+
+< Something went wrong. Nothing was changed.
+> Algo ha ido mal. No se ha cambiado nada.
+
+< This file is not one that can be added here.
+> Este archivo no se puede añadir aquí.
+
+< This profile is no longer there.
+> Este perfil ya no está.
+
+< Close the game before changing its files.
+> Cierra el juego antes de cambiar sus archivos.
+
+< This ROM is no longer there.
+> Esta ROM ya no está.
+
+< Triforge is up to date.
+> Triforge está al día.
+
+< Close the game first.
+> Cierra antes el juego.
+
+< This profile has no game file yet.
+> Este perfil aún no tiene partidas.
+
+< This file could not be read.
+> No se ha podido leer este archivo.
+
+< The game is running already.
+> El juego ya está en marcha.
+
+< There is no newer version of this mod.
+> No hay ninguna versión más nueva de este mod.

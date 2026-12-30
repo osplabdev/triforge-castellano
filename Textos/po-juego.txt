@@ -1,0 +1,202 @@
+# Textos del juego que solo cambian con el idioma de Triforge (es.po), no desde el mod.
+
+< Play near water (a lake, a river, the sea) and its picture appears here.
+> Juega cerca del agua (un lago, un río, el mar) y su imagen aparecerá aquí.
+
+< Go into a room lit by torches and its picture appears here.
+> Entra en una sala iluminada por antorchas y su imagen aparecerá aquí.
+
+< Play outdoors in the Light World and its picture appears here.
+> Juega al aire libre en el Mundo de la Luz y su imagen aparecerá aquí.
+
+< Play outdoors in the Dark World and its picture appears here.
+> Juega al aire libre en el Mundo Oscuro y su imagen aparecerá aquí.
+
+< Open the world map (X) and its picture appears here.
+> Abre el mapa del mundo (X) y su imagen aparecerá aquí.
+
+< Another version of the game
+> Otra versión del juego
+
+< Where to?
+> ¿Adónde?
+
+< Several places share this door
+> Varios lugares comparten esta puerta
+
+< One input.
+> Un botón.
+
+< Two to four inputs, held together.
+> De dos a cuatro botones a la vez.
+
+< One input, or up to four held together.
+> Un botón, o hasta cuatro a la vez.
+
+< All on the keyboard, or all on a controller.
+> Todos en el teclado o todos en un mando.
+
+< The hero as in the original game.
+> El héroe como en el juego original.
+
+< Press Start
+> Pulsa Start
+
+< Graphics card
+> Tarjeta gráfica
+
+< none
+> ninguno
+
+< Pause
+> Pausa
+
+< Undo
+> Deshacer
+
+< Hide
+> Ocultar
+
+< Speed
+> Velocidad
+
+< Going there...
+> Yendo hasta allí...
+
+< Zoom in
+> Acercar
+
+< Zoom out
+> Alejar
+
+< Whole map
+> Todo el mapa
+
+< Quit to desktop
+> Salir al escritorio
+
+< Quit to desktop?
+> ¿Salir al escritorio?
+
+< Move the buttons
+> Mover los botones
+
+< Version {0}   •   by {1}
+> Versión {0}   •   de {1}
+
+< Version {0}   •   by {1}   •   id {2}
+> Versión {0}   •   de {1}   •   id {2}
+
+< Running
+> En marcha
+
+< Cannot run
+> No puede funcionar
+
+< This mod has no screen of its own.
+> Este mod no tiene pantalla propia.
+
+< Screens
+> Pantallas
+
+< SETTINGS
+> AJUSTES
+
+< No settings: this mod works as it is, there is nothing to set.
+> Sin ajustes: este mod funciona tal cual, no hay nada que cambiar.
+
+< Its settings show once it can run.
+> Sus ajustes salen cuando puede funcionar.
+
+< ABOUT
+> ACERCA DE
+
+< Tags
+> Etiquetas
+
+< Modding API
+> API de mods
+
+< What changed
+> Novedades
+
+< Bug log
+> Registro de errores
+
+< Keeps what happens as you play, in this profile's folder, so that a moment you mark as a bug can be reported with all it takes to find it. Nothing is sent by itself. Turn it off if the game is slow on this device.
+> Guarda en la carpeta de este perfil lo que pasa mientras juegas, para que un momento que marques como error lleve todo lo necesario para encontrarlo. Nada se envía solo. Desactívalo si el juego va lento en este equipo.
+
+< Quit to the launcher
+> Salir al lanzador
+
+< Quit to the launcher?
+> ¿Salir al lanzador?
+
+< This game file
+> Esta partida
+
+< Items and buttons
+> Objetos y botones
+
+< The world
+> El mundo
+
+< On the screen
+> En pantalla
+
+< The screen
+> La pantalla
+
+< How much you see
+> Cuánto se ve
+
+< The picture
+> La imagen
+
+< The HUD and the menus
+> El marcador y los menús
+
+< Counters
+> Contadores
+
+< Light and sky
+> Luz y cielo
+
+< Sound
+> Sonido
+
+< Quality
+> Calidad
+
+< This device
+> Este equipo
+
+< Debug
+> Depuración
+
+< USA
+> EE. UU.
+
+< Japan 1.0
+> Japón 1.0
+
+< Japan 1.1
+> Japón 1.1
+
+< Japan 1.2
+> Japón 1.2
+
+< Europe
+> Europa
+
+< France
+> Francia
+
+< Germany
+> Alemania
+
+< Canada
+> Canadá
+
+< Choose a line, then press the new key or button. An input another button had moves to it.
+> Elige una línea y pulsa la tecla o el botón nuevos. Si los tenía otro botón, pasan a este.

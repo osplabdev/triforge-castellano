@@ -1,0 +1,478 @@
+# Textos nuevos de Triforge 1.11.0 que su español oficial (Languages/es.po) aún no trae.
+
+< {0} patch
+> {0} parche
+
+< {0} patches
+> {0} parches
+
+< A file on this TV…
+> Un archivo de esta TV…
+
+< On your phone or your computer, on the same Wi-Fi, open this address (or point the phone’s camera at the square):
+> En tu móvil o tu ordenador, con la misma wifi, abre esta dirección (o apunta al cuadrado con la cámara del móvil):
+
+< On your phone or your computer, on the same Wi-Fi, open this address:
+> En tu móvil o tu ordenador, con la misma wifi, abre esta dirección:
+
+< Write this code there:
+> Escribe allí este código:
+
+< Choose your file there: it comes to this TV.
+> Elige allí tu archivo: llegará a esta TV.
+
+< Waiting for your file…
+> Esperando tu archivo…
+
+< Receiving “{0}”…
+> Recibiendo «{0}»…
+
+< .ips, .ups, .bps, .zip, .rar, .7z
+> .ips, .ups, .bps, .zip, .rar, .7z
+
+< Or a patch for one of your games: a translation, other pictures, other maps
+> O un parche para uno de tus juegos: una traducción, otros gráficos, otros mapas
+
+< Which patch?
+> ¿Qué parche?
+
+< There are several patches in this file.
+> Este archivo contiene varios parches.
+
+< Put it on
+> Ponerlo en
+
+< Your ROM, sent from your phone or your computer
+> Tu ROM, enviada desde tu móvil o tu ordenador
+
+< Add a patch
+> Añadir un parche
+
+< A patch is a file that changes the game: a translation, other pictures, other maps. Only “{0}” will play it.
+> Un parche es un archivo que cambia el juego: una traducción, otros gráficos, otros mapas. Solo «{0}» lo usará.
+
+< The patch, sent from your phone or your computer
+> El parche, enviado desde tu móvil o tu ordenador
+
+< The patch, a file on this phone
+> El parche, un archivo de este móvil
+
+< Drop the patch here
+> Suelta el parche aquí
+
+< The dungeons
+> Las mazmorras
+
+< The texts
+> Los textos
+
+< The music
+> La música
+
+< The pictures
+> Los gráficos
+
+< The colors
+> Los colores
+
+< The strength of weapons and enemies
+> La fuerza de las armas y los enemigos
+
+< Link’s look
+> El aspecto de Link
+
+< The maps and the title
+> Los mapas y el título
+
+< The menus
+> Los menús
+
+< The words of the ending
+> Los textos del final
+
+< This patch is made for another version of the game than the one this profile played
+> Este parche es para otra versión del juego, no para la que usaba este perfil
+
+< This patch changes
+> Este parche cambia
+
+< Triforge could not read these parts: they stay as in the original game
+> Triforge no ha podido leer estas partes: se quedan como en el juego original
+
+< It also changes a lot of how the game works
+> También cambia mucho el funcionamiento del juego
+
+< Triforge does not play that part: you may get stuck somewhere.
+> Triforge no ejecuta esa parte: puede que te quedes atascado en algún sitio.
+
+< It also changes how the game works a little
+> También cambia un poco el funcionamiento del juego
+
+< Triforge does not play that part.
+> Triforge no ejecuta esa parte.
+
+< ✓ “{0}” is on.
+> ✓ «{0}» está activado.
+
+< “{0}” now plays “{1}”.
+> «{0}» usa ahora «{1}».
+
+< Patches…
+> Parches…
+
+< Not played, “{0}” is above it: {1}
+> No se aplica, «{0}» está por encima: {1}
+
+< It also changes a lot of how the game works: Triforge does not play that part.
+> También cambia mucho el funcionamiento del juego: Triforge no ejecuta esa parte.
+
+< As in the original game: {0}
+> Como en el juego original: {0}
+
+< This game was changed with the GD Editor: a patch cannot be put on it.
+> Este juego se ha cambiado con el GD Editor: no admite parches.
+
+< Where two patches change the same thing, the higher one is played.
+> Si dos parches cambian lo mismo, se aplica el que esté más arriba.
+
+< No patch in this profile.
+> Este perfil no tiene parches.
+
+< A patch is a file made by fans that changes the game: a translation, another look for Link, other maps. Add several if you like, and turn each one on or off. Your ROM is never changed.
+> Un parche es un archivo hecho por aficionados que cambia el juego: una traducción, otro aspecto para Link, otros mapas. Añade varios si quieres y activa o desactiva cada uno. Tu ROM no cambia nunca.
+
+< What works, and what does not
+> Qué funciona y qué no
+
+< + Add a patch…
+> + Añadir un parche…
+
+< The version of the game it is made for
+> La versión del juego para la que está hecho
+
+< Higher
+> Subir
+
+< Lower
+> Bajar
+
+< They cannot be on together
+> No pueden estar activados a la vez
+
+< Turn the others off
+> Desactivar los demás
+
+< Turn off “{0}”
+> Desactivar «{0}»
+
+< “{0}” and {1} change the same places of the game.
+> «{0}» y {1} cambian las mismas partes del juego.
+
+< “{0}” is made for this version of the game: {1}. For {2}, it is: {3}.
+> «{0}» está hecho para esta versión del juego: {1}. Para {2}, es: {3}.
+
+< Turned off, not made for this version of the game: {0}
+> Desactivado, no es para esta versión del juego: {0}
+
+< Patches
+> Parches
+
+< Rename this patch
+> Cambiar el nombre del parche
+
+< This file is not a patch (.ips, .ups, .bps, .zip, .rar or .7z).
+> Este archivo no es un parche (.ips, .ups, .bps, .zip, .rar o .7z).
+
+< None is on
+> Ninguno activado
+
+< A translation, another look for Link…
+> Una traducción, otro aspecto para Link…
+
+< Add a patch…
+> Añadir un parche…
+
+< No patch in this profile
+> Este perfil no tiene parches
+
+< Save the game's log…
+> Guardar el registro del juego…
+
+< What the game wrote of its last run, to send with a report
+> Lo que el juego anotó la última vez, para enviarlo con un informe
+
+< Saved as {0}
+> Guardado como {0}
+
+< These patches cannot be on together.
+> Estos parches no pueden estar activados a la vez.
+
+< This patch is not in the profile.
+> Este parche no está en el perfil.
+
+< “{0}” is no longer in this profile: add it again.
+> «{0}» ya no está en este perfil: vuelve a añadirlo.
+
+< This file is a ROM, not a patch: add it with “Add game data”.
+> Este archivo es una ROM, no un parche: añádelo con «Añadir datos del juego».
+
+< This patch is no longer there.
+> Este parche ya no está.
+
+< “{0}” is made for the {1} version of A Link to the Past: add that ROM first.
+> «{0}» está hecho para la versión {1} de A Link to the Past: añade antes esa ROM.
+
+< The game without its patch is no longer there: add your ROM again.
+> El juego sin el parche ya no está: vuelve a añadir tu ROM.
+
+< There are several patches in this file: choose one.
+> Este archivo contiene varios parches: elige uno.
+
+< This is a patch: it changes A Link to the Past. Add your own ROM first, the version the patch is made for, then this file.
+> Esto es un parche: cambia A Link to the Past. Añade antes tu ROM, la de la versión para la que está hecho, y luego este archivo.
+
+< This patch is for another game, or it is damaged.
+> Este parche es para otro juego o está dañado.
+
+< This patch changes nothing in this version of A Link to the Past.
+> Este parche no cambia nada en esta versión de A Link to the Past.
+
+< This is a music pack, not a patch of the game.
+> Esto es un paquete de música, no un parche del juego.
+
+< This is a file with a password: unpack it yourself, then give the patch that is in it.
+> Este archivo tiene contraseña: descomprímelo tú y añade el parche que contiene.
+
+< This file could not be read: it may be damaged. Download it again.
+> No se ha podido leer este archivo: puede estar dañado. Vuelve a descargarlo.
+
+< There is no patch (.ips, .ups or .bps) in this file. If your ROM is in it, take it out first.
+> Este archivo no contiene ningún parche (.ips, .ups o .bps). Si dentro está tu ROM, sácala antes.
+
+< This ROM is not one Triforge knows: an unmodified A Link to the Past is needed first ({0}). A changed one can be added after the version it was made from.
+> Triforge no conoce esta ROM: antes hace falta una de A Link to the Past sin modificar ({0}). Después podrás añadir una modificada a partir de esa versión.
+
+< A patch of A Link to the Past
+> Un parche de A Link to the Past
+
+< Patch
+> Parche
+
+< Save the game's log
+> Guardar el registro del juego
+
+< Text
+> Texto
+
+< The game has not written a log yet.
+> El juego aún no ha escrito ningún registro.
+
+< This is not the code your TV shows.
+> Ese no es el código que muestra tu TV.
+
+< “{0}” is not the kind of file asked for.
+> «{0}» no es el tipo de archivo que se pide.
+
+< The TV could not keep this file: it may have no room left.
+> La TV no ha podido guardar el archivo: puede que no le quede espacio.
+
+< The code your TV shows
+> El código que muestra tu TV
+
+< Your TV is not waiting for a file any more. Choose the file there once more, then try again.
+> Tu TV ya no está esperando ningún archivo. Vuelve a elegirlo allí e inténtalo otra vez.
+
+< Sending “{0}”…
+> Enviando «{0}»…
+
+< Done! Look at your TV.
+> ¡Listo! Mira tu TV.
+
+< Send another file
+> Enviar otro archivo
+
+< Restore default
+> Restablecer
+
+< Heart color
+> Color de los corazones
+
+< Shining ice
+> Hielo brillante
+
+< Soft glow
+> Resplandor suave
+
+< Parallel Worlds has its own.
+> Parallel Worlds tiene el suyo.
+
+< Your buttons
+> Tus botones
+
+< Drag each group where your thumbs want it. Tap a button to choose what it does.
+> Arrastra cada grupo adonde te quede a mano. Toca un botón para elegir qué hace.
+
+< Add a button
+> Añadir un botón
+
+< Take this button away
+> Quitar este botón
+
+< Load
+> Cargar
+
+< Photo
+> Foto
+
+< Quit
+> Salir
+
+< Bug
+> Error
+
+< New game with what you won
+> Partida con lo que tienes
+
+< Only for the game in English.
+> Solo para el juego en inglés.
+
+< Open the options while you play a game file.
+> Abre las opciones con una partida en curso.
+
+< The story
+> La historia
+
+< Goes on
+> Continúa
+
+< Begins again
+> Empieza de nuevo
+
+< The same adventure at the same point: your items, your hearts, the story, and every place as it is now. Only the mods begin as in a new game file: for a mod that asks for one.
+> La misma aventura en el mismo punto: tus objetos, tus corazones, la historia y cada lugar como está ahora. Solo los mods empiezan como en una partida nueva: es para los mods que piden una.
+
+< Link wakes up in his house with your items, your hearts, your upgrades and your rupees. The story, the dungeons, the world and the mods begin again. The option Keep the better item is turned on.
+> Link se despierta en su casa con tus objetos, tus corazones, tus mejoras y tus rupias. La historia, las mazmorras, el mundo y los mods empiezan de nuevo. Se activa la opción Conservar el mejor objeto.
+
+< Written in
+> Se guarda en
+
+< Game file {0} (empty)
+> Partida {0} (vacía)
+
+< Game file {0}: {1} played
+> Partida {0}: {1} de juego
+
+< The game file you are playing stays as it is. Your achievements and your options come along.
+> La partida en curso se queda como está. Tus logros y tus opciones pasan también a la nueva.
+
+< Make this new game
+> Crear esta partida
+
+< Replace game file {0}?
+> ¿Sustituir la partida {0}?
+
+< There is a game in this file: it will be erased for good, with its achievements.
+> Aquí ya hay una partida: se borrará para siempre, con sus logros.
+
+< Replace it
+> Sustituirla
+
+< Game file {0} is ready
+> La partida {0} está lista
+
+< To play it: save, return to the title screen, then choose file {0}.
+> Para jugarla, guarda, vuelve a la pantalla de título y elige la partida {0}.
+
+< The Magic Mirror can also warp Link from the Light World to the Dark World: always, or only once Agahnim is beaten in the castle's tower. In the original game, it only works from the Dark World back to the Light World.
+> El espejo mágico también lleva a Link del Mundo de la Luz al Mundo Oscuro: siempre, o solo tras vencer a Agahnim en la torre del castillo. En el juego original solo sirve para volver del Mundo Oscuro al de la Luz.
+
+< After Agahnim
+> Tras vencer a Agahnim
+
+< Wide sword cut
+> Tajo ancho
+
+< A sword swing cuts three tiles of grass and bushes at once: the one in front of Link and the one on each side of it. The pots too, with Sword breaks pots turned on.
+> Un golpe de espada corta tres casillas de hierba y arbustos a la vez: la que Link tiene delante y las de los lados. También las vasijas, si está activada La espada rompe vasijas.
+
+< Keep the better item
+> Conservar el mejor objeto
+
+< A chest or a gift never takes a better item away from Link: no wooden bow in place of the silver arrows, no shovel in place of the flute. In the original game, the last one found always replaces the other.
+> Ni los cofres ni los regalos le quitan a Link un objeto mejor: ni el arco de madera sustituye a las flechas de plata, ni la pala a la flauta. En el juego original, lo último que encuentras siempre sustituye a lo anterior.
+
+< Blue Mail first
+> Primero la cota azul
+
+< Whichever mail Link finds first is the Blue Mail, and the second one the Red Mail. In the original game, the Red Mail can be found first: the Blue Mail then gives nothing more.
+> La primera cota que encuentre Link será la azul y la segunda, la roja. En el juego original se puede encontrar antes la roja, y entonces la azul ya no sirve de nada.
+
+< Flute to Spectacle Rock
+> Flauta a la Roca Espectáculo
+
+< Place 1 of the flute's map is the top of Spectacle Rock, below the Tower of Hera. In the original game, it is the foot of the mountain.
+> El lugar 1 del mapa de la flauta es la cima de la Roca Espectáculo, bajo la Torre de Hera. En el juego original es el pie de la montaña.
+
+< Names of the later games
+> Nombres modernos
+
+< The English game's texts and item names as the later Zelda games have them: the ocarina, the fairies, the golden bee, the Pegasus Boots, the sages, the potions, the blue Pendant of Wisdom and the red Pendant of Power.
+> Los textos y los nombres de los objetos del juego en inglés, como en los Zelda posteriores: la ocarina, las hadas, la abeja dorada, las botas de Pegaso, los sabios, las pociones, el colgante azul de la Sabiduría y el rojo del Poder.
+
+< Mirrored Light World
+> Mundo de la Luz en espejo
+
+< The Light World, its houses, its caves and its map as in a mirror: what was on the left is on the right. The texts are read as ever.
+> El Mundo de la Luz, sus casas, sus cuevas y su mapa como en un espejo: lo que estaba a la izquierda está a la derecha. Los textos se leen como siempre.
+
+< Mirrored Dark World
+> Mundo Oscuro en espejo
+
+< The Dark World, its houses, its caves and its map as in a mirror: what was on the left is on the right. The texts are read as ever.
+> El Mundo Oscuro, sus casas, sus cuevas y su mapa como en un espejo: lo que estaba a la izquierda está a la derecha. Los textos se leen como siempre.
+
+< Mirrored dungeons
+> Mazmorras en espejo
+
+< The dungeons of both worlds and their maps as in a mirror: what was on the left is on the right. The texts are read as ever.
+> Las mazmorras de los dos mundos y sus mapas como en un espejo: lo que estaba a la izquierda está a la derecha. Los textos se leen como siempre.
+
+< Makes another game file with your items, your hearts and your achievements. The story goes on from the same point, for a mod that asks for a new game file, or begins again from Link's house.
+> Crea otra partida con tus objetos, tus corazones y tus logros. La historia sigue desde el mismo punto, para los mods que piden una partida nueva, o empieza otra vez en casa de Link.
+
+< HUD layout
+> Diseño del marcador
+
+< "Hearts on the left" puts the hearts at the top left with the magic lying under them, the counters in the middle and the item at the right, as in A Link to the Past Redux. "Counters at the bottom" is the same with the counters at the bottom left, as in Parallel Worlds and in later Zelda games. What you moved yourself with Move the HUD stays where you put it.
+> «Corazones a la izquierda» los pone arriba a la izquierda con la magia tumbada debajo, los contadores en el centro y el objeto a la derecha, como en A Link to the Past Redux. «Contadores abajo» es igual, pero con los contadores abajo a la izquierda, como en Parallel Worlds y en los Zelda posteriores. Lo que hayas movido con Mover el marcador se queda donde lo pusiste.
+
+< Hearts on the left
+> Corazones a la izquierda
+
+< Counters at the bottom
+> Contadores abajo
+
+< The color inside Link's hearts, at the top of the screen, on the file select and on the second screen. Picked among the colors the Super Nintendo can show. Original is the game's own red.
+> El color de los corazones de Link: arriba en la pantalla, en la selección de partida y en la segunda pantalla. Se elige entre los colores que puede mostrar la Super Nintendo. Original es el rojo del juego.
+
+< Enhancement. What is bright spreads a soft light around it: flames, magic, the sun on the water, a pale wall in full day. The pixels stay sharp.
+> Mejora. Lo que brilla reparte una luz suave a su alrededor: las llamas, la magia, el sol en el agua, una pared clara a pleno día. Los píxeles siguen nítidos.
+
+< Soft
+> Suave
+
+< Strong
+> Fuerte
+
+< Enhancement. The ice of the Ice Palace shines: the floor mirrors the walls, Link and the enemies, and its light slides as he walks. The slippery floors of the other places too.
+> Mejora. El hielo del Palacio de Hielo brilla: el suelo refleja las paredes, a Link y a los enemigos, y su luz se desliza cuando Link camina. También los suelos resbaladizos de otros lugares.
+
+< A mirrored world
+> Un mundo en espejo
+
+< Move, change, add buttons
+> Mover, cambiar y añadir botones
+
+< Drag the cross and each group of buttons where your thumbs want them. Tap a button to choose what it does: another button of the game, a state saved or loaded, a picture, or a control of one of your mods. You can add up to six buttons more.
+> Arrastra la cruceta y cada grupo de botones adonde te queden a mano. Toca un botón para elegir qué hace: otro botón del juego, guardar o cargar un estado, una foto o un control de alguno de tus mods. Puedes añadir hasta seis botones más.

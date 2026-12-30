@@ -1,0 +1,392 @@
+# Diálogos de A Link to the Past en castellano.
+#
+# Número de línea = identificador del mensaje (MessageId) + 1, como en el volcado de textos de zelda3.
+#   /        salto de línea forzado
+#   //       página nueva (espera un botón)
+#   ?? a :: b  pregunta con dos respuestas (cierra el mensaje)
+# Un mensaje que lleva [2], [3] o [Scroll] se usa tal cual, sin ajustar.
+# Los demás los reparte el mod al cargar en líneas que caben en la caja (Dialogos.cs).
+
+4: [Speed 00]Guardar y continuar[2]Guardar y salir[3]Continuar sin guardar
+6: No puedes entrar mientras alguien te sigue.
+14: [Name], salgo un rato. Volveré por la mañana. No salgas de casa.
+15: Agh... [Name], no quería meterte en esto... Te dije que no salieras de casa... // Coge mi espada y mi escudo y escucha. Puedes concentrar tu fuerza en la hoja (mantén pulsado el botón [B]). // ...Después, suéltala con la técnica secreta que ha pasado de padres a hijos en nuestra familia... // ¡[Name], tú puedes! Salva a la princesa... Zelda es tu... ... ...
+16: ¿Qué haces levantado tan tarde, chaval? ¡Ya trasnocharás cuando seas mayor! ¡Venga, a casa!
+17: Veo que llevas un mapa para no perderte. (Pulsa el botón [X] para ver el mapa).
+18: Pareces fuerte para ser un crío. ¿Cuánto peso puedes levantar? (Pulsa el botón [A] junto a un objeto para levantarlo).
+19: ¡Seguro que estás deseando tener edad para usar una espada! (Cuando la tengas, pulsa el botón [B] para atacar).
+20: Esa marca de tu mapa debe de ser el lugar al que vas.
+21: En los cofres suele haber cosas de valor. (Pulsa el botón [A] delante de un cofre para abrirlo).
+22: Los soldados tenemos mucho mundo, chaval. Puedes aprender mucho de nosotros. ¡Pero eso ya lo sabías!
+23: Ve a ver al anciano de la aldea y consigue la Espada Maestra.
+24: ¡Princesa Zelda, estáis a salvo! ¿Ha sido cosa tuya, [Name]?
+25: Presiento que una fuerza maligna guía los actos del mago y aumenta su poder mágico. // La única arma capaz de derrotarlo es la legendaria Espada Maestra. // Dicen que el anciano de la aldea desciende de uno de los siete sabios. // Quizá él pueda contarte más... Marcaré su casa en tu mapa. // ¡Pero ve con mucho cuidado! Seguro que los soldados del castillo ya te están buscando. // ...    ...    ...[Sound 45] / Esconderé aquí a la princesa Zelda. ¡No te preocupes! ¡Busca al anciano! // ...    ...    ... / ¿Lo has entendido? ?? Sí :: Ni una palabra
+26: Si derrotas al mago, puede que los soldados recuperen el juicio. // ¡Ve en busca de los colgantes!
+27: Lleva los tres colgantes al Bosque Perdido. Allí te espera la Espada Maestra.
+28: ¡[Name]! Llegas un segundo tarde. He fallado... Zelda... ¡Los soldados se la han llevado! // La han llevado al castillo. // Tienes que encontrarla antes de que el mago haga su hechizo. // Por favor... Eres nuestra única esperanza...
+29: Gracias, [Name]. Tenía el presentimiento de que estabas cerca.
+30: Sí, fue [Name] quien me ayudó a escapar de la mazmorra. // Cuando estaba presa, el mago dijo: "En cuanto acabe contigo, que eres la última, se romperá el sello de los sabios". // ...    ...    ... / [Name], no dejes que Hyrule caiga en las garras del mago. // Si rompe el sello de los siete sabios, el mal se adueñará de esta tierra. // Antes de que eso ocurra... antes de que sea tarde... acaba con el mago, // o él acabará con todo Hyrule. ¡Puedes hacerlo! ¡Sé que puedes...!
+31: ¡[Name], ten cuidado ahí fuera! ¡Sé que puedes salvar Hyrule!
+32: [Window 02][Speed 02]Ayúdame...[Wait 01] / Por favor, ayúdame... // Estoy presa en la mazmorra del castillo. / Me llamo Zelda. // El mago, Agahnim, les ha hecho... algo a las otras chicas desaparecidas. Ya solo quedo yo... // Agahnim se ha hecho con el castillo y ahora intenta romper el sello de los siete sabios. // ...   ... / Estoy en la mazmorra del castillo. // Por favor, ayúdame...
+33: [Window 02][Speed 02]Ayúdame... / Estoy en la mazmorra del castillo. // Sé que hay un camino oculto que lleva desde fuera del castillo hasta el jardín interior.
+34: En la sala del trono hay un pasadizo secreto que lleva al Santuario. Seguro que el anciano que vive allí nos ayuda.
+35: Ese estante decorado debería abrirse. ¿Tienes una luz? Dentro está oscuro como boca de lobo y sin ella no se ve nada. // Si estás listo, ¡vamos! ¡Ayúdame a empujarlo desde la izquierda!
+36: Tienes que tirar de la palanca para abrir la puerta. (Pulsa el botón [A] y mantén pulsado Abajo en la cruceta).
+37: Bien, salgamos de aquí antes de que el mago se dé cuenta. Conozco un camino secreto, // pero antes tenemos que llegar a la primera planta. ¡Vamos!
+38: [Name], escúchame bien. El mago controla con su magia a todos los soldados del castillo. // Me temo lo peor para mi padre... // ¡El mago es un demonio inhumano con grandes poderes mágicos! // ...   ...   ... / ¿Lo has entendido? ?? Sí :: Ni una palabra
+39: Al explorar, sigue las marcas que el anciano hizo en tu mapa. // Si no sabes qué hacer después, también puedes visitar a un adivino.
+40: ¡[Name], eres increíble! ¡Lo que yo pensaba: llevas dentro el poder del héroe! // Ahora debes conseguir la Espada Maestra. ¡Estoy segura de que podrás vencer a ese mago malvado!
+41: [Window 02][Speed 02]¡[Name]! ¡Socorro! ¡Los soldados vienen al Santuario! / ¡¡¡Aaaaaah!!! // ... ... ...
+42: ¡Cuando crucemos estas alcantarillas, estaremos muy cerca del Santuario! // ¡Vayamos con cuidado!
+43: El Santuario está justo detrás de esa puerta. Tira de aquella palanca.
+44: ¿Quién? ¡Ah, eres tú, [Name]! ¿Qué puedo hacer por ti, muchacho? ¿El anciano? // Ay, nadie lo ha visto desde que el mago empezó a llevarse víctimas... / ...   ...   ... // ¿Qué? ¿La Espada Maestra? Bueno, no recuerdo muy bien los detalles, pero...
+45: Hace mucho tiempo habitaba esta tierra un pueblo próspero, los hylianos... // Las leyendas hablan de los muchos tesoros que escondieron por todas partes... // La Espada Maestra, una hoja poderosa forjada para combatir a los de mal corazón, es uno de ellos. // Dicen que ahora duerme en lo más profundo del bosque... / ... ... ... // ¿Has entendido la leyenda? ?? Sí :: Ni una palabra
+46: En fin, busca al anciano. Alguien en la aldea tiene que saber dónde está. // Cuídate mucho, [Name]...
+47: ¡Oooh, [Name], cómo has cambiado! Tienes un aspecto magnífico... // Por favor, sálvanos de Agahnim, el mago.
+48: ¡Eh! ¡Aquí está [Name], al que buscan! ¡Soldados! ¡Quien sea! ¡Venid, deprisa!
+49: ¡Increíble! Por fin tienes los tres colgantes... Ahora debes ir al Bosque Perdido. // Si eres el verdadero héroe, la propia espada te elegirá. / ... ... ...
+50: Soy demasiado viejo para luchar. Solo puedo confiar en ti.
+51: En efecto, soy Sahasrahla, el anciano de la aldea y descendiente de los siete sabios. // ...   ...   ¿De verdad? / [Name], me sorprende que alguien tan joven busque la espada que ahuyenta el mal. // No todo el mundo puede usar esa arma. Según la leyenda, solo la empuñará el héroe que haya ganado los tres colgantes. // ...   ...   ... / ¿De verdad quieres dar con ella? ?? ¡Sí! :: ¡Por supuesto!
+52: Bien. Como prueba, ¿podrías traerme el colgante del Valor del Palacio del Este? // Si me lo traes, te contaré más de la leyenda y te daré un objeto mágico.[Sound 45] // Y ahora, ve al palacio.
+53: Otros descendientes de los sabios se ocultan de los secuaces del mago malvado. // Deberías encontrarlos.
+54: [Window 02][Speed 02][Name], soy yo, Sahasrahla. Te hablo por telepatía desde el otro lado del vacío... // El lugar donde estás fue la Tierra Dorada, pero un poder maligno la convirtió en el Mundo Oscuro. // El mago ha roto el sello de los sabios y ha abierto en el castillo de Hyrule una puerta que une los dos mundos. // Para salvar esta mitad, el Mundo de la Luz, tienes que recuperar el Poder Dorado. // También debes rescatar a las siete doncellas que Agahnim envió al Mundo Oscuro. // Llevan la sangre de los siete sabios y su poder te será de gran ayuda. // Están encerradas en mazmorras ocultas, llenas de criaturas malignas y trampas peligrosas. // ¡El Palacio de la Oscuridad debe ser tu primera meta en este mundo![Sound 45] // [Name], solo puedo confiar en ti. Por favor, cumple los deseos de este viejo. ¡Te lo ruego!
+55: [Window 02][Speed 02]Pero noto que estás indefenso... Antes de seguir, busca la Perla Lunar en la Montaña de la Muerte. // Te protegerá de la magia del Mundo Oscuro y así conservarás tu figura de héroe.
+56: En la cueva del lado este del lago Hylia hay oculto un objeto muy útil. ¡Consíguelo!
+57: ¡Oh! ¡Has conseguido el colgante del Valor! Ahora te contaré más de la leyenda... // Hace tres o cuatro generaciones, una orden de caballeros protegía a la realeza hyliana. // Los Caballeros de Hyrule eran además los guardianes del colgante del Valor. // Por desgracia, casi todos cayeron en la gran guerra contra el mal, cuando los siete sabios crearon el sello. // De entre los descendientes de aquellos caballeros ha de surgir un héroe. // ...Ya veo. [Name], creo en ti. Consigue los demás colgantes. / Y lleva esto contigo. // Es un tesoro que las familias de los sabios se han ido legando. Quiero que lo tengas tú.
+58: ¡Así es, muchacho! Soy Sahasrahla, el anciano de la aldea y descendiente de los siete sabios. // ... ... ... ¿Cómo? / [Name], me sorprende que alguien tan joven busque la espada que ahuyenta el mal. // No todo el mundo puede usar esa espada. // Según los relatos de los hylianos, solo podrá empuñarla el héroe que acabe con tres grandes males y gane los tres colgantes... // ... ... ... / Veo que ya tienes el colgante del Valor. Te contaré su leyenda. // Hace tres o cuatro generaciones, una orden de caballeros protegía a la realeza hyliana. // Los Caballeros de Hyrule eran además los guardianes del colgante del Valor. // Por desgracia, casi todos cayeron en la gran guerra contra el mal, cuando los siete sabios crearon el sello. // De entre los descendientes de aquellos caballeros ha de surgir un héroe. // ...Ya veo. [Name], creo en ti. Consigue los demás colgantes. / Y lleva esto contigo. // Es un tesoro que las familias de los sabios se han ido legando. Quiero que lo tengas tú.
+59: Daré 100 rupias a quien encuentre a los descendientes de los sabios. EL REY
+60: [LinkL][LinkR]  ¡SE BUSCA!  Este es el[2]criminal que secuestró a Zelda.[3]¡Si lo ves, llama a un soldado!
+61:           ¡PELIGRO![2]¡Prohibido entrar en la Montaña[3]de la Muerte sin permiso real!
+62: Por aquí se va al[2]     Bosque Perdido
+63:           ¡PELIGRO![2]¡Cuidado con las aguas[3]profundas y con los zoras!
+64: Tienda de magia. ¡Bienvenido! La Cascada de los Deseos está un poco más adelante.
+65: Esta cueva lleva al camino de vuelta a la aldea Kakariko.
+66: Por aquí [DownL][DownR][2]         Lago Hylia[3]         Tienda
+67: Por aquí [LeftL][LeftR][2]         Aldea Kakariko
+68: Por aquí [LeftL][LeftR][2]         Desierto del Misterio
+69: Por aquí [UpL][UpR] [RightL][RightR][2]       Tienda de magia[3]       Cascada de los Deseos
+70: [RightL][RightR] Palacio del Este[3][LeftL][LeftR] Castillo de Hyrule
+71: [2]        Lago Hylia
+72: No hagas caso del señor de mediana edad y aspecto corriente que hay junto a este cartel. // ¡Déjalo en paz!
+73: [2]Casa de los leñadores[3]A. Bumpkin y B. Bumpkin
+74: Por aquí [DownL][DownR][2]       Aldea Kakariko
+75: Dobla, dobla la zozobra, arde el fuego y hierve la olla... Un brebaje de setas preparo...
+76: Je, je... Gracias, muchacho... Vuelve luego por la tienda y tendré algo bueno... // Je, je...
+77: Mmm... Huele a fruta podrida... Si me das esa seta, podré terminar mi brebaje. // Je, je...
+78: Si quieres comprar la poción, trae un frasco donde meterla... ¡Je, je, je!
+79: La roja es la medicina de la vida. La verde, la de la magia. La azul restaura las dos. // Toma, prueba un poco de poción roja... ¡Je, je!
+80: Sin un frasco mágico no puedes comprar pociones. / ¡Je, je, je!
+81: No, no, no... No puedo echar nada en un frasco lleno. / ¡Je, je, je!
+82: ¡Tienes el farol! Ya puedes encender antorchas y ver en la oscuridad.
+83: ¡Tienes el bumerán! ¡Pruébalo! (Para elegir un objeto, pulsa Start).
+84: ¡Has encontrado el arco! ¡Puedes disparar hasta que se te acaben las flechas!
+85: ¡Te han prestado una pala! Puedes cavar en muchos sitios. ¡Nunca se sabe lo que vas a encontrar!
+86: ¡Es la capa mágica! ¡Con ella puesta eres invisible! ¡Vigila tu medidor de magia!
+87: ¡Son polvos mágicos! ¡Prueba a echárselos a los enemigos y a muchas otras cosas!
+88: ¡Has comprado las aletas de zora! ¡Con ellas podrás nadar hasta en aguas profundas!
+89: ¡Tienes el guante de poder! ¡Notas la fuerza en las dos manos! ¡Ya puedes levantar piedras y llevarlas!
+90: ¡Has ganado el colgante del Valor! ¡Llévaselo a Sahasrahla! // ¡Quedan dos colgantes!
+91: ¡Has ganado el colgante del Poder! ¡Ya casi tienes los tres colgantes! // ¡Ve a por el último!
+92: ¡Has ganado el colgante de la Sabiduría! ¡Con este ya tienes los tres! // ¡Ve al Bosque Perdido a por la Espada Maestra!
+93: Esta seta huele a fruta dulce y podrida... // Puedes dársela a quien la quiera (elígela y pulsa el botón [Y]).
+94: ¡Has encontrado el Libro de Mudora! ¡Con él puedes leer la antigua lengua de los hylianos!
+95: ¡Has encontrado la Perla Lunar! Protege al héroe de los cambios que causa el Poder Dorado.
+96: ¡Has encontrado la brújula! ¡Ahora sabrás dónde se esconde el amo de esta mazmorra!
+97: ¡Tienes el mapa! Úsalo para ver dónde estás y el resto de la mazmorra (pulsa [X]).
+98: ¡Has encontrado la vara de hielo! ¡Su magia lanza un aire helado! ¡Pero vigila tu medidor de magia!
+99: ¡Has encontrado la vara de fuego! ¡Domina las llamas! ¡Pero vigila tu medidor de magia!
+100: ¡Es el medallón Éter! ¡Su magia domina las alturas y el viento polar! ¡Vigila tu medidor de magia!
+101: ¡Es el medallón Bombos! ¡Su magia hace estallar el suelo! ¡Vigila tu medidor de magia!
+102: ¡Es el medallón Temblor! ¡Su magia sacude la tierra y derrota a los enemigos cercanos! // ¡Vigila tu medidor de magia!
+103: ¡Tienes el martillo mágico! ¡Con él puedes clavar en el suelo las estacas de madera! // ¡Y también golpear otras cosas!
+104: ¡Oh! ¡Aquí está la flauta! ¡Seguro que su música tiene algún poder misterioso!
+105: ¡Tienes el bastón de Somaria! ¡Te será muy útil si sabes usarlo! ¡Qué bastón tan misterioso!
+106: ¡BOING! ¡Es el gancho! Se estira y se encoge y... ¡BOING! ¡Se agarra a muchas cosas!
+107: ¡Tienes bombas! ¡Puedes levantar una bomba que hayas puesto y lanzarla (pulsa el botón [A])!
+108: ¡Es un frasco mágico! ¡Guarda algo dentro y úsalo más tarde!
+109: ¡Tienes la llave grande! Es la llave maestra de la mazmorra. Abre muchos cerrojos que las pequeñas no pueden abrir.
+110: ¡Tienes la manopla de titán! Ahora puedes levantar las piedras más pesadas, las que antes ni se movían.
+111: ¡Te ha dado el espejo mágico! Es azul, claro y precioso... // Parece que te vaya a absorber y a llevarte a otro mundo...
+112: ¡Aquí está! ¡La Espada Maestra! / ...  ...  ... / No, no puede ser esta... Lástima.
+113: [Window 02][Speed 02]De pronto, Sahasrahla te habla por telepatía... / ...  ...  ... // [Name], es extraordinario que hayas ganado la Espada Maestra, la que hace huir al mal... // Con esa espada resplandeciente creo que podrás rechazar los poderes malignos del mago. // El destino de esta tierra está en tus manos. // Por favor, [Name]...
+114: Je, je, je... ¡Gracias! Esta es la medicina de la vida. Úsala para recuperar tu energía vital.
+115: Je, je, je... ¡Gracias! Esta es la medicina de la magia. Con ella recargarás tu energía mística.
+116: Je, je, je... ¡Gracias! ¡Esta es la medicina de la vida y de la magia! ¡Recuperarás las dos!
+117: ¡Te han prestado la red cazabichos! Quizá puedas atrapar con ella otras cosas, además de bichos.
+118: ¡Has encontrado la cota azul! ¡Reduce el daño que te hacen los enemigos!
+119: ¡Has encontrado la cota roja! ¡Protege todavía más que la azul!
+120: ¡Genial! ¡Tu espada es más fuerte! ¡Notas cómo te recorre todo su poder!
+121: ¡Has encontrado el escudo espejo! ¡Ya puedes reflejar los rayos que tu viejo escudo no detenía!
+122: ¡Tienes el bastón de Byrna! ¡Agítalo una vez y te protegerá un anillo de luz!
+123: ¿Eh? ¡Está cerrado! ¡Con la llave grande quizá podrías abrirlo!
+124: ¡Te falta magia! No puedes usar este objeto ahora. ¡Vigila tu medidor de magia!
+125: ¡Te da las botas de Pegaso! ¡Ya puedes hacer una embestida demoledora! // (Mantén pulsado el botón [A] un momento).
+126: ¡Vaya! ¡Hacía siglos que no veía a una persona normal! Déjame hablar un rato contigo.
+127: ¿Conoces la estatua de la gárgola que hay en la aldea? // Dicen que se oye a una chica pedir ayuda debajo de la estatua. ¿No es una historia rara...?
+128: Aunque parezca mentira, la Trifuerza creó este mundo para cumplir el deseo de Ganon. // ¿Que cuál es el deseo de Ganon? ¡Dominar todo el cosmos! // ¿No crees que sería posible con el poder de la Trifuerza de tu parte?
+129: Yo vivía en el Bosque Perdido, hasta que un día me metí en un transportador mágico... // El poder del Mundo Oscuro me convirtió enseguida en este árbol... // Supongo que los dos bosques están conectados...
+130: He oído que las bombas son lo mejor contra los gigantes de un solo ojo. // ¡Es todo lo que sé!
+131: ¡Deja de molestarme! ¡Y mira por dónde vas cuando corres!
+132: ¡Tienes el colgante del Poder! ¡Ya has reunido los tres colgantes! // ¡Ve al Bosque Perdido a por la Espada Maestra!
+133: ¡Tienes el colgante de la Sabiduría! ¡Tu poder ha vuelto a crecer! ¡Ve a por el último!
+134: ¡Muy buenas, forastero de la luz! Tienes pinta de tirador... ¿Quieres poner a prueba tu puntería en mi caseta? // Te doy cinco tiros por 20 rupias. Si eres tan bueno como creo, vas a forrarte. // ¿Qué me dices, forastero? ?? Jugar :: Ni hablar
+135: ¡Muy bien! ¡Apunta con cuidado! / ¿Listo? ¡YA!
+136: Pues nada, amiguito, date media vuelta y márchate por donde has venido. // ¡Hasta luego! ¡Que tengas un buen día!
+137: ¿Quieres volver a tirar? ?? Seguir :: Dejarlo
+138: --FUENTE DE LA FELICIDAD-- / Echa unas rupias y seguro que tus deseos se cumplen. // ¿Quieres echar rupias? ?? Echar unas pocas :: No me apetece
+139: Elige un objeto con la cruceta[2]y lánzalo con el botón [Y].[Item]
+140: Hola. ¿Se te ha caído esto? ?? Sí :: No, no es mío
+141: Me gusta la gente honrada. Te daré algo mejor a cambio.
+142: ¿Seguro que no es tuyo? ?? De verdad que no :: La verdad es que sí
+143: Vamos, vamos, no me mientas. Haz el favor de cogerlo.
+144: ¡Tienes el bumerán mágico! ¡Vuela más rápido y llega más lejos que el viejo!
+145: ¡Tu escudo es mejor! ¡Ahora podrás defenderte de las bolas de fuego!
+146: ¡Son las flechas de plata que necesitas para derrotar a Ganon!
+147: Te ha llenado el frasco de medicina de la magia. ¡Una poción así gratis es una ganga!
+148: ¡Tu espada es más fuerte! ¡Notas cómo late su poder en tu mano!
+149: Felicidad: +[Number 03][Number 02] rupias. / Tu felicidad total es de [Number 01][Number 00]. / Eres un poco más feliz.
+150: Haré realidad tu deseo.[2]  >Quiero llevar más bombas[3]    Quiero llevar más flechas[Selchg]
+151: Entonces podrás cargar con más peso y llevar hasta [Number 01][Number 00] bombas. // Es solo una pequeña alegría que puedo darte.
+152: Entonces podrás cargar con más peso y llevar hasta [Number 01][Number 00] flechas. // Es solo una pequeña alegría que puedo darte.
+153: Ya no puedo concederte más deseos, pero quizá una amiga mía sí pueda... // Vive en la Cascada de los Deseos, cerca del lago de los zoras. // Te devuelvo tus rupias. Que seas feliz...
+154: Ay... Mira dónde pisas. Hay agujeros en el suelo. ¿Puedes girar aquí a la derecha? // Muchacho, ¿tú también vas a la montaña en busca del Poder Dorado? // Ahí delante hay una montaña llena de monstruos. Muchos han desaparecido en ella buscando el Poder Dorado. // No quiero darte malos consejos, así que no te metas demasiado en esa locura.
+155: Ay... En el frasco debe de haber un corazón.
+156: Ay... Gira aquí a la derecha... ... // ¿Sabes? Tengo una nieta de tu edad... El rey se la llevó al castillo y nunca volvió. // ¡El secuestro de esas doncellas tiene que ser parte del plan del mago! // Seguro que intenta usar de algún modo el poder de los descendientes de los sabios...
+157: No sé quién eres, pero si vas a subir a la montaña, ¿me llevas contigo? // He perdido mi farol y...
+158: Las doncellas desaparecidas siguen vivas en alguna parte. Creo que un héroe las rescatará... // Espero ese día... Ay... Son tiempos peligrosos... He hablado de más. // En fin... Gracias por ser tan amable con un viejo como yo. // Ay... Quería darte esto. Si te metes en un transportador mágico, mírate en este espejo.
+159: El mago ha engañado al rey y ahora intenta abrir el camino al Mundo Oscuro. // Para cumplir tu misión necesitarás la Perla Lunar, que está en la torre de la cima de la montaña. // Lo único que puedo hacer por ti es aliviar tu cansancio... // Vuelve cuando quieras.
+160: La Perla Lunar protege a quien la lleva del aire mágico de la Tierra Dorada, // así que allí conservarás tu forma humana. // Lo único que puedo hacer por ti es aliviar tu cansancio... // Vuelve cuando quieras.
+161: [Name], creo que el mago unió los dos mundos en algún lugar cerca del castillo. // Lo único que puedo hacer por ti es aliviar tu cansancio... // Vuelve cuando quieras.
+162: ...mmm, mmm... A mi hijo le gustaba mucho tocar la flauta, pero se fue en busca del Poder Dorado // y no ha vuelto... ... ... / ¿Dónde estará y qué estará haciendo ahora? // ...  Zzzzzz  Zzzzzz
+163: ...mmm, mmm... ¿Eh? ¡Esta es la flauta de mi hijo...! ¿Has visto a mi hijo? // ¿Dónde está? ¿Está bien? / ... ... ... ... // Ah, ya veo... Por cómo me miras, sé lo que quieres decirme...
+164: ¿Te quedarías la flauta? ¿Y tocarías su dulce melodía para el pájaro de la plaza de la aldea? // ¡Te lo ruego, por favor! Creo que mi hijo lo querría así... // ...Pero, aun así, ojalá pudiera verlo una vez más...
+165: Zzzzzzz  Zzzzzzzz / ...  ...  ... / Jrrr  Zzzzzz  Zzzzzz
+166: Ay, [Name]. Dicen por ahí que secuestraste a la princesa, pero yo todavía me fío de ti.
+167: ¡No me puedo creer que me hayas pillado! Con lo rápido que eres, secuestrar a Zelda te habrá sido fácil... // Aunque no pareces mal tipo... // Oye, ya que tienes los pies tan ligeros, quizá te convenga correr y chocar contra las cosas... // Por ejemplo, los árboles de esta aldea tienen muchas cosas útiles colgadas de las ramas... // ¡Tú pruébalo y ya está!
+168: ¡Si te da tiempo a leer este cartel, corre ya hacia la meta!
+169: Le daré una pieza de corazón a quien lleve puesta la capa.
+170: Maldito sea quien tire algo dentro de mi círculo de piedras.
+171: [UpL][UpR] Bosque de los Huesos[2][DownL][DownR] Aldea de los Proscritos
+172: [2]Por aquí [RightL][RightR] Cueva
+173: Por aquí [RightL][RightR][2]     Palacio de la Oscuridad
+174: [2]Por aquí [LeftL][LeftR] Tienda de bombas
+175: [LeftL][LeftR]  Pantano del Mal[2]         Sin entrada[3]         Sin salida
+176: Esta es la Aldea de los Proscritos. Quien no tenga rupias no es bienvenido.
+177: La Cascada de los Deseos está a la vuelta de la esquina.
+178: Por aquí [RightL][RightR][UpL][UpR][2]Lago del Mal Agüero
+179: Desde que Agahnim tomó el mando, todos empezaron a actuar de forma extraña. // Supongo que solo es cuestión de tiempo que me toque a mí.
+180: ¡Eh, eh! ¡No puedes entrar en el castillo, hijo! ¡Vete a casa y duerme un poco!
+181: [Window 02][Name], soy yo, Sahasrahla. Cuando tocas estas losas puedo hablarte por telepatía. // Una pista: el tesoro oculto en este palacio sirve para derrotar a los enemigos con armadura.
+182: [Window 02][Name], soy yo, Sahasrahla, el anciano. En esta torre hay una esfera llamada Perla Lunar. // Quien la lleve estará protegido y no cambiará de forma en el Mundo Oscuro. // ¡Encuéntrala y escapa de la torre! ¡No te olvides de la Perla Lunar...!
+184: El triunfo del héroe, víspera del Cataclismo, tres emblemas de virtud gana. // La Espada Maestra recuperará después, / fiel al linaje de los caballeros.
+185: [Window 02][Name], soy yo, Sahasrahla. Tienes que llegar como sea a lo alto de la Roca Espejuelo. // Desde allí podrás alcanzar la Torre de Hera, en la cima de la Montaña de la Muerte.
+186: [Window 02][Name], soy yo, Sahasrahla. Las cosas existen a la vez en los dos mundos con formas parecidas. // Si la forma de una cambia, también cambiará la de su gemela del otro mundo.
+187: [Window 02][Name]... Soy yo, Zelda... ¡No te dejes engañar por la magia de Blind, el ladrón! ¡Ten cuidado!
+188: [Window 02]¡[Name], soy yo, Sahasrahla, el anciano! Prende fuego a cuatro antorchas para abrir el camino.
+190: Para abrir el camino, / pide aquí tu deseo / y te será concedido.
+191: [Window 02]¡Cuando Ganon esté aturdido, remátalo con una flecha de plata! // ¿Lo has entendido, [Name]?
+192: [Window 02][Name], ¿me oyes? Soy yo, Zelda. Estoy encerrada en la Roca Tortuga, // en lo alto de la Montaña de la Muerte. Sé que haces todo lo que puedes, pero date prisa, por favor...
+193: [Window 02][Name], soy yo, Sahasrahla. No dejes nunca de buscar todos los tesoros de cada mazmorra.
+194: [Window 02]Escúchame bien, [Name]. Ni con la Espada Maestra puedes herir el cuerpo del mago. // Tienes que encontrar el modo de devolverle su propia magia maligna.
+195: [Window 02][Name], no gastes toda tu magia si no tienes medicina de la magia. // Y ahora prepárate para bajar a lo más hondo de esta mazmorra.
+196: [Window 02][Name], ¿tienes medicina de la magia? Si no, te aconsejo que no sigas adelante.
+197: [Window 02][Name], las llamas mágicas te protegerán en esta mazmorra helada.
+198: [Window 02]No puedes destruir al caballero esqueleto solo con la espada. // Cuando se derrumba, otra arma puede acabar con él.
+199: [Window 02][Name], soy yo, Sahasrahla, el anciano. Te doy un consejo... // En las mazmorras, mírate en el espejo mágico para volver a la entrada cuando quieras. // ¡No lo olvides!
+200: Me llamo Chris Houlihan. Esta es mi sala secreta. Que quede entre nosotros, ¿vale?
+201: ¡Has atrapado una abeja! / ¿Qué vas a hacer? ?? Meterla en un frasco :: Soltarla
+202: ¡Has atrapado un hada! / ¿Qué vas a hacer? ?? Meterla en un frasco :: Soltarla
+203: No tienes ningún frasco vacío. No te queda otra... Suéltala.
+204: Esta vez has tardado[2][Number 03][Number 02] minutos y [Number 01][Number 00] segundos.
+205: Si llegas a la meta en menos de 15 segundos, te daremos algo bueno. // Preparados, listos... ... ¡YA!
+206: ¡Lo has conseguido! ¡Enhorabuena! Te regalo una pieza de corazón.
+207: No lo has conseguido. ¡Qué lástima! ¿Por qué no lo intentas otra vez?
+208: No tengo nada más que darte. ¡Lo siento!
+209: Tienes que entrar en el laberinto por la entrada correcta o no podré medir tu tiempo...
+210: ¡Oiga, caballero! ¿Va usted por la vida sin uno de mis frascos que sirven para todo? // ¡Pues acérquese y complete su existencia! ¡Tengo uno de oferta por solo 100 rupias, un regalo! // ¿Qué me dice? ¿Le interesa? ?? Me llevo uno :: No lo necesito
+211: ¡Buena compra! ¡Muchas gracias! Ahora levántelo para que lo vea todo el mundo, ¿vale? // ¡Es bueno para el negocio!
+212: Así que estás sin blanca, ¿eh? Qué pena... Vuelve cuando tengas más rupias. A lo mejor todavía sigue aquí.
+213: Se me han acabado los frascos. Vuelve más tarde, ¿vale? / ... ... ...
+214: ¡Hala! ¡Nunca había visto un bicho tan raro! Te lo compro por 100 rupias, ¿vale? ¡Hecho!
+215: ¡Eh! Dicen que comer pescado te hace listo. Dame ese pez y yo te doy estas cosas, ¿vale? ¡Hecho!
+216: ¡Eh, [Name]! Parece que te has metido en un buen lío, pero esto es todo lo que puedo darte.
+217: ¡Eh, tú! / ¡Bienvenido! // ¡Pídenos lo que quieras! ?? Templa mi espada :: Solo pasaba por aquí
+218: ¡Te haré un buen descuento![2]    >Templar espada... 10 rupias[3]      Espera un momento[Choose]
+219: Conque templarla, ¿eh? ¿Seguro? ?? Sí :: He cambiado de idea
+220: Pues no podemos hacerla más fuerte de lo que está... ¡Lo siento!
+221: Pásate por aquí cuando quieras. ¡Ay ho, ay ho! ¡Nos vamos a trabajar!
+222: Muy bien, sin problema. Tendremos que quedarnos tu espada un tiempo.
+223: ¡Tu espada ya está templada! / ¡Cógela!
+224: Si volviera mi compañero, podríamos templar tu espada, pero ahora no puedo hacer nada por ti.
+225: ¡Oh! ¡Vuelven los días felices! ¡Has encontrado a mi compañero! ... Ahora somos muy felices... // ¡Vuelve por aquí y te dejaremos la espada perfecta!
+226: Croac, croac... ¡Tu cuerpo no ha cambiado! Tú no eres un tipo corriente, ¿verdad? // Yo vivía en Kakariko. Me pregunto qué hará allí mi compañero sin mí... // ¡Croac! Tengo que pedirte algo. ¡Llévame con mi compañero, por favor! // ¡Por favor! ¡Croac! ¡Por favor!
+227: Lo siento, aún no hemos acabado. Vuelve dentro de un rato.
+228: ¡Gracias! /  / ¡Gracias!
+229: Eh, eh, los aficionados no deberían probar esto. ¡Solo estorbas!
+230: Al llegar a este mundo me convertí en esto. / ...  ...  ... // En mi mundo me gustaba tocar la flauta... / ...  ...  ... // Había una arboleda donde se reunían muchos animales. Quiero volver a verla... // Allí enterré mi flauta junto a unas semillas de flores. // ¿Intentarás encontrarla por mí? ?? Sí :: Ni hablar
+231: Entonces te prestaré mi pala. ¡Buena suerte!
+232: ...  ...  ... / Ya veo. No volveré a pedírtelo... Adiós.
+233: ¿Has encontrado mi flauta? / ...  ...  ... / Sigue buscándola, por favor...
+234: Gracias, [Name]. Pero parece que ya no puedo tocar mi flauta. Quédatela, por favor. // Si algún día pasas por la aldea donde yo vivía, dásela a un anciano cansado que verás allí. // ...  ...  ... / Mi mente se está nublando... // Por favor, déjame oír el sonido de la flauta una última vez...
+235: [Position 01]¡Abracadabra! / Encontrarás al anciano Sahasrahla...
+236: [Position 01]¡Alakazam! / Abrirás un cerrojo del desierto con el Libro de Mudora.
+237: [Position 01]¡Abracadabra! / Encontrarás en el desierto a alguien del linaje de los sabios.
+238: [Position 01]¡Alakazam! / Encontrarás a quien adora las setas en la tienda de magia...
+239: [Position 01]¡Abracadabra! / Conocerás a Zora, que vive en un lago donde nace el río...
+240: [Position 01]¡Alakazam! / El verdadero héroe hallará la Perla Lunar en la torre de la montaña.
+241: [Position 01]¡Abracadabra! / Ni la poderosa Espada Maestra puede herir el cuerpo del mago.
+242: [Position 01]¡Alakazam! / El verdadero héroe saltará al pozo que hay junto a la herrería.
+243: [Position 01]Bueno, la verdad es que hoy no estoy muy fino. Pero quiero que vuelvas otro día...
+244: [Position 01]Mmm... Me parece que te espera un destino interesante... ¿Te digo la buenaventura? // Te la dejo barata... ?? Pedirle que la diga :: No me interesa
+245: [Position 01]Son [Number 00][Number 01] rupias. / Espero que tengas buena salud. ¡Ja, ja, jaaa!
+246: [Position 01]Pobre del que no se interesa por su futuro... Esperaré tu regreso.
+247: [Position 01]¡Abracadabra! / Conocerás a un hombre extraño plantado en el desierto...
+248: [Position 01]¡Alakazam! / En la tienda de chismes del Mundo Oscuro hay tesoros para quien los pida...
+249: [Position 01]¡Abracadabra! / Encontrarás al compañero del herrero en la Aldea de los Proscritos.
+250: [Position 01]¡Alakazam! / Encontrarás un tesoro que descansa en paz en el cementerio.
+251: [Position 01]¡Abracadabra! / Comprarás un nuevo tipo de bomba en la tienda de bombas.
+252: [Position 01]¡Alakazam! / Encontrarás algo dentro de la pirámide del Mundo Oscuro.
+253: [Position 01]¡Abracadabra! / Chocarás con una barrera si intentas entrar en la Torre de Ganon.
+254: [Position 01]¡Alakazam! / Necesitarás flechas de plata para dar a Ganon el golpe final.
+255: ¡Eh! Si me pagas 20 rupias, te cuento algo que te interesa. // ¿Qué me dices? ?? Pagar las rupias :: No quiero oírlo
+256: ¡Ja! Gracias. Dicen que en el lago donde nace el río hay un pequeño círculo de rocas. // No sé qué pasará, pero podría ser divertido tirar algo dentro... // Je, je. Hasta luego...
+257: Je, je. Ya veo. No me interesa hablar con gente sin rupias...
+258: Je, je. Gracias. A decir verdad, yo era ladrón en el Mundo de la Luz... // Algunos de mis compañeros se escondieron por miedo a que los atraparan. // Uno era un maestro cerrajero, pero ahora oculta que fue ladrón... // ¡...haciéndose pasar por un señor raro de mediana edad! / Ja, ja, ja...
+259: ¡Ja! Gracias. A decir verdad, encontré una belleza increíble dentro de la pirámide, // pero alguien selló la puerta. Dicen que con una bomba normal no hay nada que hacer...
+260: Je, je. Gracias. El caso es que la magia de unos monstruos hace que llueva en el pantano. // Si consigues mover el aire con más fuerza que ellos, quizá deje de llover.
+261: Snif... ¡Hola, [Name]! ¿Tienes un frasco para guardar un bicho? // ... / Ya veo. No tienes... / Cof, cof...
+262: No puedo salir porque estoy malo... / Cof, cof... // Dicen que me resfrié por el aire maligno que baja de la montaña... Snif, snif... // Esta es mi red cazabichos. La usaré cuando me cure, pero de momento te la presto.
+263: Snif... Ojalá me cure pronto... / Cof, cof...
+264: ...  ...  ...  ...  ...  ... / ...  ...  ...
+265: ¿Por qué me has quitado el cartel? ¡Dice bien claro que me dejéis en paz! ¡Será posible!
+266: Así que te han contado que yo era ladrón, ¿eh? // Mira, te abro un cofre. ¿Me guardarás el secreto? // ¿Me lo prometes? ?? Prometer que callarás :: Contárselo a todos
+267: Muy bien, si lo prefieres así, ¡ojalá arrastres ese cofre para siempre!
+268: Recuerda que lo has prometido... No se lo digas a nadie.
+269: Vale, trae aquí ese cofre... En serio, no se lo cuentes a nadie.
+271: Alza la Espada Maestra y obtendrás la magia de Éter.
+272: Alza la Espada Maestra y obtendrás la magia de Bombos.
+273: ¡Eh! ¡Maldito seas por despertarme de mi profundo y oscuro sueño! / ...Digo, ¡muchas gracias, señor! // Pero ahora me vengaré de ti. ¡Prepárate! / ...Esto, ¿le parece bien, señor?
+274: ¡Je, je, je! ¡Me río de tu desgracia! ¡Ahora tu poder mágico se quedará en la mitad! // ¡Enhorabuena! Ahora esfuérzate, ¡aunque seguro que no te bastará! // ¡Que tengas un buen día! ¡Adiós!
+275: [ScrollSpd 00][Color 07][Speed 03][Window 02][NextPic]Hace mucho, en el hermoso[2]reino de Hyrule, rodeado de[3]montañas y bosques...[Wait 09][Scroll]las leyendas hablaban de un[Scroll]Poder Dorado omnipotente[Scroll]oculto en una tierra secreta.[Wait 09][NextPic][NextPic][Scroll]Muchos intentaron por la[Scroll]fuerza entrar en la oculta[Scroll]Tierra Dorada...[Wait 07][Scroll]Pero nadie regresó jamás.[Scroll]Un día, de la Tierra Dorada[Scroll]empezó a brotar el mal...[Wait 07][Scroll]El rey ordenó a siete sabios[Scroll]que sellaran la entrada a la[Scroll]tierra del Poder Dorado.[Wait 09][NextPic][NextPic][Scroll]Aquel sello debía durar por[Scroll]toda la eternidad...[Scroll][Wait 09][NextPic][NextPic][Scroll]...  ...Pero cuando el tiempo[Scroll]envolvió en su niebla estos[Scroll]hechos y fueron leyenda...
+276: [Window 02][Color 07][Speed 02][1]Un misterioso mago llamado[2]Agahnim llegó a Hyrule para[3]romper el sello. Eliminó al[Wait 05][Scroll]buen rey de Hyrule...[Wait 05]
+277: [Window 02][Color 07][Speed 02][1]Con magia maligna empezó a[2]hacer desaparecer, uno tras[3]otro, a los descendientes de[Wait 04][Scroll]los siete sabios.[Wait 04]
+278: [Window 02][Color 07][Speed 02][1]Y para la princesa Zelda se[2]acerca la hora del destino.[3][Wait 05]
+279: La llave está encerrada dentro de este cofre, así que nunca podrás abrirlo. // Llévatelo contigo.
+280: ¡30 bombas por 100 rupias! ¡Solo 100 rupias por 30 bombas! ¡Cómpremelas, señor!
+281: ¡30 bombas por 100 rupias! ¡Y también tengo una nueva superbomba por solo 100 rupias! // ¡Cómpremela también, señor!
+282: Muchas gracias. / Muchas gracias.
+283: Muchas gracias. Puede dejar esta bomba donde quiera. (Pulse el botón [A]). // No se la olvide, por favor.
+284: ¡Ki, ki, ki! Si me das 100 rupias, te abriré la entrada. ¡Ki, ki, ki! // ¿Qué vas a hacer? ?? Pedirle que la abra :: Intentar abrirla tú
+285: ¡Ki, ki, ki! ¡Bah! / ¡Pues ábrela tú! / ¡Ki, ki, ki!
+286: ¡Ki, ki! ¡Buena elección! Me quedo con 100 de tus rupias. ¡Ki, ki, ki!
+287: ¡Soy Kiki, el mono! ¡Ki, ki! Las rupias son lo que más me gusta. ¿Me das 10? // ¿Qué vas a hacer? ?? Darle 10 rupias :: No darle nada
+288: ¡Ki, ki, ki, ki! ¡Buena elección! Te acompañaré un rato. ¡Ki, ki, ki!
+289: ¡Ki, ki! ¡Hmpf! Entonces no tengo nada que hablar contigo. ¡Adiós! ¡Ki, ki, ki!
+290: ¿Ki, ki? ¿Qué haces? ¡Yo no quiero ir ahí!
+291: ¡Oh, muchísimas gracias! Me has salvado la vida. Por favor, llévame fuera.
+292: ¡Aaaaah! / ¡Cuánta luz!
+293: Eh... Espera un momento... Por favor, no vayas por ahí.
+294: Soy Aginah. Presiento que ocurre algo en la Tierra Dorada que sellaron los siete sabios... // Debe de ser un presagio del Gran Cataclismo que predijo el pueblo de sangre hyliana... // ... ... ... / Dice la profecía: "El héroe se alzará en el desierto con el Libro de Mudora". // Con el Libro de Mudora podrás leer la lengua de los hylianos. // Tiene que estar en la casa de los libros de la aldea... // ¡Tienes que conseguirlo! / Si es que eres tú quien va a ser el héroe...
+295: Has reunido los tres colgantes. // Si de verdad eres el héroe que tiene Sabiduría, Valor y Poder, // la Espada Maestra que duerme en el bosque será tuya.
+296: ¡Ajá! Es el Libro de Mudora. Con él puedes leer la lengua de los hylianos.
+297: Eres el verdadero héroe... Creo que devolverás la paz a esta tierra.
+298: Tu prueba en el desierto te ha hecho más fuerte. Por tus venas debe de correr la sangre del héroe...
+299: ¿Has sido tú quien ha interrumpido mi apacible siesta? ¡Te doy esto si te vas!
+300: Ya no me quedan regalos buenos. ¡Toma esto en su lugar, pesado!
+301: ¡Eh, [Name]! Hace poco cayó una niebla misteriosa sobre el bosque. ¡Hay que andarse con ojo!
+302: A lo mejor no es nada, pero este árbol se nota un poco raro al cortarlo...
+303: ¡Eh! La niebla del bosque se está yendo. ¡Gracias! ¡Ya podemos volver! ¡Eh, hermano!
+304: Sí, [Name], estoy peleado con mi hermano pequeño. He tapiado la puerta de su cuarto.
+305: Así que la puerta está abierta otra vez... Vale, vale, igual debería hacer las paces con mi hermano...
+306: Eh, [Name], ¿vienes del cuarto de mi hermano mayor? ¿Sigue enfadado?
+307: [Speed 02][Position 01][Window 02][Name], gracias a ti escapo de las garras de esos monstruos malignos. ¡Gracias! // ...Este mundo era la Tierra Dorada, donde se ocultaba la Trifuerza. // Pero Ganon, el jefe de los ladrones, lo deseó y el mundo se transformó... // Seguro que, cuando reúna aquí poder suficiente, intentará conquistar también nuestro Mundo de la Luz. // Con nuestros poderes intenta abrir cerca del castillo una puerta más grande entre los mundos. // Pero la puerta aún no se ha abierto del todo... // Si nos reunimos las siete doncellas, podremos romper la barrera que rodea el escondite de Ganon. // Te diré dónde tienen a las demás. Creo que destruirás a Ganon. // Entonces recuperaré mi forma original. / ... ... ... ... ...[Sound 45]
+308: [Speed 02][Position 01][Window 02][Name], gracias a ti escapo de las garras de esos monstruos malignos. ¡Gracias! // ...La Trifuerza concede los deseos de quien la toca, mientras esa persona viva... // Por eso la ocultaron en la Tierra Dorada. Muy pocos sabían dónde estaba, // pero con el tiempo ese saber se perdió... // Quien volvió a encontrar la Tierra Dorada fue Ganondorf, el ladrón malvado. // Por suerte, no supo cómo volver al Mundo de la Luz... // ...Recuerda que tienes poderes mágicos que solo el héroe puede aprovechar del todo. // Hay otros puntos de teletransporte como el que viste en la Montaña de la Muerte. // Con ellos puedes ir de un mundo a otro y encontrar los males ocultos en el Mundo Oscuro. // Eres el único que puede destruir a Ganondorf, el ladrón... no, a Ganon, ¡el malvado rey de la oscuridad!
+309: [Speed 02][Position 01][Window 02][Name], gracias a ti escapo de las garras de esos monstruos malignos. ¡Gracias! // ...¿Conoces la profecía del Gran Cataclismo? A mí me la contaron así... // Si alguien de corazón malvado consigue la Trifuerza, está escrito que aparecerá un héroe... // ...y solo él deberá enfrentarse a quien inició el Gran Cataclismo. // Si el malvado destruye al héroe, nada podrá salvar al mundo de su reinado cruel. // Solo alguien de los Caballeros de Hyrule, que protegían a la realeza hyliana, puede ser el héroe... // Tú llevas su sangre, ¿verdad? Entonces debes rescatar a Zelda sin falta.
+310: [Speed 02][Position 01][Window 02][Name], gracias a ti escapo de las garras de esos monstruos malignos. ¡Gracias! // Mientras los sabios sellaban el camino al Mundo Oscuro, // los Caballeros de Hyrule los defendían de los ataques de los monstruos. // Me contaron que en aquella batalla los caballeros fueron casi aniquilados... // Tal vez seas el último que lleva la sangre de los caballeros... // Qué ironía que el último del linaje pueda convertirse en el héroe de la leyenda. // ¡Seguro que podrás destruir a Ganon!
+311: [Speed 02][Position 01][Window 02][Name], gracias a ti escapo de las garras de esos monstruos malignos. ¡Gracias! // Dicen que los hylianos dominaban poderes misteriosos, igual que los siete sabios. // Pero con el tiempo la sangre hyliana se ha ido diluyendo. // Los que llevamos la sangre de los siete sabios tampoco tenemos ya un gran poder. // Nuestros poderes crecerán si unimos el valor de los caballeros y la sabiduría de los sabios. // Queda poco tiempo para que la puerta del castillo que une los mundos se abra del todo. // Si derrotas a Ganon, este mundo desaparecerá y la Trifuerza esperará a un nuevo dueño. // Creo en ti... / ¡Buena suerte!
+312: [Speed 02][Position 01][Window 02][Name], gracias a ti escapo de las garras de esos monstruos malignos. ¡Gracias! // Ganon nos capturó porque no podía romper él solo el sello de los sabios. // Y, con el mago Agahnim como peón, nos arrastró al Mundo Oscuro. // Tras romper el sello con nuestros poderes, nos encerró en estos cristales. // Luego nos entregó a sus monstruos más leales. Pero Ganon no contaba con que llegarías tan lejos. // La princesa Zelda te espera en el interior de la Roca Tortuga. ¡Date prisa, por favor!
+313: [Speed 02][Position 01][Window 02]Te agradezco que hayas venido desde tan lejos a rescatarme. Lo que yo pensaba: eres el héroe de la leyenda. // Lo he sentido desde el día en que nos conocimos. / ...  ...  ... // Ganon espera en su torre para cruzar la puerta que une los dos mundos. // Si entra en el Mundo de la Luz, es difícil que alguien pueda detenerlo. // Pero si se queda en el espacio cerrado de este mundo, lo encontrarás vaya donde vaya. // ¡Ve a la Torre de Ganon! Uniremos nuestros poderes para romper la barrera. // Devolvamos la paz al país, cueste lo que cueste... / ...  ...  ...[Sound 45]
+314: [Speed 02][Position 01][Window 02]Que el camino del héroe lleve a la Trifuerza.
+315: [Speed 02][Position 01][Window 02]¿Lo has entendido? ?? Sí :: Ni una palabra
+316: [Name], vamos a romper con nuestro poder la barrera de la Torre de Ganon.
+317: [Speed 02][Position 01][Window 02]Te agradezco que hayas venido desde tan lejos a rescatarme. Lo que yo pensaba: eres el héroe de la leyenda. // Lo he sentido desde el día en que nos conocimos. / ...  ...  ... // Ganon espera en su torre para cruzar la puerta que une los dos mundos. // Si entra en el Mundo de la Luz, es difícil que alguien pueda detenerlo. // Pero si se queda en el espacio cerrado de este mundo, lo encontrarás vaya donde vaya. // Aún hay doncellas que necesitan tu ayuda. Cuando las rescates a todas, ve a la Torre de Ganon. // Las que llevamos la sangre de los sabios usaremos entonces nuestro poder para romper la barrera. // [Name]... Tienes que devolver la paz a este país...
+318: Ajá... ¡[Name]! ¡Te estaba esperando! Je, je, je... // Quería hacer desaparecer a Zelda delante de tus ojos. // ¡Contempla los últimos instantes de la princesa Zelda!
+319: Jo, jo, jo... Con esto se ha roto por fin el sello de los siete sabios. // Ya solo es cuestión de tiempo que el mal cubra esta tierra... // Al fin y al cabo, el héroe de la leyenda no puede vencernos a nosotros, la tribu del mal, // si tenemos el Poder Dorado. / Jo, jo, jo... ¡Ahora debo irme!
+320: Ah, ¿sí?... ¿Me estás diciendo que quieres que te destruya del todo? // ¡Pues haré realidad tu deseo!
+321: ¡Grrrr! ¡Bien hecho! Digno del verdadero héroe que eres... // Pero aún no estoy dispuesto a aceptar la derrota. ¡Te arrastraré al Mundo Oscuro!
+322: ¡Jo, jo, jo! Es estupendo que hayas podido llegar hasta aquí, [Name]. // Me alegro mucho de volver a verte, ¡pero te aseguro que no habrá una tercera vez! // ¡Prepárate para tu final!
+323: ¡Bua, ja, ja! ¿Qué quieres, hombrecillo? ¿Tienes algo que pedirme? ?? Quiero las aletas :: Solo pasaba por aquí
+324: ¡Bua, ja, ja! Pero yo no regalo aletas. Las vendo a 500 rupias el par. // ¿Qué haces? ?? Pagar 500 rupias :: Mejor lo dejo
+325: ¡Bua, ja, ja! ¡Marchando un par de aletas! Con la compra te llevas un regalo. // Te dejaré usar los caminos de agua mágicos del pueblo del mar, que unen lagos y ríos. // Cuando veas un remolino, métete en él. ¡Nunca se sabe dónde vas a salir! ¡Bua, ja, ja!
+326: Vuelve nadando cuando tengas más rupias... ¡Bua, ja, ja! ¡Hasta la vista!
+327: ¡Genial! Cuando quieras verme la cara de pez, aquí serás bienvenido. // ... / ¡Bua, ja, ja! ¡Adiós...!
+328: ¡Hola, [Name]! ¿El anciano? ¿Te refieres al abuelo? Vale, pero no se lo cuentes a los malos. // Está escondido en el palacio que hay más allá del castillo. // Te marcaré el sitio en el mapa. / Aquí tienes...[Sound 45]
+329: ¿Has visto al abuelo? Si se van todos los malos, podrá volver a la aldea.
+330: Eres nuevo aquí, ¿no? ¿Has venido a buscar el Poder Dorado? // Pues llegas tarde. Solo obedece al primero que lo toca. // El último que se hizo con el Poder Dorado deseó este mundo. Es el reflejo de su corazón. // Sí, yo vine por codicia, buscando el Poder Dorado, y mira lo que me ha pasado... // Para recuperar la Tierra Dorada, alguien digno del poder debe derrotar a quien creó este lugar... // Hasta entonces, estoy atrapado en esta forma tan rara. // Mira que dejar tirada por ahí una cosa tan traicionera... // El Poder Dorado... / La Trifuerza...
+331: -Estanque misterioso- / ¿No quieres echar algo? // ¿Qué vas a hacer? ?? Echar un objeto :: No probar
+332: ¡No lo hagas!
+333: ¡No lo hagas!
+334: Entonces te lo devuelvo. No vuelvas a dejarlo caer.
+335: ¿Cuántas rupias vas a echar? ?? [Number 01][Number 00] rupias :: [Number 03][Number 02] rupias
+336: Eres una persona honrada. Me gustas. Te daré algo importante... // Son las flechas de plata. ¡Las necesitas para dar a Ganon el golpe final! // Ya sé que no tengo mucho tipo de hada. ¡La culpa es del poder cruel de Ganon! // ¡Tienes que derrotarlo!
+337: [2]   Mucha suerte.
+338: [2]   Buena suerte.
+339: [2]   Un poco de suerte.
+340: [2]   Grandes problemas.
+341: Para que lo sepas, hoy tendrás
+342: ¡Tienes una pieza de corazón![2]                 [1HeartL][1HeartR]
+343: ¡Tienes una pieza de corazón![2]                 [2HeartL][1HeartR]
+344: ¡Tienes una pieza de corazón![2]                 [3HeartL][3HeartR]
+345: ¡Tienes una pieza de corazón![2]                 [4HeartL][4HeartR][3]¡Tienes un corazón más!
+346: ¡Un contenedor de corazón![2]                 [4HeartL][4HeartR][3]¡Tienes un corazón más!
+347: Curaré tus heridas y aliviaré tu cansancio... Cierra los ojos y relájate...
+348: ¿Oh? ¿Quién es usted, señor Conejito? Este mundo es como el real, pero retorcido por el mal. // El Poder Dorado te ha dado la forma de lo que llevas en el corazón y en la mente. // Yo cambio siempre de opinión, así que me convertí en una pelota... // Pero si tienes una esfera llamada Perla Lunar, aquí conservarás tu forma original.
+349: ¿No has cambiado de forma? Tú no eres un tipo corriente, ¿verdad?
+350: ¡¿Qué quieres?! ¡¿Tienes algo que decirme, conejo tonto?! // ¡Vine a por el Poder Dorado y ahora soy un bicho raro y no puedo volver al mundo real! // ¡Si tuviera la Perla Lunar de la Torre de Hera, recuperaría mi forma! // ¡Tengo motivos para estar de los nervios! ¡Así que largo! ¡Fuera, fuera!
+351: ¡HALA! ¡No has cambiado de forma! Tienes la Perla Lunar, ¿eh?
+352: En un mundo tan peligroso te harán falta muchas cosas. Elige algo que te guste...
+353: Hola, ¿qué deseas? Puedes abrir dos cofres por 30 rupias. ¿Por qué no juegas? // ¿Qué vas a hacer? ?? Jugar :: Quizá otro día
+354: Bueno, vuelve a jugar cuando quieras. Te estaré esperando. ¡Hasta entonces!
+355: ¡Eh, chaval! / ¡Podrás abrir un cofre cuando pagues las rupias!
+356: No puedes abrir más cofres. Se acabó el juego.
+357: Muy bien, chaval. ¡Elige bien! ¡Buena suerte!
+358: ¿Qué deseas? Elige lo que te guste (pulsa el botón [A]). ¡Los precios están marcados!
+359: Ese objeto no te hace falta... ¿Por qué no eliges otra cosa?
+360: Muchas gracias. Si pierdes el escudo, vuelve por aquí.
+361: Muchas gracias. Esta es la medicina de la vida. Te ayuda a recuperar energía.
+362: Muchas gracias. Son flechas. No puedes usarlas sin un arco.
+363: Son bombas. ¿Sabías que puedes levantar una bomba que ya has puesto? // (Pulsa el botón [A]).
+364: Muchas gracias. Eso es una abeja. A mí no me preguntes para qué sirve.
+365: Muchas gracias. Recuperarás un corazón.
+366: No, no, no... No puedo vendértelo porque no tienes ningún frasco vacío.
+367: ¡Ahora no puedes llevar más, pero quizá te hagan falta luego!
+368: Nunca imaginé que un crío como tú pudiera darme tantos problemas. // ¡Es increíble que hayas derrotado dos veces a mi otro yo, Agahnim, el mago oscuro! // Pero jamás te daré la Trifuerza. // ¡Te destruiré y haré realidad mi deseo de conquistar el Mundo de la Luz y el Oscuro!
+369: Lo haces bien, muchacho. Pero ¿podrás superar esta técnica secreta de la oscuridad? // ¡En guardia!
+370: ¡Eh, chaval, esto es la guarida secreta de una banda de ladrones! ¡No entres sin permiso! // Por cierto, he oído que uno de los antiguos miembros vive a la entrada del desierto.
+371: ¡Eh, [Name]! Esta casa era la guarida de una banda de ladrones. // ¿Cómo se llamaba el jefe...? / Ah, sí, se llamaba Blind y odiaba la luz fuerte.
+372: [Speed 02][Position 00][Window 02]Bienvenido, [Name]...[2]Soy   la   esencia   de   la[3]Trifuerza.[Waitkey][Scroll]...   ...   ...[Speed 01][Waitkey][1]                                          [2]                                          [3]                                          [Speed 02][1]La Trifuerza concede los[2]deseos del corazón y la mente[3]de quien la toca.[Speed 01][Waitkey][1]                                          [2]                                          [3]                                          [Speed 02][1]Si la toca alguien de buen[2]corazón, cumplirá sus buenos[3]deseos... Si la toca alguien[Waitkey][Scroll]de corazón malvado, cumplirá[Scroll]sus malos deseos.[Speed 01][Waitkey][1]                                          [2]                                          [3]                                          [Speed 02][1]Cuanto más fuerte es el[2]deseo, con más fuerza lo[3]expresa la Trifuerza.[Speed 01][Waitkey][1]                                          [2]                                          [3]                                          [Speed 02][1]Ganon deseaba conquistar el[2]mundo. Ese deseo convirtió[3]la Tierra Dorada en el Mundo[Waitkey][Scroll]Oscuro.[Speed 01][Waitkey][1]                                          [2]                                          [3]                                          [Speed 02][1]Ganon reunía aquí su poder[2]para conquistar el Mundo de[3]la Luz y cumplir así su deseo[Waitkey][Scroll]por completo.[Speed 01][Waitkey][1]                                          [2]                                          [3]                                          [Speed 02][1]Pero ahora has destruido por[2]completo a Ganon. Su Mundo[3]Oscuro desaparecerá.[Speed 01][Waitkey][1]                                          [2]                                          [3]                                          [Speed 02][1]La Trifuerza espera un nuevo[2]dueño. Su Poder Dorado está[3]en tus manos...[Speed 01][Waitkey][1]                                          [2]                                          [3]                                          [Speed 02][1]Ahora tócala con un deseo[2]en tu corazón.[3]...  ...  ...  ...
+373: ¡Está bien! ¡Llévatelo, ladrón!
+374: Guau... La he visto. A una joven muy guapa en la Cascada de los Deseos, // en las colinas donde nace el río... // [Name], deberías conocerla. Seguro que te cae bien.
+375: Toma unas rupias, pero no le digas a nadie que te las di. Que quede entre nosotros, ¿vale?
+376: Échale un vistazo a la cueva al este del lago Hylia. Viven en ella cosas extrañas y maravillosas...
+377: Derrotando enemigos se ganan muchas rupias. Es el secreto de mi éxito...
+378: [Name], ¿sabías que si rompes con el martillo a los enemigos congelados // sueles conseguir una jarra de magia?
+379: Tralalá, busca a Sahasrahla. / ...  ...  ...
+380: ¡Oh, sí, has encontrado a Sahasrahla! / ...  ...  ... / ¡Buen trabajo, lalá!
+381: Lo siento, pero me parece que no tienes rupias suficientes...
+382: Coc, coc... ¡¿Qué?! ¡Me has convertido en humana! ¡Si hasta puedo hablar! // Ajá, tú debes de ser quien siempre molesta a mis amigas. // La veleta del gallo siempre te ve cuando las persigues. // Esta forma humana me resulta incómoda. // ¡Aaay, quiero volver a ser una gallina! Coc, coc...
+383: Págame 20 rupias y te dejaré abrir un cofre. Puedes quedarte lo que haya dentro. // ¿Qué vas a hacer? ?? Abrir un cofre :: Escapar
+384: ¡Muy bien! ¡Abre el cofre que quieras!
+385: Ah, ya veo... Qué pena. Vuelve cuando hayas reunido más rupias.
+386: Por 100 rupias te dejo abrir un cofre y quedarte el tesoro que haya dentro. // ¿Qué vas a hacer? ?? Abrir un cofre :: Escapar
+387: Hola, [Name]. Perdona cómo está el patio. Las plantas han crecido demasiado. Gracias por la visita. // Me alegra tener con quien hablar. Te contaré una historia interesante. // Donde nace el río hay un lago lleno de zoras, pero es difícil de encontrar. // El tesoro de los zoras puede convertir a la gente en pez. Je, je, je. Me encantaría verlo.
+388: Últimamente no he podido podar los setos. Gracias por venir de todos modos... // Hace tiempo había en esta aldea un chico que hablaba con los animales tocando la flauta. // Tenía un pájaro que volaba con él a todas partes, // pero se fue a la montaña y nunca volvió.
+389: [Position 00][Speed 00]>Empezar en casa de [Name][2]  Empezar en el Santuario[Choose2]
+390: [Position 00][Speed 00]>Empezar en casa de [Name][2]  Empezar en el Santuario[3]  Empezar en la montaña[Choose3]
+391: [Speed 00]> Seguir jugando[2]   Guardar y salir[Choose2]
+392: Bienvenido al campo del tesoro. Se trata de cavar todos los hoyos que puedas en 30 segundos. // Los tesoros que desentierres serán para ti. Solo cuesta 80 rupias. // ¿Qué me dices? ?? Quiero cavar :: No quiero cavar
+393: Entonces te presto una pala. En cuanto la tengas en la mano, ¡a cavar! // (Pulsa el botón [Y] para cavar).
+394: Ya veo. Pues nada. Ahorra unas rupias y vuelve.
+395: ¡Vale! ¡Se acabó el tiempo, fin del juego! Vuelve otro día. Adiós...
+396: ¡Vuelve otro día! / Te estaré esperando.
+397: No puedo darte detalles, pero ahora no me viene bien. Vuelve más tarde. // Lo siento.
